@@ -1,0 +1,2294 @@
+Year,Job_Title,Country,Company_Type,Experience_Level,Salary_USD,Remote,Top_Skill,Exp_Level_Ordinal,Remote_encoded,Country_encoded,Job_Title_encoded,Company_Type_encoded,Top_Skill_encoded
+2022,Data Scientist,Germany,Startup,Entry,32058,Yes,Nlp,0,1,1,2,2,0
+2025,Data Scientist,Usa,Startup,Entry,45821,Yes,Nlp,0,1,4,2,2,0
+2023,Nlp Engineer,India,Startup,Mid,31292,Yes,Sql,1,1,2,4,2,3
+2025,Ai Engineer,Germany,Startup,Entry,46264,No,Python,0,0,1,0,2,1
+2024,Ai Engineer,Canada,Big Tech,Entry,57624,No,Python,0,0,0,0,0,1
+2026,Ai Engineer,Canada,Big Tech,Senior,143241,Yes,Sql,2,1,0,0,0,3
+2024,Data Scientist,Uk,Startup,Mid,98685,No,Sql,1,0,3,2,2,3
+2024,Ai Engineer,Uk,Freelance,Mid,109912,Yes,Nlp,1,1,3,0,1,0
+2023,Ml Engineer,India,Big Tech,Mid,29756,No,Python,1,0,2,3,0,1
+2023,Data Scientist,Germany,Big Tech,Mid,81208,No,Sql,1,0,1,2,0,3
+2025,Data Analyst,India,Startup,Mid,30464,No,Nlp,1,0,2,1,2,0
+2025,Nlp Engineer,India,Big Tech,Entry,11626,Yes,Python,0,1,2,4,0,1
+2022,Ml Engineer,Uk,Freelance,Mid,70579,No,Nlp,1,0,3,3,1,0
+2025,Nlp Engineer,Germany,Freelance,Entry,30257,No,Tensorflow,0,0,1,4,1,4
+2022,Ai Engineer,India,Startup,Mid,42929,No,Nlp,1,0,2,0,2,0
+2023,Nlp Engineer,Usa,Freelance,Mid,129881,Yes,Tensorflow,1,1,4,4,1,4
+2023,Nlp Engineer,Canada,Startup,Senior,139467,Yes,Tensorflow,2,1,0,4,2,4
+2024,Ml Engineer,Usa,Startup,Senior,218355,No,Python,2,0,4,3,2,1
+2026,Ml Engineer,Uk,Freelance,Mid,77903,No,Sql,1,0,3,3,1,3
+2026,Ml Engineer,Germany,Big Tech,Senior,196852,No,Python,2,0,1,3,0,1
+2023,Ml Engineer,Usa,Big Tech,Entry,76121,Yes,Python,0,1,4,3,0,1
+2022,Data Scientist,Uk,Startup,Entry,45819,Yes,Tensorflow,0,1,3,2,2,4
+2025,Ml Engineer,Canada,Startup,Senior,173622,Yes,Pytorch,2,1,0,3,2,2
+2025,Ml Engineer,Usa,Startup,Senior,192086,No,Pytorch,2,0,4,3,2,2
+2022,Data Scientist,Usa,Big Tech,Senior,229411,Yes,Sql,2,1,4,2,0,3
+2023,Ml Engineer,Canada,Big Tech,Entry,54795,No,Sql,0,0,0,3,0,3
+2022,Data Analyst,Canada,Startup,Entry,63741,Yes,Sql,0,1,0,1,2,3
+2023,Data Analyst,India,Big Tech,Entry,18512,Yes,Pytorch,0,1,2,1,0,2
+2022,Data Analyst,Germany,Big Tech,Mid,116216,No,Sql,1,0,1,1,0,3
+2023,Ai Engineer,Uk,Startup,Senior,185920,No,Python,2,0,3,0,2,1
+2022,Nlp Engineer,India,Freelance,Senior,61312,Yes,Sql,2,1,2,4,1,3
+2022,Nlp Engineer,Usa,Freelance,Entry,60399,Yes,Nlp,0,1,4,4,1,0
+2026,Data Scientist,Canada,Startup,Mid,111598,No,Tensorflow,1,0,0,2,2,4
+2023,Ai Engineer,Uk,Big Tech,Mid,114420,No,Pytorch,1,0,3,0,0,2
+2024,Data Scientist,Usa,Big Tech,Senior,162241,Yes,Nlp,2,1,4,2,0,0
+2024,Ml Engineer,Germany,Startup,Entry,48638,No,Nlp,0,0,1,3,2,0
+2024,Nlp Engineer,Canada,Startup,Senior,187996,Yes,Sql,2,1,0,4,2,3
+2024,Data Scientist,Usa,Freelance,Senior,180004,Yes,Tensorflow,2,1,4,2,1,4
+2023,Ai Engineer,Canada,Big Tech,Mid,75955,No,Tensorflow,1,0,0,0,0,4
+2022,Data Scientist,Germany,Startup,Senior,185434,No,Nlp,2,0,1,2,2,0
+2025,Nlp Engineer,Usa,Startup,Entry,38698,No,Nlp,0,0,4,4,2,0
+2026,Ml Engineer,India,Startup,Entry,16080,Yes,Tensorflow,0,1,2,3,2,4
+2023,Ml Engineer,Usa,Big Tech,Senior,219852,Yes,Sql,2,1,4,3,0,3
+2023,Ml Engineer,India,Startup,Entry,16708,Yes,Tensorflow,0,1,2,3,2,4
+2023,Data Scientist,India,Startup,Mid,29231,No,Tensorflow,1,0,2,2,2,4
+2024,Ml Engineer,Uk,Startup,Senior,155663,No,Python,2,0,3,3,2,1
+2024,Ai Engineer,Canada,Big Tech,Senior,140079,Yes,Tensorflow,2,1,0,0,0,4
+2023,Nlp Engineer,Germany,Startup,Entry,65005,No,Pytorch,0,0,1,4,2,2
+2026,Nlp Engineer,Usa,Big Tech,Senior,159780,No,Python,2,0,4,4,0,1
+2026,Nlp Engineer,Uk,Big Tech,Mid,113884,No,Python,1,0,3,4,0,1
+2024,Nlp Engineer,Germany,Freelance,Mid,95008,No,Nlp,1,0,1,4,1,0
+2023,Ml Engineer,India,Freelance,Mid,40135,No,Pytorch,1,0,2,3,1,2
+2026,Data Scientist,Germany,Big Tech,Entry,52990,No,Pytorch,0,0,1,2,0,2
+2025,Data Analyst,Uk,Freelance,Mid,113495,No,Nlp,1,0,3,1,1,0
+2026,Ai Engineer,Usa,Startup,Senior,224715,Yes,Sql,2,1,4,0,2,3
+2022,Data Scientist,Uk,Big Tech,Senior,161876,Yes,Pytorch,2,1,3,2,0,2
+2025,Data Analyst,Uk,Startup,Senior,186136,Yes,Pytorch,2,1,3,1,2,2
+2023,Ml Engineer,Canada,Big Tech,Entry,65009,Yes,Pytorch,0,1,0,3,0,2
+2023,Data Analyst,Canada,Freelance,Senior,205182,No,Nlp,2,0,0,1,1,0
+2026,Data Analyst,Canada,Big Tech,Entry,58774,Yes,Tensorflow,0,1,0,1,0,4
+2026,Data Analyst,Uk,Big Tech,Mid,117438,Yes,Tensorflow,1,1,3,1,0,4
+2024,Ai Engineer,Canada,Startup,Entry,34366,Yes,Sql,0,1,0,0,2,3
+2022,Data Analyst,India,Big Tech,Senior,49632,Yes,Pytorch,2,1,2,1,0,2
+2025,Nlp Engineer,Usa,Freelance,Mid,78501,No,Pytorch,1,0,4,4,1,2
+2025,Nlp Engineer,Canada,Freelance,Entry,59795,No,Pytorch,0,0,0,4,1,2
+2022,Data Analyst,Germany,Freelance,Senior,143897,No,Sql,2,0,1,1,1,3
+2026,Nlp Engineer,Usa,Big Tech,Senior,158308,Yes,Pytorch,2,1,4,4,0,2
+2023,Data Analyst,Uk,Startup,Mid,89598,No,Tensorflow,1,0,3,1,2,4
+2024,Data Analyst,Germany,Big Tech,Mid,99904,Yes,Tensorflow,1,1,1,1,0,4
+2023,Data Scientist,Usa,Startup,Entry,42984,Yes,Sql,0,1,4,2,2,3
+2023,Data Analyst,Usa,Freelance,Entry,65618,No,Sql,0,0,4,1,1,3
+2026,Nlp Engineer,Usa,Startup,Mid,127301,No,Nlp,1,0,4,4,2,0
+2025,Data Analyst,Uk,Startup,Senior,182260,No,Nlp,2,0,3,1,2,0
+2022,Nlp Engineer,Usa,Big Tech,Senior,187570,Yes,Nlp,2,1,4,4,0,0
+2024,Data Scientist,India,Big Tech,Entry,19364,No,Sql,0,0,2,2,0,3
+2025,Ml Engineer,Canada,Freelance,Mid,127380,No,Pytorch,1,0,0,3,1,2
+2026,Ai Engineer,Germany,Startup,Entry,42106,Yes,Pytorch,0,1,1,0,2,2
+2026,Nlp Engineer,India,Big Tech,Entry,20957,Yes,Pytorch,0,1,2,4,0,2
+2023,Ai Engineer,Germany,Big Tech,Mid,116547,No,Nlp,1,0,1,0,0,0
+2022,Nlp Engineer,Uk,Startup,Entry,51298,Yes,Pytorch,0,1,3,4,2,2
+2025,Data Analyst,Usa,Startup,Mid,112452,Yes,Tensorflow,1,1,4,1,2,4
+2026,Ai Engineer,India,Freelance,Senior,67554,No,Tensorflow,2,0,2,0,1,4
+2025,Ai Engineer,Germany,Big Tech,Entry,30697,No,Python,0,0,1,0,0,1
+2026,Ml Engineer,Uk,Startup,Senior,184234,No,Python,2,0,3,3,2,1
+2023,Ai Engineer,Uk,Big Tech,Entry,43789,Yes,Tensorflow,0,1,3,0,0,4
+2022,Data Scientist,Canada,Big Tech,Senior,203452,No,Python,2,0,0,2,0,1
+2022,Nlp Engineer,Germany,Big Tech,Mid,90560,Yes,Tensorflow,1,1,1,4,0,4
+2025,Data Scientist,Usa,Big Tech,Mid,127159,Yes,Sql,1,1,4,2,0,3
+2023,Nlp Engineer,Germany,Startup,Entry,30538,No,Nlp,0,0,1,4,2,0
+2026,Nlp Engineer,Uk,Freelance,Mid,131492,No,Nlp,1,0,3,4,1,0
+2025,Ai Engineer,Canada,Freelance,Entry,68944,Yes,Sql,0,1,0,0,1,3
+2024,Data Scientist,Uk,Startup,Entry,61792,Yes,Pytorch,0,1,3,2,2,2
+2025,Nlp Engineer,India,Big Tech,Entry,14068,No,Pytorch,0,0,2,4,0,2
+2022,Ml Engineer,Germany,Freelance,Senior,140273,Yes,Sql,2,1,1,3,1,3
+2024,Ml Engineer,Usa,Startup,Entry,52206,No,Pytorch,0,0,4,3,2,2
+2022,Data Analyst,Germany,Freelance,Mid,102077,No,Pytorch,1,0,1,1,1,2
+2022,Nlp Engineer,Usa,Big Tech,Senior,177330,Yes,Python,2,1,4,4,0,1
+2023,Nlp Engineer,Canada,Startup,Senior,141031,Yes,Pytorch,2,1,0,4,2,2
+2026,Data Analyst,Germany,Startup,Senior,190698,No,Python,2,0,1,1,2,1
+2025,Ai Engineer,India,Big Tech,Mid,46484,No,Pytorch,1,0,2,0,0,2
+2025,Ai Engineer,India,Freelance,Entry,19922,No,Tensorflow,0,0,2,0,1,4
+2022,Data Analyst,Canada,Startup,Senior,169144,Yes,Sql,2,1,0,1,2,3
+2026,Ai Engineer,Canada,Big Tech,Senior,141889,Yes,Tensorflow,2,1,0,0,0,4
+2026,Ml Engineer,Germany,Big Tech,Senior,134080,Yes,Sql,2,1,1,3,0,3
+2024,Nlp Engineer,Usa,Freelance,Mid,97142,Yes,Pytorch,1,1,4,4,1,2
+2022,Ml Engineer,India,Freelance,Mid,42491,No,Pytorch,1,0,2,3,1,2
+2025,Ml Engineer,India,Freelance,Entry,18055,Yes,Python,0,1,2,3,1,1
+2024,Data Analyst,Germany,Freelance,Mid,86389,No,Nlp,1,0,1,1,1,0
+2026,Data Analyst,Uk,Big Tech,Senior,155964,No,Pytorch,2,0,3,1,0,2
+2024,Ml Engineer,Uk,Freelance,Mid,127708,No,Python,1,0,3,3,1,1
+2024,Data Analyst,India,Big Tech,Senior,48970,Yes,Nlp,2,1,2,1,0,0
+2026,Ai Engineer,Usa,Big Tech,Entry,70808,Yes,Sql,0,1,4,0,0,3
+2025,Ml Engineer,Usa,Big Tech,Mid,131098,No,Python,1,0,4,3,0,1
+2024,Nlp Engineer,India,Big Tech,Senior,62182,Yes,Nlp,2,1,2,4,0,0
+2022,Ml Engineer,Germany,Startup,Senior,139096,Yes,Pytorch,2,1,1,3,2,2
+2023,Ai Engineer,Usa,Startup,Mid,102993,No,Pytorch,1,0,4,0,2,2
+2023,Ml Engineer,Canada,Big Tech,Senior,151193,Yes,Nlp,2,1,0,3,0,0
+2025,Nlp Engineer,Uk,Big Tech,Senior,165243,No,Pytorch,2,0,3,4,0,2
+2024,Data Scientist,India,Big Tech,Senior,49936,No,Tensorflow,2,0,2,2,0,4
+2026,Ai Engineer,India,Freelance,Mid,46158,Yes,Pytorch,1,1,2,0,1,2
+2025,Data Scientist,Uk,Big Tech,Senior,153329,No,Python,2,0,3,2,0,1
+2025,Ai Engineer,Usa,Freelance,Senior,207663,No,Tensorflow,2,0,4,0,1,4
+2023,Nlp Engineer,Germany,Startup,Senior,150067,Yes,Python,2,1,1,4,2,1
+2022,Ai Engineer,India,Startup,Senior,51444,Yes,Tensorflow,2,1,2,0,2,4
+2024,Data Analyst,Uk,Startup,Entry,60885,No,Sql,0,0,3,1,2,3
+2024,Data Analyst,Germany,Freelance,Mid,99761,Yes,Sql,1,1,1,1,1,3
+2025,Nlp Engineer,Germany,Startup,Mid,85064,Yes,Pytorch,1,1,1,4,2,2
+2024,Ai Engineer,Canada,Big Tech,Senior,188859,Yes,Pytorch,2,1,0,0,0,2
+2022,Nlp Engineer,Canada,Big Tech,Senior,142763,No,Tensorflow,2,0,0,4,0,4
+2025,Data Scientist,Uk,Startup,Entry,43940,Yes,Sql,0,1,3,2,2,3
+2026,Ml Engineer,India,Big Tech,Mid,34986,Yes,Pytorch,1,1,2,3,0,2
+2022,Data Analyst,Canada,Big Tech,Mid,121023,Yes,Pytorch,1,1,0,1,0,2
+2025,Ml Engineer,Germany,Startup,Senior,197002,No,Python,2,0,1,3,2,1
+2025,Ai Engineer,Uk,Startup,Mid,113778,Yes,Python,1,1,3,0,2,1
+2024,Ml Engineer,Uk,Freelance,Entry,26945,Yes,Nlp,0,1,3,3,1,0
+2023,Ml Engineer,Germany,Startup,Senior,193881,Yes,Sql,2,1,1,3,2,3
+2026,Ai Engineer,Uk,Startup,Senior,133070,No,Sql,2,0,3,0,2,3
+2026,Ai Engineer,Usa,Startup,Mid,88799,No,Nlp,1,0,4,0,2,0
+2022,Data Scientist,India,Big Tech,Mid,39562,No,Nlp,1,0,2,2,0,0
+2023,Nlp Engineer,Usa,Freelance,Senior,195023,Yes,Python,2,1,4,4,1,1
+2025,Data Analyst,India,Freelance,Entry,20852,No,Python,0,0,2,1,1,1
+2022,Ai Engineer,Canada,Startup,Entry,32510,No,Pytorch,0,0,0,0,2,2
+2026,Nlp Engineer,Germany,Big Tech,Senior,139148,Yes,Nlp,2,1,1,4,0,0
+2023,Data Analyst,India,Startup,Mid,45690,No,Pytorch,1,0,2,1,2,2
+2022,Ai Engineer,India,Big Tech,Senior,52001,No,Python,2,0,2,0,0,1
+2022,Data Scientist,Usa,Big Tech,Entry,57747,Yes,Nlp,0,1,4,2,0,0
+2026,Nlp Engineer,Germany,Freelance,Entry,51614,No,Python,0,0,1,4,1,1
+2024,Nlp Engineer,Germany,Big Tech,Entry,63661,Yes,Pytorch,0,1,1,4,0,2
+2023,Data Scientist,Germany,Freelance,Mid,120975,Yes,Pytorch,1,1,1,2,1,2
+2026,Nlp Engineer,Canada,Freelance,Senior,183897,No,Python,2,0,0,4,1,1
+2023,Ai Engineer,Germany,Big Tech,Mid,79076,Yes,Nlp,1,1,1,0,0,0
+2025,Data Scientist,Uk,Freelance,Senior,185786,Yes,Pytorch,2,1,3,2,1,2
+2025,Data Analyst,Germany,Startup,Mid,118019,Yes,Python,1,1,1,1,2,1
+2023,Ml Engineer,Canada,Startup,Senior,171394,No,Pytorch,2,0,0,3,2,2
+2026,Data Analyst,India,Big Tech,Entry,21430,No,Python,0,0,2,1,0,1
+2024,Nlp Engineer,India,Freelance,Senior,53780,No,Nlp,2,0,2,4,1,0
+2022,Data Scientist,Uk,Big Tech,Entry,31892,No,Tensorflow,0,0,3,2,0,4
+2022,Data Scientist,India,Freelance,Mid,27386,Yes,Nlp,1,1,2,2,1,0
+2026,Ai Engineer,Usa,Big Tech,Senior,157596,No,Python,2,0,4,0,0,1
+2024,Nlp Engineer,India,Freelance,Mid,31589,No,Python,1,0,2,4,1,1
+2024,Ml Engineer,Canada,Big Tech,Senior,170913,Yes,Sql,2,1,0,3,0,3
+2025,Nlp Engineer,India,Freelance,Entry,18374,No,Sql,0,0,2,4,1,3
+2024,Ml Engineer,Usa,Freelance,Senior,199446,Yes,Tensorflow,2,1,4,3,1,4
+2024,Ml Engineer,Uk,Startup,Entry,40452,Yes,Python,0,1,3,3,2,1
+2023,Data Analyst,India,Freelance,Senior,71122,No,Tensorflow,2,0,2,1,1,4
+2023,Data Analyst,Usa,Big Tech,Mid,145844,Yes,Tensorflow,1,1,4,1,0,4
+2026,Data Scientist,Germany,Big Tech,Mid,70100,No,Python,1,0,1,2,0,1
+2022,Nlp Engineer,Canada,Freelance,Mid,112736,Yes,Pytorch,1,1,0,4,1,2
+2026,Ml Engineer,Germany,Freelance,Mid,76874,No,Python,1,0,1,3,1,1
+2024,Data Scientist,Canada,Freelance,Entry,25949,No,Pytorch,0,0,0,2,1,2
+2026,Nlp Engineer,Canada,Startup,Mid,90319,No,Tensorflow,1,0,0,4,2,4
+2026,Data Scientist,Germany,Startup,Mid,106222,No,Tensorflow,1,0,1,2,2,4
+2024,Nlp Engineer,Uk,Big Tech,Entry,64009,No,Tensorflow,0,0,3,4,0,4
+2025,Ml Engineer,Canada,Freelance,Entry,46331,No,Sql,0,0,0,3,1,3
+2026,Data Scientist,India,Freelance,Mid,33505,Yes,Sql,1,1,2,2,1,3
+2024,Data Analyst,Uk,Startup,Entry,33169,Yes,Nlp,0,1,3,1,2,0
+2026,Nlp Engineer,Usa,Freelance,Mid,128883,Yes,Sql,1,1,4,4,1,3
+2023,Nlp Engineer,Uk,Freelance,Mid,95618,Yes,Pytorch,1,1,3,4,1,2
+2026,Ai Engineer,India,Startup,Senior,69197,No,Sql,2,0,2,0,2,3
+2024,Nlp Engineer,India,Big Tech,Mid,37183,No,Sql,1,0,2,4,0,3
+2023,Nlp Engineer,Uk,Big Tech,Entry,56644,Yes,Nlp,0,1,3,4,0,0
+2022,Ai Engineer,Usa,Startup,Mid,155129,Yes,Pytorch,1,1,4,0,2,2
+2022,Ml Engineer,India,Big Tech,Entry,18876,No,Sql,0,0,2,3,0,3
+2025,Data Scientist,Germany,Startup,Entry,44973,No,Sql,0,0,1,2,2,3
+2023,Data Scientist,Germany,Big Tech,Senior,182861,No,Pytorch,2,0,1,2,0,2
+2026,Data Scientist,Usa,Startup,Mid,149136,No,Python,1,0,4,2,2,1
+2024,Ml Engineer,Germany,Startup,Entry,39188,No,Python,0,0,1,3,2,1
+2022,Data Analyst,Canada,Freelance,Entry,61841,Yes,Tensorflow,0,1,0,1,1,4
+2025,Data Scientist,Canada,Big Tech,Entry,66008,Yes,Nlp,0,1,0,2,0,0
+2024,Data Scientist,Canada,Freelance,Senior,139531,No,Pytorch,2,0,0,2,1,2
+2022,Data Analyst,Germany,Big Tech,Senior,188843,Yes,Tensorflow,2,1,1,1,0,4
+2023,Data Scientist,Canada,Freelance,Mid,72340,No,Sql,1,0,0,2,1,3
+2025,Data Analyst,Uk,Startup,Entry,54993,Yes,Python,0,1,3,1,2,1
+2023,Data Scientist,Germany,Big Tech,Senior,171146,No,Tensorflow,2,0,1,2,0,4
+2022,Ml Engineer,Germany,Big Tech,Entry,45928,No,Pytorch,0,0,1,3,0,2
+2025,Data Analyst,India,Big Tech,Entry,21007,No,Nlp,0,0,2,1,0,0
+2024,Data Scientist,India,Startup,Mid,45556,No,Tensorflow,1,0,2,2,2,4
+2022,Data Scientist,Germany,Freelance,Mid,98145,No,Sql,1,0,1,2,1,3
+2025,Ai Engineer,India,Startup,Senior,59401,No,Python,2,0,2,0,2,1
+2022,Data Analyst,Germany,Freelance,Senior,142292,No,Python,2,0,1,1,1,1
+2023,Data Scientist,Uk,Freelance,Mid,93599,Yes,Nlp,1,1,3,2,1,0
+2023,Data Analyst,Germany,Big Tech,Mid,107373,No,Pytorch,1,0,1,1,0,2
+2024,Ai Engineer,Uk,Startup,Entry,35411,No,Nlp,0,0,3,0,2,0
+2022,Ai Engineer,Germany,Freelance,Mid,110108,No,Sql,1,0,1,0,1,3
+2022,Ml Engineer,Usa,Big Tech,Entry,63921,No,Tensorflow,0,0,4,3,0,4
+2022,Nlp Engineer,Canada,Big Tech,Mid,122646,Yes,Tensorflow,1,1,0,4,0,4
+2026,Ml Engineer,Usa,Startup,Entry,46168,Yes,Tensorflow,0,1,4,3,2,4
+2026,Nlp Engineer,Germany,Big Tech,Senior,195743,Yes,Python,2,1,1,4,0,1
+2024,Data Analyst,India,Freelance,Mid,45583,Yes,Sql,1,1,2,1,1,3
+2024,Data Scientist,India,Big Tech,Senior,51364,Yes,Sql,2,1,2,2,0,3
+2025,Nlp Engineer,Usa,Startup,Senior,170027,Yes,Tensorflow,2,1,4,4,2,4
+2023,Ai Engineer,Canada,Big Tech,Entry,41886,No,Sql,0,0,0,0,0,3
+2024,Nlp Engineer,Canada,Startup,Senior,181760,Yes,Sql,2,1,0,4,2,3
+2026,Nlp Engineer,Germany,Freelance,Entry,24044,No,Sql,0,0,1,4,1,3
+2026,Data Analyst,Canada,Freelance,Entry,60534,No,Tensorflow,0,0,0,1,1,4
+2025,Ml Engineer,India,Big Tech,Mid,42051,Yes,Pytorch,1,1,2,3,0,2
+2025,Data Analyst,India,Startup,Mid,27766,No,Tensorflow,1,0,2,1,2,4
+2025,Ml Engineer,Germany,Freelance,Senior,149426,No,Python,2,0,1,3,1,1
+2024,Data Analyst,Uk,Startup,Entry,25647,No,Sql,0,0,3,1,2,3
+2023,Ai Engineer,Canada,Freelance,Mid,126512,No,Nlp,1,0,0,0,1,0
+2025,Data Analyst,Germany,Big Tech,Entry,28491,No,Sql,0,0,1,1,0,3
+2023,Nlp Engineer,Germany,Startup,Entry,42281,No,Tensorflow,0,0,1,4,2,4
+2026,Data Scientist,Usa,Big Tech,Entry,48531,No,Tensorflow,0,0,4,2,0,4
+2022,Data Analyst,Usa,Freelance,Senior,203132,No,Python,2,0,4,1,1,1
+2025,Nlp Engineer,India,Freelance,Mid,27372,No,Tensorflow,1,0,2,4,1,4
+2024,Nlp Engineer,Germany,Startup,Entry,65431,Yes,Python,0,1,1,4,2,1
+2022,Ml Engineer,Germany,Big Tech,Senior,175704,Yes,Tensorflow,2,1,1,3,0,4
+2026,Ai Engineer,Uk,Big Tech,Senior,156248,No,Nlp,2,0,3,0,0,0
+2024,Data Analyst,Usa,Big Tech,Mid,113487,No,Python,1,0,4,1,0,1
+2026,Data Analyst,Germany,Freelance,Senior,184004,Yes,Nlp,2,1,1,1,1,0
+2025,Ml Engineer,Canada,Freelance,Senior,199925,Yes,Python,2,1,0,3,1,1
+2026,Data Scientist,Uk,Startup,Mid,96189,No,Sql,1,0,3,2,2,3
+2025,Nlp Engineer,Canada,Big Tech,Senior,148406,Yes,Nlp,2,1,0,4,0,0
+2024,Data Analyst,Canada,Big Tech,Mid,103642,No,Nlp,1,0,0,1,0,0
+2024,Ai Engineer,Canada,Big Tech,Entry,41578,No,Sql,0,0,0,0,0,3
+2024,Ai Engineer,Uk,Freelance,Senior,166588,No,Nlp,2,0,3,0,1,0
+2024,Ai Engineer,Usa,Freelance,Senior,232315,No,Tensorflow,2,0,4,0,1,4
+2023,Ai Engineer,Usa,Big Tech,Senior,193688,No,Pytorch,2,0,4,0,0,2
+2023,Ml Engineer,Canada,Big Tech,Senior,146231,Yes,Sql,2,1,0,3,0,3
+2022,Nlp Engineer,Uk,Freelance,Entry,25784,No,Pytorch,0,0,3,4,1,2
+2022,Ml Engineer,Usa,Freelance,Entry,60667,No,Pytorch,0,0,4,3,1,2
+2023,Ai Engineer,Germany,Big Tech,Senior,187416,Yes,Nlp,2,1,1,0,0,0
+2023,Nlp Engineer,Usa,Startup,Mid,81095,No,Pytorch,1,0,4,4,2,2
+2023,Ai Engineer,Usa,Startup,Mid,129353,No,Tensorflow,1,0,4,0,2,4
+2025,Nlp Engineer,Canada,Big Tech,Entry,61000,Yes,Python,0,1,0,4,0,1
+2024,Ml Engineer,India,Freelance,Mid,24369,No,Tensorflow,1,0,2,3,1,4
+2026,Ml Engineer,Uk,Freelance,Senior,162831,No,Python,2,0,3,3,1,1
+2025,Data Scientist,Uk,Startup,Mid,83881,No,Pytorch,1,0,3,2,2,2
+2023,Data Analyst,Germany,Big Tech,Mid,118111,Yes,Tensorflow,1,1,1,1,0,4
+2024,Ml Engineer,Usa,Freelance,Entry,65650,No,Nlp,0,0,4,3,1,0
+2024,Data Scientist,Germany,Big Tech,Senior,141628,No,Sql,2,0,1,2,0,3
+2025,Nlp Engineer,Germany,Big Tech,Senior,165941,Yes,Sql,2,1,1,4,0,3
+2026,Data Scientist,Canada,Big Tech,Senior,180518,Yes,Python,2,1,0,2,0,1
+2026,Nlp Engineer,Uk,Freelance,Senior,155653,No,Python,2,0,3,4,1,1
+2023,Nlp Engineer,India,Startup,Senior,49458,No,Sql,2,0,2,4,2,3
+2026,Data Analyst,India,Freelance,Entry,22648,No,Python,0,0,2,1,1,1
+2025,Ai Engineer,Usa,Freelance,Entry,75270,No,Tensorflow,0,0,4,0,1,4
+2022,Nlp Engineer,Usa,Startup,Mid,102458,Yes,Sql,1,1,4,4,2,3
+2025,Ai Engineer,India,Big Tech,Mid,26103,Yes,Tensorflow,1,1,2,0,0,4
+2022,Ml Engineer,Canada,Big Tech,Senior,154783,Yes,Python,2,1,0,3,0,1
+2024,Data Analyst,Canada,Big Tech,Senior,155308,Yes,Pytorch,2,1,0,1,0,2
+2024,Ml Engineer,Germany,Startup,Senior,190353,No,Nlp,2,0,1,3,2,0
+2022,Ml Engineer,Uk,Startup,Entry,64816,Yes,Sql,0,1,3,3,2,3
+2022,Data Analyst,India,Startup,Senior,70642,Yes,Sql,2,1,2,1,2,3
+2026,Ai Engineer,Uk,Freelance,Senior,175103,No,Sql,2,0,3,0,1,3
+2024,Ml Engineer,Canada,Startup,Mid,89736,Yes,Pytorch,1,1,0,3,2,2
+2026,Data Analyst,Usa,Big Tech,Senior,200682,No,Pytorch,2,0,4,1,0,2
+2025,Ml Engineer,Germany,Big Tech,Entry,60778,Yes,Tensorflow,0,1,1,3,0,4
+2023,Data Analyst,Usa,Freelance,Mid,125478,Yes,Pytorch,1,1,4,1,1,2
+2023,Ai Engineer,Uk,Big Tech,Senior,193068,No,Python,2,0,3,0,0,1
+2026,Ml Engineer,Usa,Big Tech,Mid,129366,Yes,Sql,1,1,4,3,0,3
+2026,Nlp Engineer,Uk,Big Tech,Entry,46003,Yes,Sql,0,1,3,4,0,3
+2023,Data Scientist,India,Startup,Senior,53360,No,Sql,2,0,2,2,2,3
+2026,Ai Engineer,Germany,Big Tech,Mid,112765,No,Tensorflow,1,0,1,0,0,4
+2024,Nlp Engineer,India,Big Tech,Entry,20307,No,Sql,0,0,2,4,0,3
+2024,Ai Engineer,India,Startup,Senior,51825,Yes,Tensorflow,2,1,2,0,2,4
+2026,Nlp Engineer,Canada,Freelance,Mid,80486,No,Sql,1,0,0,4,1,3
+2025,Nlp Engineer,Uk,Big Tech,Senior,187029,No,Pytorch,2,0,3,4,0,2
+2025,Ml Engineer,Germany,Startup,Entry,61399,Yes,Nlp,0,1,1,3,2,0
+2022,Data Scientist,Usa,Startup,Mid,149782,Yes,Python,1,1,4,2,2,1
+2023,Data Scientist,Uk,Freelance,Mid,70357,No,Pytorch,1,0,3,2,1,2
+2022,Data Scientist,Canada,Freelance,Mid,70260,No,Nlp,1,0,0,2,1,0
+2024,Data Scientist,Canada,Freelance,Senior,206565,Yes,Python,2,1,0,2,1,1
+2022,Nlp Engineer,Uk,Startup,Entry,59951,No,Tensorflow,0,0,3,4,2,4
+2025,Data Scientist,Germany,Big Tech,Mid,83531,Yes,Tensorflow,1,1,1,2,0,4
+2022,Data Scientist,Usa,Big Tech,Mid,125087,Yes,Python,1,1,4,2,0,1
+2023,Data Scientist,India,Big Tech,Senior,70490,Yes,Nlp,2,1,2,2,0,0
+2022,Ml Engineer,Uk,Freelance,Senior,135356,Yes,Tensorflow,2,1,3,3,1,4
+2026,Nlp Engineer,Usa,Startup,Mid,95648,Yes,Pytorch,1,1,4,4,2,2
+2022,Ai Engineer,Uk,Freelance,Entry,62851,No,Nlp,0,0,3,0,1,0
+2024,Data Analyst,Uk,Freelance,Senior,185739,No,Python,2,0,3,1,1,1
+2022,Data Analyst,Uk,Startup,Mid,121436,No,Tensorflow,1,0,3,1,2,4
+2022,Ai Engineer,India,Big Tech,Entry,17327,No,Sql,0,0,2,0,0,3
+2026,Data Analyst,Usa,Freelance,Mid,138754,Yes,Tensorflow,1,1,4,1,1,4
+2023,Data Analyst,Uk,Freelance,Mid,92001,Yes,Python,1,1,3,1,1,1
+2024,Data Analyst,Germany,Big Tech,Entry,31551,No,Pytorch,0,0,1,1,0,2
+2026,Nlp Engineer,Canada,Big Tech,Entry,24979,Yes,Nlp,0,1,0,4,0,0
+2026,Ai Engineer,India,Startup,Mid,34165,Yes,Nlp,1,1,2,0,2,0
+2023,Nlp Engineer,Canada,Startup,Senior,148463,No,Tensorflow,2,0,0,4,2,4
+2024,Data Analyst,Uk,Startup,Entry,53334,No,Pytorch,0,0,3,1,2,2
+2022,Ai Engineer,Germany,Startup,Senior,176455,Yes,Pytorch,2,1,1,0,2,2
+2022,Ml Engineer,Germany,Startup,Mid,126670,No,Tensorflow,1,0,1,3,2,4
+2025,Ai Engineer,India,Freelance,Senior,56406,Yes,Pytorch,2,1,2,0,1,2
+2024,Ml Engineer,India,Big Tech,Mid,39096,Yes,Tensorflow,1,1,2,3,0,4
+2025,Ai Engineer,India,Big Tech,Entry,22780,Yes,Nlp,0,1,2,0,0,0
+2022,Data Analyst,Uk,Big Tech,Mid,125038,No,Pytorch,1,0,3,1,0,2
+2023,Ai Engineer,Uk,Big Tech,Senior,162503,No,Python,2,0,3,0,0,1
+2025,Nlp Engineer,India,Freelance,Mid,37280,No,Nlp,1,0,2,4,1,0
+2022,Ai Engineer,Canada,Freelance,Senior,195953,Yes,Tensorflow,2,1,0,0,1,4
+2023,Nlp Engineer,Usa,Freelance,Senior,184250,No,Python,2,0,4,4,1,1
+2022,Data Scientist,Germany,Startup,Senior,173848,Yes,Pytorch,2,1,1,2,2,2
+2024,Data Analyst,India,Freelance,Senior,57042,Yes,Pytorch,2,1,2,1,1,2
+2022,Ai Engineer,India,Startup,Entry,11713,No,Pytorch,0,0,2,0,2,2
+2023,Nlp Engineer,India,Big Tech,Mid,35486,No,Tensorflow,1,0,2,4,0,4
+2022,Ai Engineer,Usa,Freelance,Entry,27924,Yes,Sql,0,1,4,0,1,3
+2023,Nlp Engineer,Uk,Freelance,Entry,45860,No,Sql,0,0,3,4,1,3
+2025,Ml Engineer,Uk,Freelance,Senior,134104,Yes,Pytorch,2,1,3,3,1,2
+2026,Data Analyst,India,Startup,Senior,55296,Yes,Nlp,2,1,2,1,2,0
+2022,Nlp Engineer,Uk,Big Tech,Mid,98984,No,Pytorch,1,0,3,4,0,2
+2026,Ai Engineer,Canada,Big Tech,Senior,146608,No,Tensorflow,2,0,0,0,0,4
+2025,Nlp Engineer,Uk,Freelance,Senior,174544,Yes,Sql,2,1,3,4,1,3
+2024,Data Scientist,Uk,Big Tech,Entry,35195,Yes,Nlp,0,1,3,2,0,0
+2025,Data Analyst,Canada,Startup,Senior,151998,No,Nlp,2,0,0,1,2,0
+2023,Nlp Engineer,Uk,Big Tech,Mid,79487,No,Nlp,1,0,3,4,0,0
+2022,Ai Engineer,Usa,Big Tech,Entry,42623,No,Pytorch,0,0,4,0,0,2
+2025,Data Analyst,India,Big Tech,Entry,10166,Yes,Tensorflow,0,1,2,1,0,4
+2022,Ai Engineer,Uk,Freelance,Mid,122282,No,Nlp,1,0,3,0,1,0
+2026,Data Scientist,Canada,Startup,Mid,131047,Yes,Pytorch,1,1,0,2,2,2
+2026,Ml Engineer,India,Startup,Senior,70932,Yes,Pytorch,2,1,2,3,2,2
+2024,Ai Engineer,Usa,Big Tech,Entry,46186,No,Nlp,0,0,4,0,0,0
+2025,Ml Engineer,Canada,Startup,Entry,38596,No,Nlp,0,0,0,3,2,0
+2024,Nlp Engineer,Canada,Startup,Mid,90805,No,Nlp,1,0,0,4,2,0
+2022,Ml Engineer,India,Startup,Mid,42387,Yes,Sql,1,1,2,3,2,3
+2023,Ai Engineer,Uk,Freelance,Mid,76248,No,Pytorch,1,0,3,0,1,2
+2025,Data Analyst,Usa,Freelance,Entry,60321,No,Tensorflow,0,0,4,1,1,4
+2025,Data Analyst,Germany,Freelance,Entry,28714,No,Python,0,0,1,1,1,1
+2026,Data Analyst,Uk,Big Tech,Entry,57663,No,Tensorflow,0,0,3,1,0,4
+2026,Nlp Engineer,Uk,Freelance,Mid,130458,Yes,Python,1,1,3,4,1,1
+2022,Data Analyst,Usa,Startup,Entry,63596,No,Sql,0,0,4,1,2,3
+2023,Ai Engineer,Uk,Big Tech,Entry,47983,No,Sql,0,0,3,0,0,3
+2022,Data Analyst,Germany,Freelance,Senior,179252,Yes,Python,2,1,1,1,1,1
+2022,Ml Engineer,India,Startup,Entry,23562,No,Python,0,0,2,3,2,1
+2022,Ai Engineer,Usa,Big Tech,Senior,162033,Yes,Pytorch,2,1,4,0,0,2
+2022,Data Scientist,Usa,Big Tech,Mid,89681,Yes,Sql,1,1,4,2,0,3
+2022,Nlp Engineer,Canada,Startup,Senior,164467,Yes,Sql,2,1,0,4,2,3
+2025,Nlp Engineer,India,Startup,Entry,10633,Yes,Nlp,0,1,2,4,2,0
+2025,Ai Engineer,India,Big Tech,Entry,14495,Yes,Sql,0,1,2,0,0,3
+2026,Nlp Engineer,Canada,Freelance,Senior,190038,Yes,Tensorflow,2,1,0,4,1,4
+2023,Nlp Engineer,Canada,Freelance,Entry,52523,Yes,Sql,0,1,0,4,1,3
+2025,Data Analyst,Usa,Startup,Mid,84048,Yes,Tensorflow,1,1,4,1,2,4
+2024,Ml Engineer,India,Freelance,Mid,38322,Yes,Pytorch,1,1,2,3,1,2
+2022,Data Scientist,Canada,Startup,Entry,42759,Yes,Pytorch,0,1,0,2,2,2
+2026,Ai Engineer,Canada,Big Tech,Mid,75211,Yes,Tensorflow,1,1,0,0,0,4
+2022,Ai Engineer,Usa,Freelance,Entry,39236,No,Nlp,0,0,4,0,1,0
+2022,Ai Engineer,India,Freelance,Entry,9517,No,Python,0,0,2,0,1,1
+2025,Nlp Engineer,Canada,Startup,Mid,78001,Yes,Python,1,1,0,4,2,1
+2023,Data Analyst,Germany,Freelance,Senior,158807,Yes,Tensorflow,2,1,1,1,1,4
+2022,Data Scientist,Germany,Big Tech,Mid,70603,Yes,Pytorch,1,1,1,2,0,2
+2025,Nlp Engineer,Germany,Startup,Mid,78029,Yes,Tensorflow,1,1,1,4,2,4
+2022,Nlp Engineer,Usa,Startup,Senior,159751,Yes,Sql,2,1,4,4,2,3
+2022,Data Analyst,Germany,Big Tech,Entry,34900,No,Sql,0,0,1,1,0,3
+2024,Ml Engineer,India,Freelance,Mid,45652,No,Python,1,0,2,3,1,1
+2026,Data Scientist,Uk,Startup,Senior,136968,No,Tensorflow,2,0,3,2,2,4
+2024,Ai Engineer,Usa,Freelance,Mid,109430,No,Nlp,1,0,4,0,1,0
+2024,Nlp Engineer,Uk,Big Tech,Mid,101565,Yes,Nlp,1,1,3,4,0,0
+2023,Ml Engineer,Usa,Big Tech,Entry,45849,Yes,Tensorflow,0,1,4,3,0,4
+2022,Data Analyst,Germany,Startup,Entry,60193,No,Python,0,0,1,1,2,1
+2023,Ai Engineer,Usa,Startup,Entry,70280,No,Pytorch,0,0,4,0,2,2
+2022,Nlp Engineer,Usa,Freelance,Entry,59597,Yes,Pytorch,0,1,4,4,1,2
+2023,Ml Engineer,Germany,Big Tech,Mid,116514,No,Tensorflow,1,0,1,3,0,4
+2025,Ai Engineer,Uk,Startup,Entry,31812,Yes,Sql,0,1,3,0,2,3
+2022,Ml Engineer,India,Big Tech,Mid,27164,No,Sql,1,0,2,3,0,3
+2025,Ai Engineer,India,Big Tech,Entry,10370,No,Nlp,0,0,2,0,0,0
+2022,Ml Engineer,Germany,Startup,Entry,39893,Yes,Tensorflow,0,1,1,3,2,4
+2024,Ml Engineer,Usa,Big Tech,Mid,141733,Yes,Python,1,1,4,3,0,1
+2025,Data Scientist,Uk,Startup,Entry,26445,Yes,Sql,0,1,3,2,2,3
+2023,Data Analyst,Germany,Freelance,Senior,174252,No,Python,2,0,1,1,1,1
+2022,Data Scientist,Uk,Freelance,Mid,72629,No,Python,1,0,3,2,1,1
+2022,Data Analyst,Usa,Startup,Senior,217718,No,Pytorch,2,0,4,1,2,2
+2022,Data Analyst,India,Startup,Mid,47810,No,Tensorflow,1,0,2,1,2,4
+2025,Ml Engineer,Usa,Freelance,Senior,181142,No,Pytorch,2,0,4,3,1,2
+2026,Data Analyst,Usa,Startup,Mid,89690,Yes,Nlp,1,1,4,1,2,0
+2023,Nlp Engineer,Usa,Big Tech,Senior,202390,No,Tensorflow,2,0,4,4,0,4
+2026,Nlp Engineer,Germany,Big Tech,Mid,67878,Yes,Python,1,1,1,4,0,1
+2024,Data Scientist,India,Freelance,Mid,30101,Yes,Sql,1,1,2,2,1,3
+2023,Ai Engineer,Canada,Freelance,Entry,39535,No,Tensorflow,0,0,0,0,1,4
+2023,Ml Engineer,Uk,Freelance,Mid,131887,Yes,Tensorflow,1,1,3,3,1,4
+2026,Nlp Engineer,Uk,Freelance,Entry,57483,Yes,Pytorch,0,1,3,4,1,2
+2022,Data Scientist,Usa,Startup,Senior,200851,No,Python,2,0,4,2,2,1
+2024,Nlp Engineer,Uk,Startup,Mid,123845,No,Python,1,0,3,4,2,1
+2022,Ml Engineer,Canada,Freelance,Entry,31359,No,Python,0,0,0,3,1,1
+2024,Data Analyst,Canada,Startup,Mid,93313,Yes,Pytorch,1,1,0,1,2,2
+2025,Ai Engineer,Uk,Freelance,Senior,179977,Yes,Pytorch,2,1,3,0,1,2
+2024,Ai Engineer,Uk,Startup,Senior,173295,No,Nlp,2,0,3,0,2,0
+2022,Ml Engineer,Canada,Big Tech,Senior,180622,Yes,Pytorch,2,1,0,3,0,2
+2023,Ai Engineer,Usa,Startup,Mid,92302,Yes,Tensorflow,1,1,4,0,2,4
+2025,Data Scientist,Germany,Startup,Entry,26886,Yes,Python,0,1,1,2,2,1
+2022,Data Analyst,India,Freelance,Mid,47187,No,Pytorch,1,0,2,1,1,2
+2024,Nlp Engineer,India,Startup,Mid,41064,Yes,Sql,1,1,2,4,2,3
+2025,Data Scientist,Usa,Big Tech,Entry,53153,Yes,Tensorflow,0,1,4,2,0,4
+2023,Data Analyst,Uk,Freelance,Entry,61436,No,Nlp,0,0,3,1,1,0
+2026,Data Analyst,Usa,Big Tech,Senior,231803,No,Sql,2,0,4,1,0,3
+2022,Data Scientist,Germany,Startup,Entry,51504,No,Tensorflow,0,0,1,2,2,4
+2024,Ml Engineer,Usa,Startup,Mid,124828,No,Sql,1,0,4,3,2,3
+2022,Ai Engineer,Usa,Big Tech,Entry,51093,No,Sql,0,0,4,0,0,3
+2022,Data Scientist,Uk,Startup,Senior,166138,Yes,Tensorflow,2,1,3,2,2,4
+2025,Data Analyst,India,Freelance,Mid,40826,No,Sql,1,0,2,1,1,3
+2024,Data Analyst,Germany,Startup,Mid,84980,No,Tensorflow,1,0,1,1,2,4
+2023,Ai Engineer,Canada,Startup,Entry,30287,No,Nlp,0,0,0,0,2,0
+2025,Nlp Engineer,Uk,Freelance,Entry,49905,No,Nlp,0,0,3,4,1,0
+2025,Nlp Engineer,Uk,Big Tech,Mid,94460,Yes,Nlp,1,1,3,4,0,0
+2026,Nlp Engineer,Canada,Freelance,Senior,195066,No,Sql,2,0,0,4,1,3
+2023,Ml Engineer,Uk,Startup,Entry,52520,No,Sql,0,0,3,3,2,3
+2023,Nlp Engineer,Germany,Big Tech,Senior,159977,No,Nlp,2,0,1,4,0,0
+2024,Ai Engineer,Canada,Big Tech,Entry,67283,No,Python,0,0,0,0,0,1
+2025,Ml Engineer,Uk,Freelance,Senior,139222,Yes,Nlp,2,1,3,3,1,0
+2022,Ai Engineer,Canada,Big Tech,Mid,97868,No,Nlp,1,0,0,0,0,0
+2026,Data Analyst,Usa,Startup,Mid,90255,No,Python,1,0,4,1,2,1
+2025,Ai Engineer,Uk,Startup,Senior,196665,No,Python,2,0,3,0,2,1
+2024,Ai Engineer,Germany,Big Tech,Mid,128638,Yes,Tensorflow,1,1,1,0,0,4
+2025,Ai Engineer,Germany,Freelance,Mid,112537,Yes,Pytorch,1,1,1,0,1,2
+2023,Data Analyst,India,Freelance,Mid,37507,Yes,Python,1,1,2,1,1,1
+2024,Nlp Engineer,India,Startup,Senior,52554,Yes,Sql,2,1,2,4,2,3
+2022,Ml Engineer,Usa,Big Tech,Entry,56702,No,Tensorflow,0,0,4,3,0,4
+2025,Nlp Engineer,India,Freelance,Entry,8800,No,Nlp,0,0,2,4,1,0
+2025,Ml Engineer,India,Freelance,Senior,52286,No,Python,2,0,2,3,1,1
+2024,Data Scientist,India,Startup,Entry,23001,Yes,Sql,0,1,2,2,2,3
+2023,Ai Engineer,India,Freelance,Entry,8233,Yes,Sql,0,1,2,0,1,3
+2026,Data Scientist,Uk,Big Tech,Senior,183137,No,Pytorch,2,0,3,2,0,2
+2025,Ai Engineer,India,Big Tech,Entry,20234,No,Nlp,0,0,2,0,0,0
+2022,Data Scientist,Canada,Freelance,Mid,117787,No,Tensorflow,1,0,0,2,1,4
+2022,Data Analyst,Usa,Big Tech,Mid,151395,No,Tensorflow,1,0,4,1,0,4
+2023,Ml Engineer,Canada,Startup,Entry,68221,No,Sql,0,0,0,3,2,3
+2022,Data Analyst,Germany,Big Tech,Mid,93989,Yes,Nlp,1,1,1,1,0,0
+2026,Ml Engineer,Germany,Freelance,Senior,170540,No,Tensorflow,2,0,1,3,1,4
+2026,Ai Engineer,Uk,Freelance,Senior,139035,No,Sql,2,0,3,0,1,3
+2024,Nlp Engineer,Uk,Freelance,Mid,82021,Yes,Tensorflow,1,1,3,4,1,4
+2025,Ai Engineer,Germany,Big Tech,Senior,193363,Yes,Pytorch,2,1,1,0,0,2
+2022,Nlp Engineer,Canada,Freelance,Entry,58589,Yes,Pytorch,0,1,0,4,1,2
+2026,Ai Engineer,India,Startup,Entry,11600,No,Nlp,0,0,2,0,2,0
+2025,Ml Engineer,Germany,Freelance,Entry,27825,Yes,Tensorflow,0,1,1,3,1,4
+2022,Data Scientist,India,Big Tech,Entry,12419,Yes,Pytorch,0,1,2,2,0,2
+2022,Ml Engineer,Canada,Big Tech,Senior,170333,No,Pytorch,2,0,0,3,0,2
+2022,Data Scientist,Canada,Startup,Senior,205226,No,Nlp,2,0,0,2,2,0
+2023,Data Scientist,Usa,Freelance,Senior,215085,No,Tensorflow,2,0,4,2,1,4
+2023,Data Scientist,India,Freelance,Senior,49711,Yes,Tensorflow,2,1,2,2,1,4
+2024,Data Analyst,Canada,Freelance,Senior,204923,Yes,Tensorflow,2,1,0,1,1,4
+2025,Ai Engineer,Uk,Startup,Mid,82465,Yes,Sql,1,1,3,0,2,3
+2022,Nlp Engineer,Canada,Startup,Entry,50627,Yes,Pytorch,0,1,0,4,2,2
+2024,Nlp Engineer,Canada,Startup,Senior,146147,Yes,Python,2,1,0,4,2,1
+2022,Data Analyst,India,Big Tech,Entry,22346,Yes,Sql,0,1,2,1,0,3
+2022,Ai Engineer,India,Freelance,Entry,21639,Yes,Pytorch,0,1,2,0,1,2
+2022,Nlp Engineer,Canada,Startup,Mid,128144,No,Sql,1,0,0,4,2,3
+2026,Ml Engineer,Germany,Freelance,Entry,47801,No,Sql,0,0,1,3,1,3
+2022,Nlp Engineer,India,Startup,Senior,54147,Yes,Python,2,1,2,4,2,1
+2022,Data Scientist,Canada,Freelance,Mid,75788,Yes,Python,1,1,0,2,1,1
+2024,Ml Engineer,India,Big Tech,Mid,25312,Yes,Python,1,1,2,3,0,1
+2024,Ai Engineer,Germany,Big Tech,Senior,193365,Yes,Python,2,1,1,0,0,1
+2023,Ml Engineer,Germany,Big Tech,Mid,129328,Yes,Tensorflow,1,1,1,3,0,4
+2024,Ml Engineer,Usa,Big Tech,Mid,101158,No,Pytorch,1,0,4,3,0,2
+2025,Ml Engineer,Usa,Startup,Senior,169579,Yes,Pytorch,2,1,4,3,2,2
+2026,Data Analyst,Canada,Freelance,Mid,115072,No,Nlp,1,0,0,1,1,0
+2022,Ml Engineer,India,Big Tech,Entry,18781,Yes,Tensorflow,0,1,2,3,0,4
+2024,Data Scientist,Canada,Freelance,Senior,188482,No,Nlp,2,0,0,2,1,0
+2026,Nlp Engineer,Usa,Big Tech,Senior,185456,No,Sql,2,0,4,4,0,3
+2026,Nlp Engineer,Usa,Startup,Senior,228317,No,Pytorch,2,0,4,4,2,2
+2023,Data Scientist,India,Big Tech,Entry,16674,Yes,Nlp,0,1,2,2,0,0
+2025,Data Analyst,Uk,Startup,Mid,123762,No,Python,1,0,3,1,2,1
+2025,Data Analyst,Germany,Startup,Mid,73398,No,Python,1,0,1,1,2,1
+2026,Nlp Engineer,Usa,Startup,Senior,199308,Yes,Pytorch,2,1,4,4,2,2
+2024,Ai Engineer,Usa,Startup,Mid,125723,No,Tensorflow,1,0,4,0,2,4
+2025,Data Scientist,Usa,Freelance,Entry,26185,No,Nlp,0,0,4,2,1,0
+2026,Ai Engineer,Usa,Startup,Entry,67952,No,Python,0,0,4,0,2,1
+2024,Nlp Engineer,Uk,Startup,Entry,50322,Yes,Tensorflow,0,1,3,4,2,4
+2022,Data Analyst,Usa,Freelance,Senior,221783,No,Pytorch,2,0,4,1,1,2
+2026,Nlp Engineer,Uk,Big Tech,Entry,60232,No,Nlp,0,0,3,4,0,0
+2025,Nlp Engineer,Uk,Freelance,Senior,190769,Yes,Python,2,1,3,4,1,1
+2025,Nlp Engineer,Canada,Big Tech,Senior,183897,Yes,Tensorflow,2,1,0,4,0,4
+2025,Ai Engineer,Germany,Big Tech,Entry,31960,No,Nlp,0,0,1,0,0,0
+2024,Nlp Engineer,Uk,Startup,Entry,42947,Yes,Sql,0,1,3,4,2,3
+2026,Nlp Engineer,Germany,Freelance,Entry,47392,No,Nlp,0,0,1,4,1,0
+2024,Data Analyst,Usa,Freelance,Entry,28152,Yes,Python,0,1,4,1,1,1
+2023,Ai Engineer,Uk,Big Tech,Senior,192509,Yes,Tensorflow,2,1,3,0,0,4
+2023,Nlp Engineer,Usa,Big Tech,Mid,130490,Yes,Nlp,1,1,4,4,0,0
+2025,Ml Engineer,Canada,Freelance,Mid,97758,No,Tensorflow,1,0,0,3,1,4
+2026,Data Scientist,Usa,Freelance,Mid,130869,No,Sql,1,0,4,2,1,3
+2024,Nlp Engineer,Canada,Freelance,Senior,192633,Yes,Tensorflow,2,1,0,4,1,4
+2025,Ml Engineer,Usa,Startup,Entry,69777,Yes,Pytorch,0,1,4,3,2,2
+2024,Nlp Engineer,Germany,Startup,Entry,64099,Yes,Tensorflow,0,1,1,4,2,4
+2025,Ml Engineer,Usa,Startup,Mid,82331,No,Pytorch,1,0,4,3,2,2
+2026,Nlp Engineer,Germany,Startup,Senior,147856,Yes,Nlp,2,1,1,4,2,0
+2022,Nlp Engineer"""
+AI Job Market Dataset: Data Cleaning & Comprehensive Analysis
+Author: Assistant
+Date: 2026-05-30
+"""
+
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LinearRegression
+from sklearn.preprocessing import LabelEncoder, StandardScaler
+from sklearn.metrics import mean_absolute_error, r2_score
+import warnings
+warnings.filterwarnings('ignore')
+
+# ------------------------------
+# 1. LOAD DATA
+# ------------------------------
+file_path = r"D:\dataanalysis projecet\Python [roject data set\archive (8)\ai_job_market_dataset.csv"
+df = pd.read_csv(file_path)
+
+print("Original dataset shape:", df.shape)
+print("\nFirst 5 rows:")
+print(df.head())
+
+# ------------------------------
+# 2. DATA CLEANING
+# ------------------------------
+print("\n" + "="*50)
+print("DATA CLEANING")
+print("="*50)
+
+# 2.1 Missing values
+print("\nMissing values before cleaning:")
+print(df.isnull().sum())
+# No missing values in this dataset, but we keep the step for robustness
+df.dropna(inplace=True)  # if any
+
+# 2.2 Duplicates
+print(f"\nDuplicate rows: {df.duplicated().sum()}")
+df.drop_duplicates(inplace=True)
+
+# 2.3 Data types
+print("\nData types before conversion:")
+print(df.dtypes)
+
+# Ensure Year is integer
+df['Year'] = df['Year'].astype(int)
+
+# Ensure Salary_USD is numeric (already is)
+df['Salary_USD'] = pd.to_numeric(df['Salary_USD'], errors='coerce')
+
+# Convert Remote to categorical (Yes/No)
+df['Remote'] = df['Remote'].astype('category')
+
+# 2.4 Standardize categorical columns (trim spaces, capitalize consistently)
+categorical_cols = ['Job_Title', 'Country', 'Company_Type', 'Experience_Level', 'Top_Skill']
+for col in categorical_cols:
+    df[col] = df[col].str.strip().str.title()  # e.g., "Data Scientist" stays, "NLP Engineer" etc.
+
+# 2.5 Map Experience_Level to ordinal for analysis
+exp_order = {'Entry': 0, 'Mid': 1, 'Senior': 2, 'Freelance': 1}  # Freelance treated as mid-level
+df['Exp_Level_Ordinal'] = df['Experience_Level'].map(exp_order)
+
+# 2.6 Outlier detection and handling for Salary_USD
+# Using IQR method
+Q1 = df['Salary_USD'].quantile(0.25)
+Q3 = df['Salary_USD'].quantile(0.75)
+IQR = Q3 - Q1
+lower_bound = Q1 - 1.5 * IQR
+upper_bound = Q3 + 1.5 * IQR
+outliers = df[(df['Salary_USD'] < lower_bound) | (df['Salary_USD'] > upper_bound)]
+print(f"\nNumber of salary outliers (IQR): {len(outliers)}")
+print(f"Salary range: ${df['Salary_USD'].min():,.0f} - ${df['Salary_USD'].max():,.0f}")
+# For analysis we keep outliers but can cap them if needed. We'll keep as is.
+
+# 2.7 Create a cleaned copy
+df_clean = df.copy()
+
+print("\nData cleaning completed. Final shape:", df_clean.shape)
+
+# ------------------------------
+# 3. DESCRIPTIVE STATISTICS
+# ------------------------------
+print("\n" + "="*50)
+print("DESCRIPTIVE STATISTICS")
+print("="*50)
+
+print("\nSalary overall statistics:")
+print(df_clean['Salary_USD'].describe())
+
+print("\nSalary by Experience Level:")
+print(df_clean.groupby('Experience_Level')['Salary_USD'].describe())
+
+print("\nSalary by Remote status:")
+print(df_clean.groupby('Remote')['Salary_USD'].mean().sort_values(ascending=False))
+
+# ------------------------------
+# 4. EXPLORATORY DATA ANALYSIS (EDA) & VISUALIZATIONS
+# ------------------------------
+sns.set_style("whitegrid")
+plt.rcParams['figure.figsize'] = (12, 6)
+
+# 4.1 Salary distribution histogram
+plt.figure()
+sns.histplot(df_clean['Salary_USD'], bins=50, kde=True, color='blue')
+plt.title('Distribution of Annual Salary (USD)')
+plt.xlabel('Salary (USD)')
+plt.ylabel('Frequency')
+plt.tight_layout()
+plt.savefig('salary_distribution.png')
+plt.show()
+
+# 4.2 Salary boxplot by Experience Level
+plt.figure()
+sns.boxplot(data=df_clean, x='Experience_Level', y='Salary_USD', order=['Entry', 'Mid', 'Senior'])
+plt.title('Salary by Experience Level')
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig('salary_by_experience.png')
+plt.show()
+
+# 4.3 Salary by Remote vs On-site
+plt.figure()
+sns.barplot(data=df_clean, x='Remote', y='Salary_USD', errorbar='sd', palette='pastel')
+plt.title('Average Salary: Remote vs On-site')
+plt.savefig('salary_remote.png')
+plt.show()
+
+# 4.4 Top 10 Job Titles by average salary
+top_jobs = df_clean.groupby('Job_Title')['Salary_USD'].mean().sort_values(ascending=False).head(10)
+plt.figure()
+top_jobs.plot(kind='bar', color='teal')
+plt.title('Top 10 Highest Paying Job Titles')
+plt.ylabel('Average Salary (USD)')
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig('top_jobs_salary.png')
+plt.show()
+
+# 4.5 Average salary by Country (top 10)
+country_salary = df_clean.groupby('Country')['Salary_USD'].mean().sort_values(ascending=False).head(10)
+plt.figure()
+country_salary.plot(kind='bar', color='coral')
+plt.title('Average Salary by Country (Top 10)')
+plt.ylabel('USD')
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig('salary_by_country.png')
+plt.show()
+
+# 4.6 Salary trend over years
+yearly_salary = df_clean.groupby('Year')['Salary_USD'].mean().reset_index()
+plt.figure()
+sns.lineplot(data=yearly_salary, x='Year', y='Salary_USD', marker='o')
+plt.title('Average Salary Trend (2022-2026)')
+plt.ylabel('Mean Salary (USD)')
+plt.grid(True)
+plt.tight_layout()
+plt.savefig('salary_trend.png')
+plt.show()
+
+# 4.7 Top skills by average salary
+top_skills = df_clean.groupby('Top_Skill')['Salary_USD'].mean().sort_values(ascending=False).head(10)
+plt.figure()
+top_skills.plot(kind='bar', color='purple')
+plt.title('Top 10 Skills with Highest Average Salary')
+plt.ylabel('Average Salary (USD)')
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig('salary_by_skill.png')
+plt.show()
+
+# 4.8 Company type comparison
+plt.figure()
+sns.barplot(data=df_clean, x='Company_Type', y='Salary_USD', errorbar='sd', palette='Set2')
+plt.title('Average Salary by Company Type')
+plt.xticks(rotation=45)
+plt.tight_layout()
+plt.savefig('salary_by_company_type.png')
+plt.show()
+
+# 4.9 Correlation heatmap (numeric features only)
+numeric_cols = ['Year', 'Salary_USD', 'Exp_Level_Ordinal']
+corr = df_clean[numeric_cols].corr()
+plt.figure(figsize=(6,4))
+sns.heatmap(corr, annot=True, cmap='coolwarm', fmt='.2f')
+plt.title('Correlation Matrix')
+plt.tight_layout()
+plt.savefig('correlation_heatmap.png')
+plt.show()
+
+# 4.10 Count of job postings per year
+job_counts = df_clean['Year'].value_counts().sort_index()
+plt.figure()
+job_counts.plot(kind='bar', color='olive')
+plt.title('Number of Job Records per Year')
+plt.xlabel('Year')
+plt.ylabel('Count')
+plt.tight_layout()
+plt.savefig('jobs_per_year.png')
+plt.show()
+
+# ------------------------------
+# 5. ADVANCED ANALYSES
+# ------------------------------
+print("\n" + "="*50)
+print("ADVANCED ANALYSES")
+print("="*50)
+
+# 5.1 Salary differences: Remote vs On-site by Experience Level
+print("\nRemote vs On-site salary by Experience Level:")
+print(df_clean.groupby(['Experience_Level', 'Remote'])['Salary_USD'].mean().unstack())
+
+# 5.2 Top 3 skills per job title (most frequent skill)
+print("\nMost frequent skill for each job title:")
+for job in df_clean['Job_Title'].unique():
+    skill_mode = df_clean[df_clean['Job_Title']==job]['Top_Skill'].mode()
+    if not skill_mode.empty:
+        print(f"{job}: {skill_mode.values[0]}")
+
+# 5.3 Year-over-year salary growth for each job title (sample)
+print("\nYearly salary growth for Data Scientist (example):")
+ds_data = df_clean[df_clean['Job_Title']=='Data Scientist'].groupby('Year')['Salary_USD'].mean()
+if len(ds_data) > 1:
+    print(ds_data)
+    print(f"Growth from {ds_data.index.min()} to {ds_data.index.max()}: {((ds_data.iloc[-1]/ds_data.iloc[0])-1)*100:.1f}%")
+
+# 5.4 Outlier analysis: countries with highest salary variance
+country_std = df_clean.groupby('Country')['Salary_USD'].std().sort_values(ascending=False).head(5)
+print("\nCountries with highest salary variability (std dev):")
+print(country_std)
+
+# 5.5 Freelance vs Full-time salary comparison
+freelance_salary = df_clean[df_clean['Company_Type']=='Freelance']['Salary_USD'].mean()
+fulltime_salary = df_clean[df_clean['Company_Type']!='Freelance']['Salary_USD'].mean()
+print(f"\nAverage Salary - Freelance: ${freelance_salary:,.0f}")
+print(f"Average Salary - Full-time (Startup/Big Tech): ${fulltime_salary:,.0f}")
+
+# ------------------------------
+# 6. PREDICTIVE MODEL (optional)
+# ------------------------------
+print("\n" + "="*50)
+print("SIMPLE PREDICTION MODEL (Linear Regression)")
+print("="*50)
+
+# Prepare features
+features = ['Year', 'Exp_Level_Ordinal', 'Remote_encoded', 'Country_encoded', 'Job_Title_encoded', 'Company_Type_encoded', 'Top_Skill_encoded']
+# Encode categorical variables
+le_country = LabelEncoder()
+le_job = LabelEncoder()
+le_company = LabelEncoder()
+le_skill = LabelEncoder()
+le_remote = LabelEncoder()
+
+df_clean['Remote_encoded'] = le_remote.fit_transform(df_clean['Remote'])
+df_clean['Country_encoded'] = le_country.fit_transform(df_clean['Country'])
+df_clean['Job_Title_encoded'] = le_job.fit_transform(df_clean['Job_Title'])
+df_clean['Company_Type_encoded'] = le_company.fit_transform(df_clean['Company_Type'])
+df_clean['Top_Skill_encoded'] = le_skill.fit_transform(df_clean['Top_Skill'])
+
+X = df_clean[['Year', 'Exp_Level_Ordinal', 'Remote_encoded', 'Country_encoded', 'Job_Title_encoded', 'Company_Type_encoded', 'Top_Skill_encoded']]
+y = df_clean['Salary_USD']
+
+# Train-test split
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
+
+# Scale features
+scaler = StandardScaler()
+X_train_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+
+# Linear regression
+lr = LinearRegression()
+lr.fit(X_train_scaled, y_train)
+y_pred = lr.predict(X_test_scaled)
+
+print(f"R² Score: {r2_score(y_test, y_pred):.3f}")
+print(f"Mean Absolute Error: ${mean_absolute_error(y_test, y_pred):,.0f}")
+
+# Feature importance (coefficients)
+coeffs = pd.Series(lr.coef_, index=X.columns)
+print("\nFeature importance (absolute coefficients):")
+print(coeffs.abs().sort_values(ascending=False))
+
+# ------------------------------
+# 7. EXPORT CLEANED DATA (optional)
+# ------------------------------
+df_clean.to_csv('ai_job_market_dataset_cleaned.csv', index=False)
+print("\nCleaned dataset saved as 'ai_job_market_dataset_cleaned.csv'")
+print("All visualizations saved as PNG files in current directory.")
+print("\nAnalysis completed successfully."),Uk,Big Tech,Senior,138627,No,Sql,2,0,3,4,0,3
+2023,Ai Engineer,Germany,Big Tech,Mid,120258,No,Nlp,1,0,1,0,0,0
+2022,Data Scientist,Germany,Big Tech,Entry,39576,No,Pytorch,0,0,1,2,0,2
+2022,Data Analyst,Germany,Freelance,Senior,197697,No,Nlp,2,0,1,1,1,0
+2026,Data Analyst,India,Startup,Mid,32396,Yes,Python,1,1,2,1,2,1
+2023,Nlp Engineer,Canada,Startup,Senior,188520,Yes,Pytorch,2,1,0,4,2,2
+2022,Ml Engineer,Canada,Freelance,Senior,199554,Yes,Sql,2,1,0,3,1,3
+2022,Data Analyst,Germany,Startup,Entry,27280,No,Nlp,0,0,1,1,2,0
+2022,Nlp Engineer,Uk,Big Tech,Mid,98520,No,Pytorch,1,0,3,4,0,2
+2024,Data Scientist,India,Freelance,Entry,22020,Yes,Nlp,0,1,2,2,1,0
+2022,Data Scientist,Germany,Freelance,Entry,42893,No,Nlp,0,0,1,2,1,0
+2022,Ai Engineer,India,Big Tech,Mid,36425,Yes,Sql,1,1,2,0,0,3
+2025,Nlp Engineer,Germany,Freelance,Entry,43486,No,Python,0,0,1,4,1,1
+2026,Nlp Engineer,Uk,Startup,Entry,22361,No,Nlp,0,0,3,4,2,0
+2026,Data Scientist,Germany,Startup,Senior,161747,Yes,Sql,2,1,1,2,2,3
+2023,Ml Engineer,Canada,Big Tech,Entry,31637,Yes,Nlp,0,1,0,3,0,0
+2025,Nlp Engineer,Usa,Big Tech,Senior,164365,Yes,Nlp,2,1,4,4,0,0
+2025,Ai Engineer,Germany,Startup,Senior,152554,Yes,Sql,2,1,1,0,2,3
+2024,Data Analyst,India,Big Tech,Senior,63313,Yes,Nlp,2,1,2,1,0,0
+2026,Ai Engineer,Germany,Big Tech,Entry,22347,Yes,Pytorch,0,1,1,0,0,2
+2024,Ai Engineer,Uk,Freelance,Senior,166599,No,Pytorch,2,0,3,0,1,2
+2024,Ai Engineer,India,Freelance,Entry,12607,Yes,Tensorflow,0,1,2,0,1,4
+2023,Nlp Engineer,Uk,Big Tech,Senior,137435,Yes,Nlp,2,1,3,4,0,0
+2022,Nlp Engineer,Canada,Big Tech,Senior,140762,No,Nlp,2,0,0,4,0,0
+2026,Data Analyst,Uk,Big Tech,Mid,130263,No,Sql,1,0,3,1,0,3
+2025,Nlp Engineer,Canada,Startup,Mid,106846,Yes,Nlp,1,1,0,4,2,0
+2023,Nlp Engineer,Uk,Big Tech,Entry,34914,Yes,Pytorch,0,1,3,4,0,2
+2024,Data Scientist,Uk,Big Tech,Entry,26530,Yes,Python,0,1,3,2,0,1
+2023,Nlp Engineer,Germany,Big Tech,Mid,129550,Yes,Tensorflow,1,1,1,4,0,4
+2022,Nlp Engineer,Germany,Freelance,Mid,105241,Yes,Pytorch,1,1,1,4,1,2
+2025,Ai Engineer,Canada,Freelance,Entry,61938,Yes,Nlp,0,1,0,0,1,0
+2025,Ai Engineer,Germany,Big Tech,Mid,66475,Yes,Pytorch,1,1,1,0,0,2
+2023,Ml Engineer,Usa,Freelance,Senior,168799,Yes,Sql,2,1,4,3,1,3
+2024,Nlp Engineer,Usa,Freelance,Entry,61323,Yes,Pytorch,0,1,4,4,1,2
+2025,Data Analyst,Uk,Freelance,Entry,51620,Yes,Sql,0,1,3,1,1,3
+2026,Nlp Engineer,Uk,Startup,Senior,196216,Yes,Python,2,1,3,4,2,1
+2023,Ai Engineer,Uk,Freelance,Mid,106629,Yes,Tensorflow,1,1,3,0,1,4
+2022,Ml Engineer,India,Freelance,Mid,28471,No,Nlp,1,0,2,3,1,0
+2023,Nlp Engineer,Uk,Freelance,Senior,144090,No,Pytorch,2,0,3,4,1,2
+2026,Nlp Engineer,Usa,Startup,Mid,89263,Yes,Sql,1,1,4,4,2,3
+2026,Nlp Engineer,India,Startup,Senior,60474,Yes,Nlp,2,1,2,4,2,0
+2026,Data Scientist,Usa,Big Tech,Senior,207413,Yes,Pytorch,2,1,4,2,0,2
+2026,Data Analyst,Germany,Startup,Senior,148542,No,Pytorch,2,0,1,1,2,2
+2024,Nlp Engineer,Canada,Startup,Mid,88182,Yes,Python,1,1,0,4,2,1
+2024,Nlp Engineer,Canada,Big Tech,Mid,69411,Yes,Nlp,1,1,0,4,0,0
+2026,Data Scientist,Canada,Startup,Mid,120833,No,Pytorch,1,0,0,2,2,2
+2024,Data Scientist,Uk,Big Tech,Senior,150836,No,Nlp,2,0,3,2,0,0
+2024,Nlp Engineer,Germany,Freelance,Mid,95789,No,Sql,1,0,1,4,1,3
+2024,Nlp Engineer,Canada,Big Tech,Mid,112534,No,Sql,1,0,0,4,0,3
+2022,Ml Engineer,India,Freelance,Entry,10628,No,Tensorflow,0,0,2,3,1,4
+2026,Nlp Engineer,Usa,Startup,Mid,146529,Yes,Pytorch,1,1,4,4,2,2
+2026,Data Analyst,Usa,Startup,Mid,109593,Yes,Pytorch,1,1,4,1,2,2
+2025,Nlp Engineer,Canada,Big Tech,Senior,196303,Yes,Pytorch,2,1,0,4,0,2
+2025,Data Scientist,Uk,Freelance,Senior,134422,Yes,Nlp,2,1,3,2,1,0
+2023,Data Scientist,Germany,Startup,Senior,138260,No,Pytorch,2,0,1,2,2,2
+2024,Data Analyst,India,Freelance,Entry,21572,Yes,Python,0,1,2,1,1,1
+2026,Ai Engineer,Canada,Freelance,Mid,130461,Yes,Nlp,1,1,0,0,1,0
+2023,Data Analyst,India,Freelance,Entry,14844,Yes,Nlp,0,1,2,1,1,0
+2022,Nlp Engineer,Germany,Big Tech,Entry,59001,No,Pytorch,0,0,1,4,0,2
+2025,Nlp Engineer,India,Startup,Mid,41867,Yes,Pytorch,1,1,2,4,2,2
+2022,Ai Engineer,Usa,Big Tech,Senior,215737,Yes,Tensorflow,2,1,4,0,0,4
+2025,Ai Engineer,Canada,Freelance,Entry,42846,Yes,Pytorch,0,1,0,0,1,2
+2024,Data Scientist,Canada,Startup,Mid,95644,No,Sql,1,0,0,2,2,3
+2023,Data Analyst,Uk,Startup,Senior,151132,Yes,Sql,2,1,3,1,2,3
+2023,Ml Engineer,Canada,Big Tech,Entry,31039,No,Nlp,0,0,0,3,0,0
+2022,Nlp Engineer,Usa,Big Tech,Mid,119945,No,Pytorch,1,0,4,4,0,2
+2023,Nlp Engineer,Germany,Big Tech,Entry,63571,No,Pytorch,0,0,1,4,0,2
+2026,Data Scientist,Canada,Big Tech,Mid,103456,No,Tensorflow,1,0,0,2,0,4
+2022,Data Scientist,Uk,Big Tech,Senior,158066,No,Sql,2,0,3,2,0,3
+2026,Ai Engineer,Uk,Big Tech,Mid,92379,No,Pytorch,1,0,3,0,0,2
+2023,Data Analyst,Germany,Big Tech,Mid,98491,Yes,Nlp,1,1,1,1,0,0
+2023,Data Scientist,Germany,Startup,Senior,159457,Yes,Sql,2,1,1,2,2,3
+2023,Data Analyst,Usa,Startup,Mid,89455,No,Pytorch,1,0,4,1,2,2
+2024,Ai Engineer,Canada,Freelance,Entry,53025,Yes,Python,0,1,0,0,1,1
+2023,Ai Engineer,India,Freelance,Entry,19792,No,Tensorflow,0,0,2,0,1,4
+2024,Nlp Engineer,Canada,Big Tech,Mid,100032,No,Nlp,1,0,0,4,0,0
+2023,Nlp Engineer,Canada,Freelance,Senior,196808,No,Tensorflow,2,0,0,4,1,4
+2024,Nlp Engineer,India,Freelance,Mid,33989,No,Pytorch,1,0,2,4,1,2
+2023,Ml Engineer,Germany,Big Tech,Senior,193196,Yes,Python,2,1,1,3,0,1
+2023,Ai Engineer,Uk,Big Tech,Mid,117213,No,Tensorflow,1,0,3,0,0,4
+2025,Ai Engineer,Canada,Freelance,Mid,81609,Yes,Sql,1,1,0,0,1,3
+2023,Ai Engineer,Usa,Startup,Entry,59826,Yes,Pytorch,0,1,4,0,2,2
+2026,Data Scientist,Usa,Big Tech,Senior,178360,Yes,Python,2,1,4,2,0,1
+2025,Ai Engineer,Uk,Startup,Senior,177162,Yes,Sql,2,1,3,0,2,3
+2026,Ml Engineer,Usa,Startup,Senior,233977,No,Pytorch,2,0,4,3,2,2
+2025,Nlp Engineer,Germany,Freelance,Mid,116290,Yes,Nlp,1,1,1,4,1,0
+2026,Data Analyst,Canada,Big Tech,Senior,206502,No,Pytorch,2,0,0,1,0,2
+2026,Ml Engineer,Usa,Big Tech,Mid,113118,Yes,Tensorflow,1,1,4,3,0,4
+2022,Data Scientist,Canada,Startup,Mid,104361,Yes,Pytorch,1,1,0,2,2,2
+2025,Ai Engineer,Usa,Big Tech,Mid,97697,Yes,Nlp,1,1,4,0,0,0
+2024,Ml Engineer,India,Freelance,Mid,30550,No,Pytorch,1,0,2,3,1,2
+2023,Ai Engineer,Usa,Big Tech,Senior,221135,No,Tensorflow,2,0,4,0,0,4
+2026,Ai Engineer,India,Startup,Entry,12781,Yes,Pytorch,0,1,2,0,2,2
+2026,Data Analyst,Germany,Freelance,Senior,155114,Yes,Sql,2,1,1,1,1,3
+2022,Nlp Engineer,Usa,Startup,Entry,50034,No,Python,0,0,4,4,2,1
+2023,Data Scientist,Uk,Startup,Mid,90647,No,Pytorch,1,0,3,2,2,2
+2024,Data Analyst,Usa,Big Tech,Entry,38446,No,Python,0,0,4,1,0,1
+2026,Data Analyst,Uk,Startup,Mid,125708,Yes,Sql,1,1,3,1,2,3
+2025,Data Analyst,Uk,Freelance,Entry,36358,Yes,Nlp,0,1,3,1,1,0
+2023,Data Analyst,India,Freelance,Mid,28157,Yes,Nlp,1,1,2,1,1,0
+2026,Data Scientist,Germany,Big Tech,Senior,157982,Yes,Sql,2,1,1,2,0,3
+2022,Ml Engineer,India,Big Tech,Entry,12387,Yes,Pytorch,0,1,2,3,0,2
+2023,Data Scientist,Usa,Freelance,Senior,206794,Yes,Tensorflow,2,1,4,2,1,4
+2022,Ml Engineer,Uk,Big Tech,Entry,46395,Yes,Python,0,1,3,3,0,1
+2024,Ml Engineer,Canada,Startup,Entry,59766,No,Pytorch,0,0,0,3,2,2
+2023,Data Scientist,India,Big Tech,Senior,71557,Yes,Pytorch,2,1,2,2,0,2
+2025,Nlp Engineer,Germany,Freelance,Senior,172852,Yes,Nlp,2,1,1,4,1,0
+2024,Ai Engineer,India,Big Tech,Senior,49805,Yes,Pytorch,2,1,2,0,0,2
+2024,Ai Engineer,Canada,Big Tech,Mid,127477,No,Sql,1,0,0,0,0,3
+2022,Nlp Engineer,Germany,Freelance,Entry,45118,No,Sql,0,0,1,4,1,3
+2026,Data Analyst,Canada,Startup,Senior,168884,No,Python,2,0,0,1,2,1
+2022,Nlp Engineer,Usa,Startup,Entry,41219,Yes,Python,0,1,4,4,2,1
+2025,Ml Engineer,Usa,Startup,Senior,197737,No,Python,2,0,4,3,2,1
+2024,Ml Engineer,Canada,Freelance,Entry,23985,No,Python,0,0,0,3,1,1
+2025,Data Scientist,Germany,Freelance,Senior,158605,Yes,Nlp,2,1,1,2,1,0
+2024,Nlp Engineer,Usa,Freelance,Entry,51890,Yes,Python,0,1,4,4,1,1
+2023,Nlp Engineer,India,Startup,Entry,21793,Yes,Nlp,0,1,2,4,2,0
+2026,Data Analyst,Usa,Freelance,Senior,195080,No,Python,2,0,4,1,1,1
+2023,Ml Engineer,Canada,Big Tech,Senior,149920,No,Tensorflow,2,0,0,3,0,4
+2024,Nlp Engineer,Germany,Big Tech,Mid,125556,No,Nlp,1,0,1,4,0,0
+2023,Nlp Engineer,Canada,Startup,Mid,125115,No,Pytorch,1,0,0,4,2,2
+2025,Data Analyst,Usa,Freelance,Entry,50235,Yes,Tensorflow,0,1,4,1,1,4
+2022,Ai Engineer,Uk,Startup,Mid,121618,No,Nlp,1,0,3,0,2,0
+2026,Nlp Engineer,Canada,Freelance,Entry,30105,No,Sql,0,0,0,4,1,3
+2023,Ai Engineer,Germany,Freelance,Entry,38795,No,Python,0,0,1,0,1,1
+2026,Data Analyst,Canada,Startup,Senior,162470,No,Sql,2,0,0,1,2,3
+2025,Nlp Engineer,Usa,Freelance,Senior,218260,No,Python,2,0,4,4,1,1
+2022,Ai Engineer,Germany,Big Tech,Mid,128702,Yes,Nlp,1,1,1,0,0,0
+2022,Data Analyst,Usa,Big Tech,Senior,201999,Yes,Tensorflow,2,1,4,1,0,4
+2026,Ml Engineer,Uk,Startup,Senior,186271,Yes,Sql,2,1,3,3,2,3
+2025,Ai Engineer,India,Startup,Entry,16812,Yes,Nlp,0,1,2,0,2,0
+2025,Ai Engineer,Usa,Big Tech,Senior,215455,Yes,Sql,2,1,4,0,0,3
+2025,Nlp Engineer,Uk,Big Tech,Mid,80136,Yes,Sql,1,1,3,4,0,3
+2022,Ai Engineer,India,Big Tech,Senior,50949,No,Pytorch,2,0,2,0,0,2
+2024,Ai Engineer,Uk,Big Tech,Mid,113247,No,Sql,1,0,3,0,0,3
+2024,Nlp Engineer,India,Freelance,Entry,19546,Yes,Sql,0,1,2,4,1,3
+2024,Ml Engineer,Usa,Startup,Senior,208907,Yes,Tensorflow,2,1,4,3,2,4
+2022,Ai Engineer,Usa,Big Tech,Mid,79937,Yes,Nlp,1,1,4,0,0,0
+2023,Ml Engineer,Canada,Freelance,Mid,105403,Yes,Python,1,1,0,3,1,1
+2025,Nlp Engineer,Canada,Startup,Mid,73529,Yes,Nlp,1,1,0,4,2,0
+2024,Data Scientist,India,Freelance,Entry,9745,No,Tensorflow,0,0,2,2,1,4
+2022,Data Scientist,Germany,Freelance,Mid,93443,Yes,Tensorflow,1,1,1,2,1,4
+2025,Nlp Engineer,Canada,Startup,Entry,37987,Yes,Python,0,1,0,4,2,1
+2023,Nlp Engineer,Germany,Big Tech,Mid,119662,Yes,Tensorflow,1,1,1,4,0,4
+2024,Ai Engineer,Germany,Startup,Senior,136469,No,Pytorch,2,0,1,0,2,2
+2022,Nlp Engineer,Germany,Startup,Entry,46638,Yes,Python,0,1,1,4,2,1
+2025,Nlp Engineer,Canada,Freelance,Senior,156114,Yes,Pytorch,2,1,0,4,1,2
+2024,Nlp Engineer,Germany,Big Tech,Senior,179036,Yes,Nlp,2,1,1,4,0,0
+2026,Ml Engineer,Uk,Big Tech,Senior,141749,No,Sql,2,0,3,3,0,3
+2026,Ml Engineer,Germany,Startup,Senior,140533,Yes,Tensorflow,2,1,1,3,2,4
+2023,Data Scientist,Germany,Big Tech,Mid,97935,No,Sql,1,0,1,2,0,3
+2023,Data Scientist,Uk,Startup,Entry,41237,Yes,Nlp,0,1,3,2,2,0
+2023,Ml Engineer,Usa,Big Tech,Entry,66604,No,Tensorflow,0,0,4,3,0,4
+2023,Data Analyst,India,Big Tech,Entry,12293,Yes,Pytorch,0,1,2,1,0,2
+2022,Ai Engineer,India,Startup,Senior,53362,Yes,Sql,2,1,2,0,2,3
+2025,Nlp Engineer,India,Freelance,Mid,47267,No,Pytorch,1,0,2,4,1,2
+2022,Nlp Engineer,India,Freelance,Mid,40030,Yes,Nlp,1,1,2,4,1,0
+2022,Data Analyst,India,Startup,Entry,21597,Yes,Nlp,0,1,2,1,2,0
+2025,Nlp Engineer,Usa,Startup,Mid,111910,No,Tensorflow,1,0,4,4,2,4
+2025,Ml Engineer,India,Big Tech,Senior,61552,Yes,Pytorch,2,1,2,3,0,2
+2025,Data Scientist,Canada,Startup,Entry,67122,Yes,Pytorch,0,1,0,2,2,2
+2025,Ai Engineer,India,Startup,Entry,19892,Yes,Pytorch,0,1,2,0,2,2
+2022,Ai Engineer,Germany,Freelance,Senior,184860,Yes,Python,2,1,1,0,1,1
+2022,Data Analyst,Germany,Startup,Senior,189027,Yes,Pytorch,2,1,1,1,2,2
+2026,Data Analyst,Usa,Startup,Mid,152231,Yes,Sql,1,1,4,1,2,3
+2023,Ml Engineer,Usa,Big Tech,Mid,140206,No,Tensorflow,1,0,4,3,0,4
+2023,Data Scientist,Uk,Startup,Entry,40245,No,Pytorch,0,0,3,2,2,2
+2026,Data Scientist,Canada,Big Tech,Entry,39344,No,Pytorch,0,0,0,2,0,2
+2025,Data Analyst,Usa,Freelance,Senior,231156,No,Nlp,2,0,4,1,1,0
+2026,Ml Engineer,Usa,Startup,Entry,30690,Yes,Sql,0,1,4,3,2,3
+2022,Nlp Engineer,Canada,Big Tech,Mid,72694,No,Sql,1,0,0,4,0,3
+2023,Ai Engineer,Canada,Freelance,Senior,197335,Yes,Pytorch,2,1,0,0,1,2
+2026,Ai Engineer,Usa,Startup,Mid,109400,No,Python,1,0,4,0,2,1
+2025,Nlp Engineer,Usa,Big Tech,Mid,88394,No,Tensorflow,1,0,4,4,0,4
+2026,Data Analyst,Canada,Startup,Senior,142384,Yes,Nlp,2,1,0,1,2,0
+2026,Data Scientist,India,Freelance,Senior,66528,No,Pytorch,2,0,2,2,1,2
+2026,Ai Engineer,Germany,Freelance,Senior,176283,No,Nlp,2,0,1,0,1,0
+2025,Data Analyst,Uk,Freelance,Entry,42940,Yes,Python,0,1,3,1,1,1
+2025,Data Scientist,Uk,Freelance,Mid,69279,No,Nlp,1,0,3,2,1,0
+2023,Data Scientist,Uk,Freelance,Mid,122964,No,Tensorflow,1,0,3,2,1,4
+2026,Nlp Engineer,Germany,Startup,Entry,46026,Yes,Sql,0,1,1,4,2,3
+2023,Ai Engineer,Germany,Freelance,Mid,123472,Yes,Pytorch,1,1,1,0,1,2
+2023,Data Analyst,Canada,Big Tech,Mid,124965,No,Nlp,1,0,0,1,0,0
+2024,Nlp Engineer,Canada,Startup,Entry,66516,No,Python,0,0,0,4,2,1
+2023,Ai Engineer,Usa,Big Tech,Mid,149769,No,Sql,1,0,4,0,0,3
+2026,Data Scientist,Germany,Freelance,Mid,85571,Yes,Pytorch,1,1,1,2,1,2
+2023,Ai Engineer,India,Big Tech,Entry,21764,Yes,Tensorflow,0,1,2,0,0,4
+2022,Ml Engineer,Usa,Big Tech,Senior,197120,Yes,Sql,2,1,4,3,0,3
+2024,Data Analyst,Canada,Big Tech,Mid,126992,Yes,Nlp,1,1,0,1,0,0
+2023,Ml Engineer,Usa,Big Tech,Mid,87868,No,Python,1,0,4,3,0,1
+2026,Data Scientist,Germany,Big Tech,Entry,29431,No,Python,0,0,1,2,0,1
+2026,Ai Engineer,Uk,Big Tech,Entry,35879,No,Pytorch,0,0,3,0,0,2
+2022,Ai Engineer,Uk,Startup,Mid,67098,Yes,Sql,1,1,3,0,2,3
+2026,Ai Engineer,Canada,Big Tech,Mid,122083,No,Nlp,1,0,0,0,0,0
+2023,Ml Engineer,Usa,Big Tech,Senior,193796,Yes,Sql,2,1,4,3,0,3
+2022,Data Analyst,Usa,Startup,Mid,85335,No,Sql,1,0,4,1,2,3
+2026,Nlp Engineer,India,Freelance,Mid,32711,Yes,Nlp,1,1,2,4,1,0
+2022,Data Analyst,Canada,Startup,Entry,58291,No,Pytorch,0,0,0,1,2,2
+2025,Ml Engineer,Uk,Startup,Senior,158200,No,Sql,2,0,3,3,2,3
+2024,Ai Engineer,India,Big Tech,Entry,9713,No,Pytorch,0,0,2,0,0,2
+2025,Ml Engineer,Germany,Big Tech,Senior,168616,Yes,Pytorch,2,1,1,3,0,2
+2022,Ai Engineer,Canada,Freelance,Entry,45768,No,Nlp,0,0,0,0,1,0
+2025,Ml Engineer,Canada,Startup,Senior,166925,Yes,Tensorflow,2,1,0,3,2,4
+2023,Nlp Engineer,India,Big Tech,Senior,66196,Yes,Sql,2,1,2,4,0,3
+2022,Nlp Engineer,India,Startup,Senior,56529,Yes,Pytorch,2,1,2,4,2,2
+2023,Ai Engineer,India,Startup,Senior,69340,No,Tensorflow,2,0,2,0,2,4
+2025,Data Scientist,Usa,Startup,Entry,75479,Yes,Sql,0,1,4,2,2,3
+2023,Data Analyst,Canada,Big Tech,Mid,102700,Yes,Tensorflow,1,1,0,1,0,4
+2024,Nlp Engineer,Germany,Big Tech,Senior,174007,Yes,Nlp,2,1,1,4,0,0
+2026,Data Analyst,Uk,Big Tech,Entry,48616,Yes,Python,0,1,3,1,0,1
+2026,Ai Engineer,Usa,Big Tech,Entry,46040,No,Tensorflow,0,0,4,0,0,4
+2025,Data Analyst,India,Big Tech,Senior,52545,No,Sql,2,0,2,1,0,3
+2023,Nlp Engineer,India,Big Tech,Mid,31562,Yes,Sql,1,1,2,4,0,3
+2022,Data Scientist,Usa,Startup,Senior,193207,Yes,Python,2,1,4,2,2,1
+2023,Data Analyst,India,Freelance,Senior,52713,No,Nlp,2,0,2,1,1,0
+2025,Nlp Engineer,India,Big Tech,Mid,28870,Yes,Nlp,1,1,2,4,0,0
+2025,Ml Engineer,Canada,Big Tech,Mid,112436,Yes,Python,1,1,0,3,0,1
+2026,Data Analyst,Germany,Startup,Senior,137771,Yes,Nlp,2,1,1,1,2,0
+2024,Data Analyst,Canada,Startup,Senior,156481,No,Python,2,0,0,1,2,1
+2026,Nlp Engineer,Germany,Freelance,Entry,46765,Yes,Pytorch,0,1,1,4,1,2
+2025,Nlp Engineer,India,Freelance,Senior,57251,No,Tensorflow,2,0,2,4,1,4
+2023,Data Scientist,Canada,Freelance,Mid,88628,No,Nlp,1,0,0,2,1,0
+2023,Nlp Engineer,Usa,Freelance,Mid,102434,Yes,Sql,1,1,4,4,1,3
+2026,Data Scientist,Germany,Big Tech,Entry,42254,No,Python,0,0,1,2,0,1
+2022,Nlp Engineer,Uk,Freelance,Senior,164198,No,Sql,2,0,3,4,1,3
+2024,Ml Engineer,India,Startup,Senior,50212,Yes,Nlp,2,1,2,3,2,0
+2023,Data Analyst,India,Big Tech,Entry,19538,Yes,Sql,0,1,2,1,0,3
+2026,Ai Engineer,Usa,Freelance,Mid,82474,No,Pytorch,1,0,4,0,1,2
+2025,Ai Engineer,India,Freelance,Senior,65917,No,Pytorch,2,0,2,0,1,2
+2024,Ml Engineer,Canada,Big Tech,Entry,44764,No,Tensorflow,0,0,0,3,0,4
+2026,Data Scientist,Usa,Freelance,Senior,192786,No,Tensorflow,2,0,4,2,1,4
+2024,Ai Engineer,Usa,Big Tech,Senior,195284,Yes,Nlp,2,1,4,0,0,0
+2023,Nlp Engineer,Germany,Freelance,Senior,171476,Yes,Python,2,1,1,4,1,1
+2022,Data Scientist,India,Startup,Senior,59690,No,Sql,2,0,2,2,2,3
+2024,Ai Engineer,Uk,Startup,Entry,28627,Yes,Nlp,0,1,3,0,2,0
+2022,Data Scientist,Usa,Freelance,Entry,58029,Yes,Python,0,1,4,2,1,1
+2023,Ai Engineer,Germany,Big Tech,Senior,164687,No,Pytorch,2,0,1,0,0,2
+2024,Ai Engineer,Uk,Startup,Mid,93595,No,Python,1,0,3,0,2,1
+2024,Ai Engineer,Uk,Big Tech,Entry,57447,No,Sql,0,0,3,0,0,3
+2025,Data Scientist,Uk,Freelance,Mid,110259,Yes,Pytorch,1,1,3,2,1,2
+2024,Data Scientist,Usa,Startup,Entry,74675,No,Python,0,0,4,2,2,1
+2025,Ml Engineer,Usa,Startup,Senior,168915,No,Pytorch,2,0,4,3,2,2
+2026,Data Scientist,Canada,Freelance,Mid,101863,Yes,Nlp,1,1,0,2,1,0
+2023,Data Scientist,India,Freelance,Mid,38869,No,Tensorflow,1,0,2,2,1,4
+2024,Data Analyst,Usa,Freelance,Senior,201548,No,Python,2,0,4,1,1,1
+2025,Ai Engineer,Uk,Startup,Senior,179631,Yes,Tensorflow,2,1,3,0,2,4
+2025,Data Scientist,Germany,Big Tech,Entry,53573,Yes,Python,0,1,1,2,0,1
+2023,Data Scientist,Canada,Startup,Mid,73747,No,Pytorch,1,0,0,2,2,2
+2026,Data Analyst,Usa,Startup,Mid,106771,Yes,Pytorch,1,1,4,1,2,2
+2022,Ml Engineer,Canada,Big Tech,Senior,193849,Yes,Python,2,1,0,3,0,1
+2022,Ml Engineer,India,Freelance,Entry,20352,Yes,Sql,0,1,2,3,1,3
+2023,Data Scientist,Uk,Freelance,Entry,44155,Yes,Pytorch,0,1,3,2,1,2
+2026,Ml Engineer,Canada,Startup,Entry,31604,Yes,Python,0,1,0,3,2,1
+2023,Data Analyst,Germany,Freelance,Senior,140707,Yes,Tensorflow,2,1,1,1,1,4
+2023,Data Scientist,Canada,Startup,Mid,78099,Yes,Pytorch,1,1,0,2,2,2
+2023,Ai Engineer,Canada,Startup,Mid,112862,Yes,Python,1,1,0,0,2,1
+2026,Data Analyst,Uk,Startup,Mid,66457,Yes,Python,1,1,3,1,2,1
+2026,Ai Engineer,India,Freelance,Mid,29404,No,Nlp,1,0,2,0,1,0
+2025,Data Analyst,Uk,Startup,Senior,144975,No,Nlp,2,0,3,1,2,0
+2022,Ai Engineer,Germany,Big Tech,Entry,62205,Yes,Nlp,0,1,1,0,0,0
+2022,Nlp Engineer,Germany,Freelance,Senior,187532,Yes,Tensorflow,2,1,1,4,1,4
+2022,Ml Engineer,Usa,Startup,Senior,171021,Yes,Python,2,1,4,3,2,1
+2022,Ai Engineer,Germany,Startup,Mid,90098,No,Python,1,0,1,0,2,1
+2022,Data Scientist,Canada,Startup,Entry,25189,Yes,Python,0,1,0,2,2,1
+2023,Data Analyst,Canada,Freelance,Mid,83978,No,Sql,1,0,0,1,1,3
+2022,Ai Engineer,Uk,Startup,Entry,51742,No,Sql,0,0,3,0,2,3
+2022,Data Analyst,Canada,Big Tech,Entry,55848,No,Sql,0,0,0,1,0,3
+2025,Ai Engineer,Uk,Big Tech,Senior,157850,No,Sql,2,0,3,0,0,3
+2024,Ml Engineer,Usa,Freelance,Senior,167628,Yes,Pytorch,2,1,4,3,1,2
+2025,Data Analyst,Uk,Big Tech,Entry,43277,Yes,Nlp,0,1,3,1,0,0
+2026,Ml Engineer,Usa,Big Tech,Senior,174439,No,Pytorch,2,0,4,3,0,2
+2024,Data Scientist,India,Freelance,Entry,14496,Yes,Nlp,0,1,2,2,1,0
+2023,Nlp Engineer,Usa,Big Tech,Entry,29412,Yes,Pytorch,0,1,4,4,0,2
+2026,Data Analyst,India,Freelance,Entry,19860,Yes,Nlp,0,1,2,1,1,0
+2022,Data Analyst,Uk,Startup,Mid,83233,Yes,Python,1,1,3,1,2,1
+2025,Ai Engineer,Uk,Freelance,Mid,119871,Yes,Pytorch,1,1,3,0,1,2
+2025,Ml Engineer,India,Startup,Mid,42452,Yes,Python,1,1,2,3,2,1
+2025,Ai Engineer,Canada,Startup,Mid,125742,Yes,Python,1,1,0,0,2,1
+2026,Ai Engineer,Usa,Freelance,Senior,160392,Yes,Pytorch,2,1,4,0,1,2
+2024,Data Analyst,Canada,Startup,Mid,82208,Yes,Nlp,1,1,0,1,2,0
+2023,Ml Engineer,Germany,Startup,Senior,166493,Yes,Sql,2,1,1,3,2,3
+2024,Ai Engineer,Germany,Freelance,Senior,135925,Yes,Tensorflow,2,1,1,0,1,4
+2024,Data Analyst,India,Freelance,Senior,66607,No,Pytorch,2,0,2,1,1,2
+2026,Ai Engineer,Usa,Startup,Mid,84830,Yes,Tensorflow,1,1,4,0,2,4
+2022,Data Scientist,Uk,Big Tech,Entry,32665,Yes,Nlp,0,1,3,2,0,0
+2022,Ai Engineer,India,Freelance,Senior,57088,No,Pytorch,2,0,2,0,1,2
+2022,Ai Engineer,Uk,Startup,Entry,38747,No,Pytorch,0,0,3,0,2,2
+2026,Ai Engineer,Germany,Big Tech,Senior,171538,No,Pytorch,2,0,1,0,0,2
+2024,Nlp Engineer,Uk,Big Tech,Entry,40742,No,Tensorflow,0,0,3,4,0,4
+2022,Ml Engineer,Germany,Big Tech,Mid,110596,No,Sql,1,0,1,3,0,3
+2023,Ml Engineer,Uk,Startup,Entry,24965,Yes,Pytorch,0,1,3,3,2,2
+2024,Ai Engineer,Uk,Startup,Senior,154848,No,Sql,2,0,3,0,2,3
+2024,Data Analyst,Canada,Startup,Senior,139877,No,Pytorch,2,0,0,1,2,2
+2023,Data Analyst,Germany,Startup,Entry,61371,No,Pytorch,0,0,1,1,2,2
+2024,Nlp Engineer,Uk,Freelance,Senior,181679,Yes,Pytorch,2,1,3,4,1,2
+2022,Ml Engineer,Canada,Startup,Mid,99269,Yes,Pytorch,1,1,0,3,2,2
+2024,Data Scientist,Germany,Startup,Senior,169950,Yes,Tensorflow,2,1,1,2,2,4
+2023,Data Scientist,Usa,Freelance,Mid,121602,Yes,Pytorch,1,1,4,2,1,2
+2024,Nlp Engineer,Canada,Freelance,Entry,50211,No,Tensorflow,0,0,0,4,1,4
+2025,Ai Engineer,Usa,Big Tech,Mid,104247,Yes,Sql,1,1,4,0,0,3
+2025,Data Analyst,India,Big Tech,Entry,19110,No,Sql,0,0,2,1,0,3
+2026,Nlp Engineer,Usa,Startup,Entry,51833,No,Python,0,0,4,4,2,1
+2026,Data Analyst,Usa,Startup,Mid,113314,No,Nlp,1,0,4,1,2,0
+2023,Ml Engineer,Uk,Big Tech,Mid,101366,No,Nlp,1,0,3,3,0,0
+2024,Data Analyst,Canada,Freelance,Mid,71021,Yes,Sql,1,1,0,1,1,3
+2024,Ai Engineer,India,Startup,Senior,52702,No,Sql,2,0,2,0,2,3
+2022,Data Scientist,Germany,Big Tech,Entry,65172,No,Nlp,0,0,1,2,0,0
+2025,Ai Engineer,India,Freelance,Entry,17783,Yes,Tensorflow,0,1,2,0,1,4
+2023,Nlp Engineer,Usa,Startup,Mid,152829,Yes,Tensorflow,1,1,4,4,2,4
+2023,Data Scientist,Germany,Big Tech,Mid,69511,No,Nlp,1,0,1,2,0,0
+2022,Nlp Engineer,Uk,Freelance,Entry,28812,Yes,Nlp,0,1,3,4,1,0
+2024,Ai Engineer,Germany,Big Tech,Senior,170525,No,Sql,2,0,1,0,0,3
+2022,Ml Engineer,Canada,Big Tech,Mid,100049,Yes,Python,1,1,0,3,0,1
+2023,Ml Engineer,Canada,Startup,Entry,65103,Yes,Pytorch,0,1,0,3,2,2
+2025,Data Scientist,Usa,Startup,Entry,66852,No,Sql,0,0,4,2,2,3
+2025,Nlp Engineer,Canada,Big Tech,Entry,45962,Yes,Sql,0,1,0,4,0,3
+2023,Ml Engineer,Uk,Big Tech,Entry,37127,No,Python,0,0,3,3,0,1
+2022,Data Scientist,India,Big Tech,Entry,13147,Yes,Pytorch,0,1,2,2,0,2
+2022,Ai Engineer,Usa,Startup,Mid,142285,Yes,Nlp,1,1,4,0,2,0
+2023,Nlp Engineer,Uk,Startup,Senior,138543,Yes,Tensorflow,2,1,3,4,2,4
+2026,Ai Engineer,Germany,Startup,Senior,173107,Yes,Python,2,1,1,0,2,1
+2026,Data Scientist,Canada,Startup,Senior,150945,Yes,Python,2,1,0,2,2,1
+2023,Nlp Engineer,India,Big Tech,Senior,59525,Yes,Sql,2,1,2,4,0,3
+2024,Data Analyst,India,Startup,Senior,50958,No,Python,2,0,2,1,2,1
+2025,Data Scientist,Canada,Startup,Mid,122112,Yes,Python,1,1,0,2,2,1
+2024,Data Analyst,Usa,Big Tech,Mid,129151,No,Pytorch,1,0,4,1,0,2
+2023,Nlp Engineer,India,Big Tech,Mid,46459,No,Tensorflow,1,0,2,4,0,4
+2023,Data Scientist,India,Freelance,Entry,18390,Yes,Python,0,1,2,2,1,1
+2023,Data Analyst,India,Freelance,Senior,71394,Yes,Python,2,1,2,1,1,1
+2024,Ml Engineer,Germany,Startup,Senior,148787,No,Pytorch,2,0,1,3,2,2
+2024,Nlp Engineer,Canada,Big Tech,Senior,173860,No,Pytorch,2,0,0,4,0,2
+2026,Ai Engineer,Uk,Big Tech,Entry,30807,No,Sql,0,0,3,0,0,3
+2023,Data Scientist,Usa,Freelance,Entry,31812,Yes,Sql,0,1,4,2,1,3
+2025,Nlp Engineer,Germany,Startup,Mid,120799,No,Pytorch,1,0,1,4,2,2
+2023,Ai Engineer,India,Big Tech,Senior,57007,Yes,Python,2,1,2,0,0,1
+2025,Data Scientist,India,Big Tech,Mid,35601,Yes,Python,1,1,2,2,0,1
+2023,Nlp Engineer,Germany,Freelance,Entry,57429,No,Pytorch,0,0,1,4,1,2
+2025,Data Scientist,Canada,Freelance,Mid,120653,No,Pytorch,1,0,0,2,1,2
+2026,Ml Engineer,Canada,Startup,Mid,106282,No,Nlp,1,0,0,3,2,0
+2024,Ai Engineer,Germany,Startup,Entry,64565,No,Tensorflow,0,0,1,0,2,4
+2026,Data Scientist,Germany,Big Tech,Entry,52864,No,Tensorflow,0,0,1,2,0,4
+2022,Ml Engineer,Uk,Startup,Senior,138122,Yes,Tensorflow,2,1,3,3,2,4
+2022,Ai Engineer,Uk,Startup,Senior,165226,No,Nlp,2,0,3,0,2,0
+2026,Data Analyst,Germany,Startup,Senior,133602,No,Pytorch,2,0,1,1,2,2
+2026,Data Analyst,Germany,Freelance,Entry,57205,Yes,Tensorflow,0,1,1,1,1,4
+2025,Nlp Engineer,Germany,Startup,Senior,163430,Yes,Pytorch,2,1,1,4,2,2
+2022,Nlp Engineer,Uk,Big Tech,Mid,87433,No,Sql,1,0,3,4,0,3
+2026,Data Scientist,Canada,Startup,Senior,143069,No,Pytorch,2,0,0,2,2,2
+2023,Ai Engineer,Usa,Freelance,Mid,146508,No,Nlp,1,0,4,0,1,0
+2024,Ml Engineer,India,Big Tech,Mid,35880,Yes,Python,1,1,2,3,0,1
+2026,Ml Engineer,Canada,Big Tech,Entry,58217,No,Nlp,0,0,0,3,0,0
+2022,Nlp Engineer,Uk,Big Tech,Mid,83328,No,Pytorch,1,0,3,4,0,2
+2025,Ai Engineer,Usa,Freelance,Entry,61137,No,Sql,0,0,4,0,1,3
+2024,Nlp Engineer,Uk,Big Tech,Entry,30186,Yes,Sql,0,1,3,4,0,3
+2024,Data Analyst,India,Freelance,Mid,40958,Yes,Sql,1,1,2,1,1,3
+2023,Ai Engineer,Uk,Startup,Mid,113482,Yes,Python,1,1,3,0,2,1
+2025,Data Scientist,Usa,Startup,Mid,103386,Yes,Pytorch,1,1,4,2,2,2
+2024,Data Scientist,India,Freelance,Entry,14187,Yes,Nlp,0,1,2,2,1,0
+2026,Nlp Engineer,Germany,Big Tech,Entry,39162,No,Tensorflow,0,0,1,4,0,4
+2026,Data Analyst,Uk,Big Tech,Entry,32400,Yes,Tensorflow,0,1,3,1,0,4
+2025,Data Analyst,Germany,Freelance,Entry,57349,Yes,Tensorflow,0,1,1,1,1,4
+2026,Data Analyst,India,Freelance,Entry,15280,Yes,Tensorflow,0,1,2,1,1,4
+2025,Ai Engineer,Germany,Startup,Senior,192660,Yes,Sql,2,1,1,0,2,3
+2024,Nlp Engineer,India,Big Tech,Senior,69292,Yes,Nlp,2,1,2,4,0,0
+2023,Data Analyst,India,Startup,Mid,31887,Yes,Tensorflow,1,1,2,1,2,4
+2023,Ml Engineer,India,Freelance,Mid,44691,No,Python,1,0,2,3,1,1
+2025,Data Analyst,India,Big Tech,Senior,69502,Yes,Sql,2,1,2,1,0,3
+2024,Nlp Engineer,Usa,Big Tech,Mid,140127,No,Pytorch,1,0,4,4,0,2
+2022,Data Scientist,Uk,Freelance,Mid,66221,Yes,Tensorflow,1,1,3,2,1,4
+2024,Nlp Engineer,Usa,Startup,Entry,47265,Yes,Nlp,0,1,4,4,2,0
+2025,Ai Engineer,India,Big Tech,Senior,52547,No,Tensorflow,2,0,2,0,0,4
+2023,Data Scientist,India,Big Tech,Entry,18315,Yes,Python,0,1,2,2,0,1
+2022,Nlp Engineer,Canada,Freelance,Entry,29705,No,Sql,0,0,0,4,1,3
+2022,Data Analyst,Canada,Big Tech,Senior,144711,No,Sql,2,0,0,1,0,3
+2026,Data Scientist,Usa,Freelance,Senior,194654,No,Python,2,0,4,2,1,1
+2023,Ml Engineer,Uk,Big Tech,Mid,93542,No,Sql,1,0,3,3,0,3
+2026,Ml Engineer,Germany,Freelance,Senior,145002,No,Sql,2,0,1,3,1,3
+2022,Ai Engineer,Germany,Startup,Senior,149900,No,Nlp,2,0,1,0,2,0
+2025,Data Scientist,Usa,Big Tech,Entry,53539,Yes,Pytorch,0,1,4,2,0,2
+2025,Nlp Engineer,Germany,Startup,Entry,62153,No,Sql,0,0,1,4,2,3
+2025,Ai Engineer,Canada,Freelance,Senior,157116,No,Tensorflow,2,0,0,0,1,4
+2025,Ai Engineer,Uk,Freelance,Entry,63846,Yes,Nlp,0,1,3,0,1,0
+2025,Ai Engineer,India,Startup,Entry,16318,No,Sql,0,0,2,0,2,3
+2024,Data Scientist,Germany,Startup,Entry,57987,No,Tensorflow,0,0,1,2,2,4
+2025,Ai Engineer,Germany,Freelance,Mid,88564,Yes,Tensorflow,1,1,1,0,1,4
+2025,Ml Engineer,Canada,Freelance,Senior,152238,Yes,Python,2,1,0,3,1,1
+2023,Ml Engineer,Usa,Big Tech,Mid,138144,No,Python,1,0,4,3,0,1
+2025,Data Scientist,India,Big Tech,Senior,59999,No,Python,2,0,2,2,0,1
+2023,Data Scientist,Germany,Startup,Entry,42480,Yes,Nlp,0,1,1,2,2,0
+2024,Nlp Engineer,Canada,Startup,Senior,195794,Yes,Pytorch,2,1,0,4,2,2
+2022,Ml Engineer,India,Freelance,Entry,16615,Yes,Pytorch,0,1,2,3,1,2
+2024,Nlp Engineer,Usa,Big Tech,Entry,28459,No,Pytorch,0,0,4,4,0,2
+2024,Nlp Engineer,Usa,Big Tech,Entry,64602,Yes,Sql,0,1,4,4,0,3
+2022,Ai Engineer,Germany,Startup,Senior,175418,No,Python,2,0,1,0,2,1
+2025,Ai Engineer,Uk,Startup,Mid,67478,Yes,Sql,1,1,3,0,2,3
+2025,Data Analyst,Germany,Freelance,Senior,153521,No,Pytorch,2,0,1,1,1,2
+2024,Nlp Engineer,Uk,Big Tech,Senior,158489,Yes,Pytorch,2,1,3,4,0,2
+2025,Data Analyst,India,Big Tech,Senior,50364,No,Tensorflow,2,0,2,1,0,4
+2026,Ml Engineer,India,Freelance,Mid,25060,No,Pytorch,1,0,2,3,1,2
+2023,Ml Engineer,India,Freelance,Senior,55620,No,Pytorch,2,0,2,3,1,2
+2022,Data Analyst,Germany,Startup,Entry,43655,No,Tensorflow,0,0,1,1,2,4
+2026,Data Scientist,Canada,Startup,Entry,61694,No,Pytorch,0,0,0,2,2,2
+2022,Data Analyst,Canada,Big Tech,Mid,113131,Yes,Python,1,1,0,1,0,1
+2025,Ml Engineer,Uk,Big Tech,Entry,28003,No,Tensorflow,0,0,3,3,0,4
+2026,Data Analyst,India,Freelance,Mid,46841,Yes,Sql,1,1,2,1,1,3
+2023,Data Scientist,Canada,Big Tech,Senior,178273,Yes,Python,2,1,0,2,0,1
+2025,Data Scientist,Usa,Startup,Senior,214939,No,Nlp,2,0,4,2,2,0
+2025,Ai Engineer,Canada,Freelance,Mid,129641,Yes,Sql,1,1,0,0,1,3
+2023,Data Scientist,Uk,Startup,Entry,35568,Yes,Pytorch,0,1,3,2,2,2
+2023,Ml Engineer,India,Freelance,Senior,55888,No,Sql,2,0,2,3,1,3
+2025,Data Analyst,Usa,Startup,Entry,38985,No,Pytorch,0,0,4,1,2,2
+2025,Data Scientist,India,Freelance,Entry,13277,No,Python,0,0,2,2,1,1
+2024,Data Scientist,Usa,Freelance,Senior,228298,No,Nlp,2,0,4,2,1,0
+2026,Nlp Engineer,Germany,Startup,Mid,101042,No,Sql,1,0,1,4,2,3
+2022,Nlp Engineer,Usa,Big Tech,Senior,161410,No,Pytorch,2,0,4,4,0,2
+2025,Data Scientist,India,Freelance,Senior,66284,No,Python,2,0,2,2,1,1
+2023,Ai Engineer,Uk,Big Tech,Mid,82732,Yes,Nlp,1,1,3,0,0,0
+2024,Nlp Engineer,India,Startup,Mid,34927,No,Pytorch,1,0,2,4,2,2
+2023,Nlp Engineer,Uk,Big Tech,Senior,166810,Yes,Sql,2,1,3,4,0,3
+2023,Ml Engineer,Canada,Big Tech,Entry,54350,Yes,Sql,0,1,0,3,0,3
+2026,Data Scientist,Usa,Big Tech,Mid,135671,Yes,Nlp,1,1,4,2,0,0
+2022,Data Scientist,Germany,Big Tech,Entry,38341,Yes,Pytorch,0,1,1,2,0,2
+2024,Ai Engineer,Germany,Startup,Senior,142897,Yes,Python,2,1,1,0,2,1
+2025,Data Analyst,Usa,Startup,Senior,229131,Yes,Nlp,2,1,4,1,2,0
+2022,Nlp Engineer,Usa,Startup,Senior,173498,No,Sql,2,0,4,4,2,3
+2024,Data Analyst,Canada,Big Tech,Senior,186768,No,Tensorflow,2,0,0,1,0,4
+2023,Data Scientist,Uk,Big Tech,Mid,83684,No,Tensorflow,1,0,3,2,0,4
+2024,Nlp Engineer,Uk,Startup,Mid,117558,No,Tensorflow,1,0,3,4,2,4
+2023,Ml Engineer,Canada,Big Tech,Entry,33399,No,Pytorch,0,0,0,3,0,2
+2025,Nlp Engineer,Germany,Startup,Mid,121519,Yes,Python,1,1,1,4,2,1
+2024,Ai Engineer,India,Startup,Mid,34309,Yes,Sql,1,1,2,0,2,3
+2026,Data Scientist,Canada,Big Tech,Mid,135757,No,Tensorflow,1,0,0,2,0,4
+2024,Data Scientist,Germany,Freelance,Senior,161119,No,Sql,2,0,1,2,1,3
+2026,Nlp Engineer,Canada,Freelance,Mid,135900,No,Sql,1,0,0,4,1,3
+2024,Data Scientist,Usa,Freelance,Mid,139776,Yes,Nlp,1,1,4,2,1,0
+2026,Ai Engineer,Uk,Startup,Senior,169582,No,Sql,2,0,3,0,2,3
+2022,Data Scientist,Canada,Freelance,Mid,131721,No,Pytorch,1,0,0,2,1,2
+2026,Data Scientist,Usa,Big Tech,Mid,108199,Yes,Python,1,1,4,2,0,1
+2025,Ai Engineer,Canada,Freelance,Entry,57151,Yes,Tensorflow,0,1,0,0,1,4
+2024,Ai Engineer,Canada,Freelance,Entry,51462,Yes,Python,0,1,0,0,1,1
+2024,Nlp Engineer,Canada,Startup,Mid,76384,No,Pytorch,1,0,0,4,2,2
+2022,Data Scientist,Usa,Big Tech,Entry,66574,Yes,Tensorflow,0,1,4,2,0,4
+2026,Data Analyst,Canada,Freelance,Senior,157873,No,Pytorch,2,0,0,1,1,2
+2025,Data Analyst,India,Startup,Entry,21258,No,Sql,0,0,2,1,2,3
+2026,Nlp Engineer,Usa,Freelance,Entry,64801,Yes,Nlp,0,1,4,4,1,0
+2024,Data Scientist,Canada,Big Tech,Entry,32109,No,Python,0,0,0,2,0,1
+2026,Ml Engineer,Usa,Big Tech,Mid,103836,No,Python,1,0,4,3,0,1
+2023,Ml Engineer,Canada,Big Tech,Entry,45998,Yes,Sql,0,1,0,3,0,3
+2025,Data Scientist,Usa,Freelance,Mid,152157,No,Pytorch,1,0,4,2,1,2
+2026,Ai Engineer,Canada,Big Tech,Mid,104815,Yes,Sql,1,1,0,0,0,3
+2026,Data Analyst,India,Freelance,Mid,46710,No,Python,1,0,2,1,1,1
+2026,Nlp Engineer,India,Big Tech,Entry,18364,Yes,Pytorch,0,1,2,4,0,2
+2024,Data Scientist,Uk,Freelance,Entry,63234,No,Nlp,0,0,3,2,1,0
+2022,Nlp Engineer,Usa,Startup,Senior,220546,Yes,Nlp,2,1,4,4,2,0
+2026,Ml Engineer,India,Freelance,Entry,11152,Yes,Python,0,1,2,3,1,1
+2024,Ml Engineer,Uk,Freelance,Senior,190170,No,Pytorch,2,0,3,3,1,2
+2026,Data Scientist,India,Startup,Mid,28731,Yes,Nlp,1,1,2,2,2,0
+2024,Data Analyst,Germany,Startup,Entry,29159,No,Sql,0,0,1,1,2,3
+2023,Ai Engineer,Usa,Startup,Mid,135814,Yes,Nlp,1,1,4,0,2,0
+2024,Ml Engineer,Usa,Freelance,Entry,51390,No,Sql,0,0,4,3,1,3
+2025,Ai Engineer,Germany,Big Tech,Entry,25738,Yes,Pytorch,0,1,1,0,0,2
+2026,Nlp Engineer,India,Startup,Mid,32344,No,Python,1,0,2,4,2,1
+2025,Data Scientist,India,Freelance,Entry,8488,Yes,Sql,0,1,2,2,1,3
+2026,Ml Engineer,Germany,Freelance,Mid,72048,Yes,Sql,1,1,1,3,1,3
+2024,Nlp Engineer,Uk,Startup,Senior,172020,No,Python,2,0,3,4,2,1
+2022,Data Analyst,Canada,Big Tech,Senior,142534,No,Tensorflow,2,0,0,1,0,4
+2026,Ai Engineer,India,Big Tech,Senior,70038,No,Python,2,0,2,0,0,1
+2023,Nlp Engineer,Canada,Startup,Mid,98791,Yes,Sql,1,1,0,4,2,3
+2026,Ai Engineer,India,Startup,Senior,56344,No,Tensorflow,2,0,2,0,2,4
+2025,Ai Engineer,Uk,Freelance,Mid,81183,No,Python,1,0,3,0,1,1
+2023,Data Scientist,Canada,Big Tech,Entry,23721,No,Nlp,0,0,0,2,0,0
+2025,Data Analyst,Canada,Startup,Senior,140332,No,Python,2,0,0,1,2,1
+2024,Data Analyst,Canada,Big Tech,Mid,132243,Yes,Python,1,1,0,1,0,1
+2025,Ai Engineer,Uk,Big Tech,Entry,37968,No,Tensorflow,0,0,3,0,0,4
+2023,Data Scientist,Canada,Freelance,Mid,86654,No,Python,1,0,0,2,1,1
+2024,Data Analyst,Canada,Startup,Entry,37777,No,Python,0,0,0,1,2,1
+2024,Nlp Engineer,Canada,Big Tech,Entry,64585,Yes,Python,0,1,0,4,0,1
+2026,Ml Engineer,Usa,Startup,Mid,150883,No,Sql,1,0,4,3,2,3
+2022,Nlp Engineer,Canada,Big Tech,Senior,172210,Yes,Pytorch,2,1,0,4,0,2
+2022,Ai Engineer,India,Big Tech,Mid,41830,No,Pytorch,1,0,2,0,0,2
+2024,Nlp Engineer,Usa,Freelance,Entry,30000,No,Tensorflow,0,0,4,4,1,4
+2022,Data Analyst,Uk,Big Tech,Entry,63221,Yes,Pytorch,0,1,3,1,0,2
+2022,Ml Engineer,Uk,Startup,Mid,70529,Yes,Python,1,1,3,3,2,1
+2025,Data Analyst,Usa,Freelance,Senior,177333,Yes,Python,2,1,4,1,1,1
+2025,Ml Engineer,Germany,Startup,Mid,123246,Yes,Nlp,1,1,1,3,2,0
+2026,Data Analyst,Usa,Freelance,Mid,88634,Yes,Python,1,1,4,1,1,1
+2025,Ai Engineer,Usa,Startup,Entry,63649,No,Python,0,0,4,0,2,1
+2022,Data Scientist,Canada,Startup,Mid,99272,No,Sql,1,0,0,2,2,3
+2026,Nlp Engineer,Usa,Big Tech,Mid,145744,Yes,Tensorflow,1,1,4,4,0,4
+2022,Data Analyst,Canada,Big Tech,Senior,145738,Yes,Nlp,2,1,0,1,0,0
+2022,Nlp Engineer,Uk,Freelance,Entry,58686,No,Pytorch,0,0,3,4,1,2
+2026,Data Analyst,Uk,Startup,Entry,25176,No,Nlp,0,0,3,1,2,0
+2025,Nlp Engineer,Germany,Big Tech,Senior,142497,Yes,Pytorch,2,1,1,4,0,2
+2024,Nlp Engineer,Germany,Big Tech,Mid,103318,Yes,Python,1,1,1,4,0,1
+2023,Nlp Engineer,Canada,Startup,Mid,83726,Yes,Python,1,1,0,4,2,1
+2024,Ml Engineer,India,Freelance,Senior,66151,No,Nlp,2,0,2,3,1,0
+2026,Ai Engineer,Canada,Big Tech,Mid,81230,No,Python,1,0,0,0,0,1
+2025,Ml Engineer,Usa,Freelance,Entry,45618,Yes,Sql,0,1,4,3,1,3
+2025,Ai Engineer,India,Startup,Mid,45655,No,Python,1,0,2,0,2,1
+2022,Ai Engineer,Usa,Freelance,Entry,38131,Yes,Nlp,0,1,4,0,1,0
+2024,Data Scientist,Usa,Startup,Entry,50203,No,Sql,0,0,4,2,2,3
+2024,Nlp Engineer,Uk,Startup,Entry,23548,No,Python,0,0,3,4,2,1
+2022,Ml Engineer,India,Freelance,Entry,16870,No,Sql,0,0,2,3,1,3
+2024,Ai Engineer,Uk,Freelance,Senior,183251,Yes,Python,2,1,3,0,1,1
+2023,Ml Engineer,Uk,Startup,Senior,158979,No,Nlp,2,0,3,3,2,0
+2025,Ml Engineer,Usa,Freelance,Senior,201619,No,Sql,2,0,4,3,1,3
+2024,Ml Engineer,Usa,Freelance,Mid,150545,No,Sql,1,0,4,3,1,3
+2022,Data Analyst,Canada,Startup,Entry,61331,No,Pytorch,0,0,0,1,2,2
+2026,Data Analyst,Uk,Big Tech,Senior,182066,No,Pytorch,2,0,3,1,0,2
+2025,Ai Engineer,Canada,Big Tech,Senior,140757,Yes,Sql,2,1,0,0,0,3
+2023,Data Analyst,Uk,Big Tech,Entry,44058,No,Nlp,0,0,3,1,0,0
+2023,Ai Engineer,Germany,Freelance,Entry,31683,No,Pytorch,0,0,1,0,1,2
+2026,Ai Engineer,Uk,Freelance,Entry,55539,No,Pytorch,0,0,3,0,1,2
+2025,Data Analyst,India,Big Tech,Mid,32310,No,Python,1,0,2,1,0,1
+2023,Data Analyst,Uk,Big Tech,Senior,196986,Yes,Tensorflow,2,1,3,1,0,4
+2026,Nlp Engineer,Canada,Freelance,Entry,43832,Yes,Python,0,1,0,4,1,1
+2024,Data Scientist,Canada,Startup,Mid,119879,No,Tensorflow,1,0,0,2,2,4
+2024,Ml Engineer,Canada,Startup,Senior,157679,Yes,Tensorflow,2,1,0,3,2,4
+2024,Ai Engineer,India,Big Tech,Senior,65146,Yes,Pytorch,2,1,2,0,0,2
+2023,Ml Engineer,Uk,Big Tech,Entry,59185,No,Pytorch,0,0,3,3,0,2
+2024,Data Scientist,Germany,Startup,Mid,81108,No,Nlp,1,0,1,2,2,0
+2022,Ai Engineer,Uk,Freelance,Entry,44027,No,Tensorflow,0,0,3,0,1,4
+2024,Ml Engineer,India,Big Tech,Senior,68411,No,Tensorflow,2,0,2,3,0,4
+2026,Data Scientist,Canada,Startup,Entry,34582,No,Pytorch,0,0,0,2,2,2
+2023,Data Analyst,Usa,Freelance,Mid,118449,No,Nlp,1,0,4,1,1,0
+2025,Ai Engineer,Usa,Startup,Entry,73105,No,Python,0,0,4,0,2,1
+2023,Ml Engineer,Usa,Big Tech,Mid,97853,Yes,Pytorch,1,1,4,3,0,2
+2022,Ai Engineer,Canada,Startup,Entry,47627,No,Pytorch,0,0,0,0,2,2
+2023,Data Scientist,Uk,Freelance,Mid,119572,No,Sql,1,0,3,2,1,3
+2023,Ml Engineer,Germany,Big Tech,Senior,175520,No,Nlp,2,0,1,3,0,0
+2023,Nlp Engineer,India,Big Tech,Entry,8194,Yes,Pytorch,0,1,2,4,0,2
+2026,Ml Engineer,Canada,Big Tech,Senior,172871,Yes,Python,2,1,0,3,0,1
+2024,Data Analyst,Germany,Freelance,Senior,176192,Yes,Pytorch,2,1,1,1,1,2
+2023,Ml Engineer,Canada,Freelance,Mid,97990,Yes,Nlp,1,1,0,3,1,0
+2022,Data Analyst,Usa,Startup,Entry,49324,No,Python,0,0,4,1,2,1
+2023,Data Analyst,India,Freelance,Entry,17666,Yes,Nlp,0,1,2,1,1,0
+2024,Data Analyst,India,Startup,Mid,37266,No,Python,1,0,2,1,2,1
+2022,Data Analyst,India,Big Tech,Senior,53096,No,Python,2,0,2,1,0,1
+2022,Ai Engineer,Usa,Freelance,Entry,53868,No,Pytorch,0,0,4,0,1,2
+2025,Data Scientist,Usa,Freelance,Senior,193291,Yes,Pytorch,2,1,4,2,1,2
+2024,Ml Engineer,Uk,Startup,Senior,153204,Yes,Nlp,2,1,3,3,2,0
+2025,Ml Engineer,Usa,Freelance,Entry,49279,No,Sql,0,0,4,3,1,3
+2023,Data Scientist,Canada,Startup,Mid,132043,Yes,Pytorch,1,1,0,2,2,2
+2024,Data Analyst,Usa,Freelance,Entry,30145,Yes,Sql,0,1,4,1,1,3
+2024,Ml Engineer,Uk,Startup,Entry,52398,No,Sql,0,0,3,3,2,3
+2022,Ml Engineer,Usa,Freelance,Entry,40231,Yes,Tensorflow,0,1,4,3,1,4
+2024,Nlp Engineer,Uk,Freelance,Entry,61051,Yes,Sql,0,1,3,4,1,3
+2023,Data Scientist,Germany,Big Tech,Entry,23080,No,Python,0,0,1,2,0,1
+2025,Ml Engineer,India,Startup,Entry,15299,No,Python,0,0,2,3,2,1
+2022,Ml Engineer,India,Big Tech,Senior,66678,Yes,Tensorflow,2,1,2,3,0,4
+2022,Nlp Engineer,Germany,Freelance,Senior,187609,Yes,Tensorflow,2,1,1,4,1,4
+2023,Ai Engineer,India,Startup,Mid,39952,No,Pytorch,1,0,2,0,2,2
+2026,Ml Engineer,Canada,Freelance,Senior,139598,Yes,Tensorflow,2,1,0,3,1,4
+2023,Data Analyst,Uk,Freelance,Entry,26319,No,Tensorflow,0,0,3,1,1,4
+2023,Ml Engineer,India,Startup,Senior,67013,No,Tensorflow,2,0,2,3,2,4
+2023,Ai Engineer,Germany,Freelance,Entry,59548,No,Python,0,0,1,0,1,1
+2023,Ai Engineer,Germany,Startup,Entry,60878,Yes,Sql,0,1,1,0,2,3
+2026,Data Analyst,Canada,Big Tech,Entry,56338,Yes,Pytorch,0,1,0,1,0,2
+2022,Ml Engineer,Usa,Freelance,Entry,43397,Yes,Nlp,0,1,4,3,1,0
+2026,Ml Engineer,Uk,Freelance,Entry,52727,No,Sql,0,0,3,3,1,3
+2023,Ml Engineer,India,Startup,Senior,55480,No,Sql,2,0,2,3,2,3
+2024,Data Analyst,Usa,Big Tech,Mid,92292,No,Pytorch,1,0,4,1,0,2
+2026,Nlp Engineer,India,Startup,Mid,43973,No,Python,1,0,2,4,2,1
+2024,Nlp Engineer,Canada,Startup,Senior,166672,No,Tensorflow,2,0,0,4,2,4
+2025,Ai Engineer,India,Freelance,Senior,56735,Yes,Pytorch,2,1,2,0,1,2
+2023,Ml Engineer,Uk,Startup,Entry,58094,No,Pytorch,0,0,3,3,2,2
+2025,Data Analyst,India,Freelance,Mid,36833,Yes,Pytorch,1,1,2,1,1,2
+2022,Data Scientist,India,Freelance,Entry,13091,No,Tensorflow,0,0,2,2,1,4
+2026,Data Analyst,Germany,Freelance,Entry,49778,Yes,Sql,0,1,1,1,1,3
+2025,Data Scientist,Germany,Freelance,Senior,179987,Yes,Tensorflow,2,1,1,2,1,4
+2026,Data Analyst,Uk,Big Tech,Entry,65408,Yes,Python,0,1,3,1,0,1
+2022,Data Scientist,India,Big Tech,Senior,50106,Yes,Pytorch,2,1,2,2,0,2
+2023,Data Analyst,Germany,Freelance,Mid,104437,No,Nlp,1,0,1,1,1,0
+2024,Data Analyst,Usa,Startup,Senior,223947,No,Sql,2,0,4,1,2,3
+2024,Ml Engineer,India,Freelance,Mid,28414,No,Python,1,0,2,3,1,1
+2022,Data Scientist,India,Freelance,Mid,43216,Yes,Sql,1,1,2,2,1,3
+2024,Ml Engineer,Uk,Startup,Mid,102232,No,Nlp,1,0,3,3,2,0
+2023,Ml Engineer,Uk,Startup,Senior,186727,Yes,Tensorflow,2,1,3,3,2,4
+2025,Data Analyst,Canada,Startup,Senior,160091,Yes,Pytorch,2,1,0,1,2,2
+2022,Ai Engineer,Usa,Big Tech,Entry,75894,No,Python,0,0,4,0,0,1
+2022,Data Scientist,Germany,Startup,Senior,135017,Yes,Sql,2,1,1,2,2,3
+2026,Data Scientist,India,Freelance,Senior,60405,No,Nlp,2,0,2,2,1,0
+2025,Ai Engineer,Germany,Freelance,Mid,124885,No,Pytorch,1,0,1,0,1,2
+2025,Nlp Engineer,Usa,Big Tech,Mid,78262,No,Sql,1,0,4,4,0,3
+2022,Nlp Engineer,Usa,Freelance,Mid,109388,No,Nlp,1,0,4,4,1,0
+2025,Ml Engineer,Usa,Freelance,Mid,131995,Yes,Tensorflow,1,1,4,3,1,4
+2025,Ml Engineer,Canada,Big Tech,Mid,95252,No,Python,1,0,0,3,0,1
+2025,Ai Engineer,Canada,Startup,Senior,177194,Yes,Sql,2,1,0,0,2,3
+2025,Data Scientist,Germany,Freelance,Senior,196621,No,Python,2,0,1,2,1,1
+2025,Nlp Engineer,Uk,Startup,Entry,34285,Yes,Python,0,1,3,4,2,1
+2025,Data Scientist,Uk,Big Tech,Mid,81886,No,Pytorch,1,0,3,2,0,2
+2022,Ml Engineer,Canada,Freelance,Senior,197956,No,Sql,2,0,0,3,1,3
+2026,Nlp Engineer,Usa,Freelance,Mid,155542,No,Nlp,1,0,4,4,1,0
+2025,Ml Engineer,Uk,Big Tech,Entry,42975,Yes,Tensorflow,0,1,3,3,0,4
+2026,Ml Engineer,Usa,Freelance,Mid,150699,No,Nlp,1,0,4,3,1,0
+2022,Ai Engineer,Usa,Freelance,Senior,189068,No,Tensorflow,2,0,4,0,1,4
+2024,Ml Engineer,Canada,Freelance,Senior,146032,No,Python,2,0,0,3,1,1
+2026,Data Analyst,Germany,Startup,Mid,102032,No,Sql,1,0,1,1,2,3
+2026,Ai Engineer,Uk,Freelance,Senior,155078,No,Nlp,2,0,3,0,1,0
+2022,Ai Engineer,Canada,Big Tech,Senior,159968,No,Python,2,0,0,0,0,1
+2024,Ml Engineer,Uk,Freelance,Entry,25788,Yes,Pytorch,0,1,3,3,1,2
+2025,Ai Engineer,Uk,Startup,Senior,162452,No,Tensorflow,2,0,3,0,2,4
+2025,Data Analyst,Usa,Freelance,Senior,215328,Yes,Nlp,2,1,4,1,1,0
+2025,Data Scientist,Uk,Big Tech,Senior,183153,No,Pytorch,2,0,3,2,0,2
+2023,Nlp Engineer,Uk,Big Tech,Senior,196680,Yes,Sql,2,1,3,4,0,3
+2023,Ml Engineer,Usa,Big Tech,Senior,213790,Yes,Pytorch,2,1,4,3,0,2
+2025,Ml Engineer,Usa,Startup,Mid,93303,Yes,Nlp,1,1,4,3,2,0
+2024,Nlp Engineer,India,Startup,Senior,48890,Yes,Sql,2,1,2,4,2,3
+2025,Data Analyst,Germany,Freelance,Senior,185720,No,Python,2,0,1,1,1,1
+2025,Data Analyst,Germany,Freelance,Senior,132836,Yes,Python,2,1,1,1,1,1
+2022,Data Scientist,India,Freelance,Senior,48603,No,Tensorflow,2,0,2,2,1,4
+2022,Nlp Engineer,Uk,Big Tech,Mid,87508,Yes,Python,1,1,3,4,0,1
+2024,Data Scientist,Canada,Startup,Mid,98678,No,Python,1,0,0,2,2,1
+2026,Nlp Engineer,Canada,Freelance,Senior,194749,Yes,Python,2,1,0,4,1,1
+2023,Nlp Engineer,Uk,Startup,Senior,154656,Yes,Python,2,1,3,4,2,1
+2023,Nlp Engineer,Uk,Freelance,Entry,28330,Yes,Python,0,1,3,4,1,1
+2022,Nlp Engineer,Germany,Big Tech,Senior,179446,Yes,Sql,2,1,1,4,0,3
+2024,Data Scientist,Canada,Big Tech,Senior,148539,No,Tensorflow,2,0,0,2,0,4
+2026,Ai Engineer,Canada,Freelance,Senior,145461,Yes,Sql,2,1,0,0,1,3
+2022,Ml Engineer,Uk,Big Tech,Entry,31674,Yes,Nlp,0,1,3,3,0,0
+2024,Ai Engineer,Uk,Freelance,Senior,171637,No,Tensorflow,2,0,3,0,1,4
+2025,Ml Engineer,India,Big Tech,Entry,14662,Yes,Nlp,0,1,2,3,0,0
+2023,Data Scientist,Germany,Freelance,Senior,158826,Yes,Pytorch,2,1,1,2,1,2
+2023,Ai Engineer,India,Big Tech,Entry,23823,No,Python,0,0,2,0,0,1
+2026,Data Scientist,Canada,Big Tech,Entry,47821,No,Tensorflow,0,0,0,2,0,4
+2024,Ml Engineer,Uk,Big Tech,Entry,29060,No,Python,0,0,3,3,0,1
+2022,Ml Engineer,Canada,Freelance,Mid,130901,No,Python,1,0,0,3,1,1
+2026,Ai Engineer,Canada,Big Tech,Senior,145465,Yes,Sql,2,1,0,0,0,3
+2024,Data Analyst,Uk,Big Tech,Senior,174864,No,Pytorch,2,0,3,1,0,2
+2026,Ml Engineer,Germany,Startup,Senior,143209,Yes,Sql,2,1,1,3,2,3
+2025,Nlp Engineer,Germany,Startup,Senior,188051,Yes,Nlp,2,1,1,4,2,0
+2025,Data Analyst,Uk,Big Tech,Mid,102205,No,Pytorch,1,0,3,1,0,2
+2026,Ml Engineer,Germany,Freelance,Entry,44034,No,Python,0,0,1,3,1,1
+2022,Data Scientist,Uk,Startup,Entry,63473,No,Nlp,0,0,3,2,2,0
+2025,Data Scientist,India,Freelance,Senior,61049,Yes,Pytorch,2,1,2,2,1,2
+2022,Nlp Engineer,Uk,Freelance,Entry,52636,No,Sql,0,0,3,4,1,3
+2026,Nlp Engineer,Usa,Freelance,Mid,135466,Yes,Sql,1,1,4,4,1,3
+2022,Ai Engineer,Uk,Freelance,Mid,96473,No,Sql,1,0,3,0,1,3
+2024,Data Scientist,Germany,Freelance,Entry,60864,Yes,Tensorflow,0,1,1,2,1,4
+2024,Data Analyst,Germany,Big Tech,Entry,22160,No,Sql,0,0,1,1,0,3
+2024,Nlp Engineer,Usa,Big Tech,Senior,186308,Yes,Nlp,2,1,4,4,0,0
+2025,Ai Engineer,Germany,Big Tech,Entry,22370,Yes,Pytorch,0,1,1,0,0,2
+2024,Data Scientist,Usa,Big Tech,Mid,85218,Yes,Pytorch,1,1,4,2,0,2
+2022,Data Analyst,Usa,Startup,Senior,196101,No,Tensorflow,2,0,4,1,2,4
+2024,Ai Engineer,India,Startup,Senior,59496,No,Sql,2,0,2,0,2,3
+2023,Ai Engineer,India,Startup,Mid,26900,No,Python,1,0,2,0,2,1
+2023,Data Analyst,India,Freelance,Mid,28202,Yes,Pytorch,1,1,2,1,1,2
+2024,Data Scientist,India,Big Tech,Senior,65871,Yes,Tensorflow,2,1,2,2,0,4
+2025,Nlp Engineer,India,Startup,Entry,10827,Yes,Sql,0,1,2,4,2,3
+2024,Nlp Engineer,Usa,Freelance,Entry,30433,No,Pytorch,0,0,4,4,1,2
+2026,Data Scientist,India,Big Tech,Mid,36738,No,Sql,1,0,2,2,0,3
+2026,Ml Engineer,Canada,Startup,Entry,44187,No,Sql,0,0,0,3,2,3
+2025,Ml Engineer,India,Freelance,Entry,21168,Yes,Nlp,0,1,2,3,1,0
+2023,Ml Engineer,Usa,Startup,Mid,101331,Yes,Pytorch,1,1,4,3,2,2
+2022,Nlp Engineer,Uk,Startup,Entry,49418,No,Sql,0,0,3,4,2,3
+2023,Ai Engineer,India,Big Tech,Entry,21365,Yes,Tensorflow,0,1,2,0,0,4
+2022,Ai Engineer,Germany,Big Tech,Mid,83803,Yes,Sql,1,1,1,0,0,3
+2022,Data Scientist,Usa,Freelance,Senior,180307,No,Tensorflow,2,0,4,2,1,4
+2026,Data Scientist,India,Startup,Mid,33530,No,Python,1,0,2,2,2,1
+2022,Data Scientist,Canada,Startup,Mid,124868,No,Nlp,1,0,0,2,2,0
+2026,Nlp Engineer,Germany,Startup,Senior,174123,No,Python,2,0,1,4,2,1
+2022,Ml Engineer,Canada,Startup,Entry,67206,Yes,Sql,0,1,0,3,2,3
+2025,Data Scientist,Usa,Freelance,Senior,217796,No,Sql,2,0,4,2,1,3
+2026,Ml Engineer,Usa,Startup,Entry,61629,No,Nlp,0,0,4,3,2,0
+2024,Ai Engineer,India,Freelance,Senior,59432,Yes,Pytorch,2,1,2,0,1,2
+2025,Nlp Engineer,Canada,Startup,Entry,68155,Yes,Tensorflow,0,1,0,4,2,4
+2022,Nlp Engineer,Usa,Freelance,Entry,59865,Yes,Sql,0,1,4,4,1,3
+2025,Nlp Engineer,India,Freelance,Mid,39917,Yes,Sql,1,1,2,4,1,3
+2022,Ml Engineer,Canada,Startup,Senior,197587,No,Nlp,2,0,0,3,2,0
+2026,Ai Engineer,Germany,Startup,Mid,105803,Yes,Sql,1,1,1,0,2,3
+2022,Nlp Engineer,Uk,Big Tech,Entry,32678,Yes,Tensorflow,0,1,3,4,0,4
+2022,Ml Engineer,Uk,Freelance,Entry,22100,No,Tensorflow,0,0,3,3,1,4
+2022,Nlp Engineer,Germany,Freelance,Entry,51437,No,Tensorflow,0,0,1,4,1,4
+2022,Data Scientist,Germany,Startup,Senior,150453,Yes,Nlp,2,1,1,2,2,0
+2026,Data Scientist,India,Freelance,Mid,38440,No,Sql,1,0,2,2,1,3
+2024,Ai Engineer,Uk,Freelance,Senior,164155,Yes,Pytorch,2,1,3,0,1,2
+2024,Ml Engineer,India,Startup,Mid,36042,Yes,Sql,1,1,2,3,2,3
+2026,Data Analyst,Uk,Freelance,Mid,88358,Yes,Pytorch,1,1,3,1,1,2
+2026,Ml Engineer,Usa,Startup,Entry,62327,No,Python,0,0,4,3,2,1
+2026,Ml Engineer,Usa,Freelance,Entry,58193,Yes,Python,0,1,4,3,1,1
+2022,Ml Engineer,Uk,Startup,Mid,111227,Yes,Python,1,1,3,3,2,1
+2022,Nlp Engineer,Germany,Freelance,Entry,36584,No,Sql,0,0,1,4,1,3
+2024,Ai Engineer,India,Startup,Entry,9464,No,Nlp,0,0,2,0,2,0
+2022,Data Scientist,Usa,Startup,Senior,199581,No,Sql,2,0,4,2,2,3
+2022,Ml Engineer,Usa,Startup,Mid,90555,No,Sql,1,0,4,3,2,3
+2025,Data Scientist,India,Startup,Entry,13885,No,Python,0,0,2,2,2,1
+2026,Ai Engineer,Usa,Big Tech,Entry,29692,Yes,Pytorch,0,1,4,0,0,2
+2026,Ai Engineer,Canada,Startup,Senior,205310,No,Nlp,2,0,0,0,2,0
+2024,Ai Engineer,Usa,Big Tech,Mid,100610,Yes,Python,1,1,4,0,0,1
+2023,Ml Engineer,Germany,Startup,Mid,118000,No,Python,1,0,1,3,2,1
+2022,Nlp Engineer,India,Freelance,Mid,26370,Yes,Sql,1,1,2,4,1,3
+2025,Ai Engineer,Germany,Big Tech,Mid,115988,No,Sql,1,0,1,0,0,3
+2023,Data Analyst,India,Freelance,Mid,37992,Yes,Pytorch,1,1,2,1,1,2
+2022,Nlp Engineer,India,Freelance,Senior,50287,Yes,Tensorflow,2,1,2,4,1,4
+2022,Ml Engineer,Usa,Big Tech,Senior,165384,Yes,Tensorflow,2,1,4,3,0,4
+2024,Ml Engineer,Germany,Big Tech,Entry,61757,Yes,Sql,0,1,1,3,0,3
+2023,Data Scientist,Uk,Startup,Senior,184847,Yes,Pytorch,2,1,3,2,2,2
+2024,Data Scientist,Usa,Freelance,Senior,227346,Yes,Python,2,1,4,2,1,1
+2023,Ai Engineer,Uk,Startup,Entry,27555,No,Sql,0,0,3,0,2,3
+2023,Data Analyst,Uk,Freelance,Senior,161665,No,Pytorch,2,0,3,1,1,2
+2022,Ai Engineer,Usa,Startup,Entry,28735,Yes,Nlp,0,1,4,0,2,0
+2023,Data Scientist,India,Big Tech,Senior,66648,No,Nlp,2,0,2,2,0,0
+2026,Ai Engineer,Uk,Big Tech,Entry,41595,No,Sql,0,0,3,0,0,3
+2023,Data Analyst,Canada,Startup,Entry,52565,Yes,Pytorch,0,1,0,1,2,2
+2025,Ai Engineer,India,Big Tech,Entry,9432,No,Sql,0,0,2,0,0,3
+2024,Data Scientist,Usa,Startup,Mid,144350,No,Python,1,0,4,2,2,1
+2023,Ai Engineer,Uk,Freelance,Entry,26708,Yes,Tensorflow,0,1,3,0,1,4
+2023,Nlp Engineer,Uk,Freelance,Entry,39325,Yes,Nlp,0,1,3,4,1,0
+2025,Data Scientist,Usa,Big Tech,Entry,52291,No,Pytorch,0,0,4,2,0,2
+2026,Ml Engineer,Germany,Big Tech,Senior,182653,Yes,Tensorflow,2,1,1,3,0,4
+2025,Nlp Engineer,Usa,Freelance,Entry,28017,No,Pytorch,0,0,4,4,1,2
+2026,Data Scientist,Germany,Startup,Entry,55385,Yes,Sql,0,1,1,2,2,3
+2023,Ml Engineer,Uk,Freelance,Senior,169723,No,Pytorch,2,0,3,3,1,2
+2023,Ai Engineer,Germany,Big Tech,Senior,196208,No,Sql,2,0,1,0,0,3
+2023,Nlp Engineer,Canada,Startup,Entry,65724,Yes,Python,0,1,0,4,2,1
+2023,Ai Engineer,Canada,Startup,Mid,103276,Yes,Tensorflow,1,1,0,0,2,4
+2023,Data Scientist,Germany,Freelance,Mid,72431,Yes,Pytorch,1,1,1,2,1,2
+2024,Data Analyst,Germany,Big Tech,Senior,172999,No,Python,2,0,1,1,0,1
+2024,Ai Engineer,India,Big Tech,Senior,57613,No,Tensorflow,2,0,2,0,0,4
+2022,Data Analyst,Canada,Big Tech,Mid,115772,Yes,Sql,1,1,0,1,0,3
+2026,Data Scientist,Uk,Startup,Mid,77404,No,Python,1,0,3,2,2,1
+2023,Data Analyst,India,Freelance,Entry,17146,No,Python,0,0,2,1,1,1
+2022,Ml Engineer,Usa,Big Tech,Mid,112208,Yes,Tensorflow,1,1,4,3,0,4
+2024,Nlp Engineer,India,Startup,Senior,55297,No,Python,2,0,2,4,2,1
+2026,Ml Engineer,India,Startup,Senior,62894,Yes,Nlp,2,1,2,3,2,0
+2025,Data Scientist,Germany,Big Tech,Mid,69898,Yes,Pytorch,1,1,1,2,0,2
+2024,Ai Engineer,Uk,Startup,Entry,26991,Yes,Tensorflow,0,1,3,0,2,4
+2025,Data Analyst,Canada,Startup,Senior,200594,Yes,Python,2,1,0,1,2,1
+2025,Ai Engineer,Germany,Startup,Entry,47179,No,Nlp,0,0,1,0,2,0
+2023,Data Analyst,Germany,Freelance,Senior,132715,Yes,Python,2,1,1,1,1,1
+2026,Nlp Engineer,Uk,Big Tech,Senior,142849,No,Sql,2,0,3,4,0,3
+2025,Ai Engineer,Usa,Freelance,Mid,122361,Yes,Pytorch,1,1,4,0,1,2
+2023,Data Analyst,Canada,Startup,Entry,39476,No,Nlp,0,0,0,1,2,0
+2023,Nlp Engineer,India,Startup,Mid,29010,Yes,Tensorflow,1,1,2,4,2,4
+2024,Data Scientist,Germany,Big Tech,Senior,167982,No,Pytorch,2,0,1,2,0,2
+2025,Ai Engineer,Germany,Freelance,Mid,121154,Yes,Sql,1,1,1,0,1,3
+2025,Data Analyst,Germany,Startup,Senior,171127,No,Pytorch,2,0,1,1,2,2
+2024,Data Analyst,Germany,Freelance,Senior,190099,Yes,Python,2,1,1,1,1,1
+2022,Nlp Engineer,India,Startup,Mid,26613,No,Nlp,1,0,2,4,2,0
+2026,Data Scientist,Germany,Big Tech,Entry,38066,No,Python,0,0,1,2,0,1
+2023,Data Analyst,Usa,Big Tech,Mid,155357,No,Python,1,0,4,1,0,1
+2024,Ml Engineer,Canada,Big Tech,Mid,92166,No,Sql,1,0,0,3,0,3
+2022,Data Analyst,Usa,Startup,Entry,39066,No,Tensorflow,0,0,4,1,2,4
+2023,Nlp Engineer,India,Startup,Senior,64154,No,Python,2,0,2,4,2,1
+2026,Data Analyst,Uk,Freelance,Mid,95059,No,Nlp,1,0,3,1,1,0
+2023,Data Analyst,Uk,Startup,Senior,140532,No,Tensorflow,2,0,3,1,2,4
+2026,Ml Engineer,Germany,Startup,Entry,28723,Yes,Nlp,0,1,1,3,2,0
+2023,Data Scientist,Canada,Freelance,Senior,166820,Yes,Sql,2,1,0,2,1,3
+2025,Ai Engineer,Uk,Startup,Senior,145972,Yes,Pytorch,2,1,3,0,2,2
+2024,Data Scientist,Germany,Startup,Entry,23667,Yes,Python,0,1,1,2,2,1
+2025,Nlp Engineer,Usa,Startup,Entry,50064,Yes,Python,0,1,4,4,2,1
+2022,Data Analyst,Germany,Startup,Mid,101398,Yes,Pytorch,1,1,1,1,2,2
+2022,Data Analyst,Usa,Startup,Senior,231800,No,Pytorch,2,0,4,1,2,2
+2023,Ml Engineer,Germany,Startup,Entry,62895,Yes,Python,0,1,1,3,2,1
+2024,Ai Engineer,India,Freelance,Senior,52152,No,Python,2,0,2,0,1,1
+2023,Nlp Engineer,Usa,Freelance,Entry,70131,Yes,Sql,0,1,4,4,1,3
+2024,Data Scientist,Uk,Startup,Mid,81842,Yes,Tensorflow,1,1,3,2,2,4
+2024,Data Analyst,Uk,Startup,Mid,112996,No,Pytorch,1,0,3,1,2,2
+2025,Nlp Engineer,India,Startup,Mid,29187,No,Pytorch,1,0,2,4,2,2
+2022,Nlp Engineer,Canada,Big Tech,Entry,38512,No,Pytorch,0,0,0,4,0,2
+2025,Nlp Engineer,Germany,Big Tech,Senior,159613,No,Sql,2,0,1,4,0,3
+2026,Ai Engineer,Germany,Freelance,Entry,54397,Yes,Nlp,0,1,1,0,1,0
+2024,Nlp Engineer,India,Big Tech,Senior,58441,Yes,Python,2,1,2,4,0,1
+2023,Ai Engineer,India,Startup,Mid,25904,No,Tensorflow,1,0,2,0,2,4
+2023,Ai Engineer,Usa,Startup,Mid,139068,Yes,Pytorch,1,1,4,0,2,2
+2026,Ai Engineer,Uk,Freelance,Entry,49797,Yes,Nlp,0,1,3,0,1,0
+2023,Data Scientist,Canada,Big Tech,Senior,198852,Yes,Nlp,2,1,0,2,0,0
+2025,Data Analyst,Germany,Big Tech,Entry,36209,No,Pytorch,0,0,1,1,0,2
+2022,Ai Engineer,India,Startup,Entry,19869,No,Nlp,0,0,2,0,2,0
+2025,Ml Engineer,Canada,Startup,Mid,117510,Yes,Pytorch,1,1,0,3,2,2
+2024,Ml Engineer,India,Startup,Senior,56844,Yes,Python,2,1,2,3,2,1
+2025,Data Scientist,India,Freelance,Mid,32314,No,Pytorch,1,0,2,2,1,2
+2022,Nlp Engineer,Germany,Big Tech,Senior,153513,No,Pytorch,2,0,1,4,0,2
+2022,Ai Engineer,Canada,Startup,Entry,39883,Yes,Sql,0,1,0,0,2,3
+2022,Ai Engineer,India,Startup,Entry,10307,No,Nlp,0,0,2,0,2,0
+2022,Data Scientist,Germany,Startup,Entry,25459,No,Tensorflow,0,0,1,2,2,4
+2026,Data Analyst,Germany,Freelance,Entry,31930,Yes,Sql,0,1,1,1,1,3
+2024,Ml Engineer,Canada,Big Tech,Senior,147221,Yes,Nlp,2,1,0,3,0,0
+2025,Data Analyst,Germany,Big Tech,Senior,138617,No,Tensorflow,2,0,1,1,0,4
+2022,Ai Engineer,Canada,Startup,Senior,143878,Yes,Pytorch,2,1,0,0,2,2
+2022,Ml Engineer,Usa,Freelance,Entry,65884,Yes,Pytorch,0,1,4,3,1,2
+2022,Ai Engineer,Uk,Freelance,Senior,154589,No,Pytorch,2,0,3,0,1,2
+2023,Nlp Engineer,Usa,Startup,Entry,56980,Yes,Pytorch,0,1,4,4,2,2
+2023,Data Scientist,Germany,Big Tech,Entry,44141,Yes,Sql,0,1,1,2,0,3
+2025,Data Scientist,Usa,Startup,Entry,65262,Yes,Pytorch,0,1,4,2,2,2
+2026,Data Analyst,Germany,Big Tech,Entry,61670,No,Sql,0,0,1,1,0,3
+2023,Data Analyst,Canada,Big Tech,Senior,171261,No,Tensorflow,2,0,0,1,0,4
+2022,Data Scientist,India,Freelance,Mid,31706,No,Sql,1,0,2,2,1,3
+2026,Ai Engineer,Canada,Freelance,Mid,101676,Yes,Sql,1,1,0,0,1,3
+2022,Ml Engineer,Usa,Startup,Entry,75007,Yes,Nlp,0,1,4,3,2,0
+2022,Ai Engineer,Uk,Freelance,Senior,160322,Yes,Sql,2,1,3,0,1,3
+2024,Data Analyst,Uk,Startup,Entry,47060,No,Python,0,0,3,1,2,1
+2022,Ml Engineer,Canada,Freelance,Senior,161010,Yes,Sql,2,1,0,3,1,3
+2024,Data Scientist,Uk,Startup,Mid,76224,No,Pytorch,1,0,3,2,2,2
+2024,Data Scientist,Uk,Big Tech,Entry,34306,Yes,Nlp,0,1,3,2,0,0
+2024,Data Analyst,Canada,Startup,Mid,104615,Yes,Python,1,1,0,1,2,1
+2026,Ai Engineer,Uk,Freelance,Senior,142566,Yes,Python,2,1,3,0,1,1
+2024,Ai Engineer,India,Big Tech,Senior,54746,No,Tensorflow,2,0,2,0,0,4
+2024,Data Analyst,Usa,Big Tech,Mid,153940,No,Python,1,0,4,1,0,1
+2024,Nlp Engineer,Usa,Startup,Mid,134175,No,Pytorch,1,0,4,4,2,2
+2022,Ml Engineer,Canada,Freelance,Senior,153548,Yes,Sql,2,1,0,3,1,3
+2025,Data Scientist,Germany,Freelance,Senior,197773,No,Nlp,2,0,1,2,1,0
+2023,Ai Engineer,Germany,Big Tech,Mid,96081,No,Sql,1,0,1,0,0,3
+2022,Nlp Engineer,Canada,Freelance,Mid,101668,No,Nlp,1,0,0,4,1,0
+2024,Ai Engineer,Usa,Startup,Mid,117728,Yes,Nlp,1,1,4,0,2,0
+2024,Nlp Engineer,Canada,Freelance,Entry,45883,Yes,Tensorflow,0,1,0,4,1,4
+2022,Data Analyst,Usa,Startup,Mid,88515,No,Tensorflow,1,0,4,1,2,4
+2022,Data Analyst,Germany,Freelance,Entry,25597,No,Tensorflow,0,0,1,1,1,4
+2026,Nlp Engineer,Uk,Startup,Senior,184845,Yes,Pytorch,2,1,3,4,2,2
+2026,Data Scientist,Germany,Startup,Entry,56111,No,Pytorch,0,0,1,2,2,2
+2025,Data Scientist,Germany,Big Tech,Senior,172651,No,Tensorflow,2,0,1,2,0,4
+2026,Ml Engineer,Uk,Big Tech,Entry,52011,No,Tensorflow,0,0,3,3,0,4
+2022,Ai Engineer,Canada,Freelance,Mid,82819,No,Python,1,0,0,0,1,1
+2023,Nlp Engineer,India,Freelance,Mid,41960,No,Pytorch,1,0,2,4,1,2
+2024,Data Analyst,India,Big Tech,Mid,24725,Yes,Pytorch,1,1,2,1,0,2
+2022,Ml Engineer,Canada,Big Tech,Entry,66736,Yes,Nlp,0,1,0,3,0,0
+2026,Nlp Engineer,Germany,Startup,Mid,95047,Yes,Pytorch,1,1,1,4,2,2
+2026,Data Analyst,Usa,Startup,Entry,49017,Yes,Tensorflow,0,1,4,1,2,4
+2026,Data Scientist,Germany,Freelance,Mid,128307,Yes,Nlp,1,1,1,2,1,0
+2026,Data Scientist,Uk,Freelance,Entry,62517,Yes,Sql,0,1,3,2,1,3
+2023,Ai Engineer,Germany,Freelance,Entry,56960,Yes,Python,0,1,1,0,1,1
+2022,Data Scientist,Uk,Freelance,Entry,59473,Yes,Python,0,1,3,2,1,1
+2025,Data Scientist,Canada,Big Tech,Mid,78180,No,Pytorch,1,0,0,2,0,2
+2023,Ml Engineer,Canada,Big Tech,Senior,187602,Yes,Pytorch,2,1,0,3,0,2
+2023,Data Scientist,Uk,Startup,Senior,168874,Yes,Pytorch,2,1,3,2,2,2
+2025,Ai Engineer,Germany,Freelance,Entry,64443,No,Pytorch,0,0,1,0,1,2
+2025,Data Scientist,India,Big Tech,Mid,24733,No,Python,1,0,2,2,0,1
+2026,Data Analyst,Usa,Freelance,Mid,132960,No,Python,1,0,4,1,1,1
+2024,Ml Engineer,India,Freelance,Mid,24238,No,Nlp,1,0,2,3,1,0
+2026,Ml Engineer,Germany,Freelance,Senior,136524,Yes,Sql,2,1,1,3,1,3
+2024,Nlp Engineer,Germany,Big Tech,Senior,188587,No,Pytorch,2,0,1,4,0,2
+2022,Data Analyst,India,Big Tech,Senior,66572,No,Sql,2,0,2,1,0,3
+2024,Nlp Engineer,Canada,Big Tech,Senior,141385,Yes,Sql,2,1,0,4,0,3
+2023,Data Scientist,Usa,Big Tech,Senior,220741,Yes,Sql,2,1,4,2,0,3
+2022,Ml Engineer,India,Big Tech,Entry,9623,Yes,Python,0,1,2,3,0,1
+2022,Data Analyst,Germany,Freelance,Senior,155151,Yes,Pytorch,2,1,1,1,1,2
+2025,Ml Engineer,Canada,Freelance,Entry,37749,No,Tensorflow,0,0,0,3,1,4
+2023,Ml Engineer,Uk,Big Tech,Senior,173963,Yes,Python,2,1,3,3,0,1
+2023,Data Scientist,Uk,Startup,Mid,106967,Yes,Tensorflow,1,1,3,2,2,4
+2023,Nlp Engineer,India,Startup,Entry,22951,No,Tensorflow,0,0,2,4,2,4
+2026,Nlp Engineer,Uk,Startup,Mid,111089,Yes,Nlp,1,1,3,4,2,0
+2022,Ml Engineer,Canada,Big Tech,Entry,31887,Yes,Nlp,0,1,0,3,0,0
+2026,Ai Engineer,Usa,Startup,Mid,111261,No,Python,1,0,4,0,2,1
+2023,Ai Engineer,Usa,Freelance,Senior,200110,No,Pytorch,2,0,4,0,1,2
+2026,Data Scientist,Canada,Freelance,Entry,66920,Yes,Python,0,1,0,2,1,1
+2024,Data Analyst,Germany,Startup,Mid,76040,No,Python,1,0,1,1,2,1
+2023,Data Analyst,Usa,Freelance,Senior,162028,No,Nlp,2,0,4,1,1,0
+2026,Data Scientist,Canada,Big Tech,Entry,43387,Yes,Python,0,1,0,2,0,1
+2025,Nlp Engineer,Uk,Freelance,Mid,100428,Yes,Python,1,1,3,4,1,1
+2022,Data Scientist,Uk,Freelance,Senior,181280,Yes,Nlp,2,1,3,2,1,0
+2025,Data Scientist,India,Big Tech,Senior,66384,No,Nlp,2,0,2,2,0,0
+2023,Data Scientist,India,Startup,Senior,53076,No,Pytorch,2,0,2,2,2,2
+2022,Ml Engineer,Uk,Startup,Senior,161777,Yes,Python,2,1,3,3,2,1
+2023,Data Scientist,Usa,Startup,Entry,63363,Yes,Tensorflow,0,1,4,2,2,4
+2024,Nlp Engineer,Uk,Big Tech,Entry,65694,Yes,Python,0,1,3,4,0,1
+2022,Ai Engineer,Canada,Startup,Mid,136651,Yes,Pytorch,1,1,0,0,2,2
+2024,Ai Engineer,Canada,Big Tech,Senior,205300,No,Tensorflow,2,0,0,0,0,4
+2026,Nlp Engineer,Usa,Startup,Mid,138105,No,Tensorflow,1,0,4,4,2,4
+2022,Ml Engineer,Uk,Freelance,Entry,43982,Yes,Python,0,1,3,3,1,1
+2024,Ml Engineer,Usa,Startup,Senior,221106,No,Python,2,0,4,3,2,1
+2022,Data Analyst,Usa,Big Tech,Mid,110730,Yes,Python,1,1,4,1,0,1
+2024,Nlp Engineer,India,Big Tech,Entry,18029,Yes,Sql,0,1,2,4,0,3
+2023,Data Analyst,Uk,Freelance,Mid,69766,No,Python,1,0,3,1,1,1
+2026,Ai Engineer,Usa,Freelance,Mid,147030,Yes,Python,1,1,4,0,1,1
+2024,Nlp Engineer,India,Big Tech,Senior,50862,No,Tensorflow,2,0,2,4,0,4
+2026,Data Analyst,India,Freelance,Senior,61602,No,Sql,2,0,2,1,1,3
+2025,Data Analyst,Uk,Startup,Entry,42234,No,Python,0,0,3,1,2,1
+2023,Nlp Engineer,Germany,Big Tech,Senior,176374,No,Tensorflow,2,0,1,4,0,4
+2024,Ai Engineer,Canada,Startup,Entry,46128,No,Tensorflow,0,0,0,0,2,4
+2023,Data Analyst,India,Startup,Mid,36227,No,Pytorch,1,0,2,1,2,2
+2026,Ml Engineer,India,Startup,Senior,71515,No,Python,2,0,2,3,2,1
+2025,Ml Engineer,Germany,Big Tech,Mid,75170,Yes,Sql,1,1,1,3,0,3
+2026,Data Scientist,Uk,Startup,Senior,181340,No,Nlp,2,0,3,2,2,0
+2024,Data Scientist,Canada,Freelance,Entry,27582,No,Python,0,0,0,2,1,1
+2024,Nlp Engineer,Usa,Freelance,Entry,55794,No,Python,0,0,4,4,1,1
+2026,Data Scientist,Uk,Startup,Mid,92770,No,Python,1,0,3,2,2,1
+2025,Ai Engineer,Uk,Startup,Mid,122818,No,Pytorch,1,0,3,0,2,2
+2024,Data Analyst,Germany,Freelance,Entry,33556,No,Sql,0,0,1,1,1,3
+2026,Data Scientist,Usa,Freelance,Entry,52674,No,Sql,0,0,4,2,1,3
+2025,Nlp Engineer,Usa,Freelance,Senior,220971,Yes,Python,2,1,4,4,1,1
+2023,Nlp Engineer,Canada,Freelance,Senior,169508,Yes,Nlp,2,1,0,4,1,0
+2022,Nlp Engineer,India,Freelance,Senior,56308,No,Sql,2,0,2,4,1,3
+2026,Ai Engineer,Uk,Big Tech,Entry,48093,No,Python,0,0,3,0,0,1
+2023,Data Analyst,India,Big Tech,Entry,17226,Yes,Tensorflow,0,1,2,1,0,4
+2025,Nlp Engineer,Uk,Big Tech,Mid,107043,Yes,Nlp,1,1,3,4,0,0
+2023,Data Analyst,Canada,Freelance,Entry,68637,No,Tensorflow,0,0,0,1,1,4
+2024,Data Scientist,Usa,Big Tech,Mid,90642,No,Sql,1,0,4,2,0,3
+2023,Data Analyst,Usa,Startup,Entry,61665,No,Python,0,0,4,1,2,1
+2023,Data Scientist,India,Startup,Senior,51470,No,Pytorch,2,0,2,2,2,2
+2024,Ml Engineer,India,Freelance,Senior,55690,Yes,Tensorflow,2,1,2,3,1,4
+2024,Nlp Engineer,Canada,Freelance,Entry,26408,No,Pytorch,0,0,0,4,1,2
+2025,Data Analyst,India,Big Tech,Mid,43226,Yes,Sql,1,1,2,1,0,3
+2022,Nlp Engineer,Canada,Big Tech,Senior,162150,No,Sql,2,0,0,4,0,3
+2026,Nlp Engineer,Germany,Startup,Entry,43435,Yes,Nlp,0,1,1,4,2,0
+2026,Nlp Engineer,Canada,Freelance,Mid,93328,No,Sql,1,0,0,4,1,3
+2023,Data Scientist,Uk,Big Tech,Senior,195408,No,Python,2,0,3,2,0,1
+2024,Ai Engineer,Uk,Startup,Mid,101081,Yes,Sql,1,1,3,0,2,3
+2024,Ai Engineer,Canada,Startup,Entry,43999,Yes,Nlp,0,1,0,0,2,0
+2026,Ml Engineer,Usa,Freelance,Entry,71991,Yes,Python,0,1,4,3,1,1
+2025,Data Scientist,Germany,Startup,Mid,96746,No,Nlp,1,0,1,2,2,0
+2023,Data Analyst,Germany,Startup,Senior,196078,No,Pytorch,2,0,1,1,2,2
+2024,Data Scientist,Uk,Big Tech,Senior,189933,Yes,Sql,2,1,3,2,0,3
+2022,Ai Engineer,Uk,Freelance,Mid,98689,Yes,Tensorflow,1,1,3,0,1,4
+2022,Data Analyst,Usa,Freelance,Senior,227687,Yes,Python,2,1,4,1,1,1
+2023,Ml Engineer,Canada,Big Tech,Entry,37746,Yes,Pytorch,0,1,0,3,0,2
+2023,Data Analyst,Germany,Startup,Entry,28394,Yes,Python,0,1,1,1,2,1
+2025,Data Scientist,India,Freelance,Senior,52668,Yes,Pytorch,2,1,2,2,1,2
+2024,Nlp Engineer,India,Freelance,Senior,57140,No,Nlp,2,0,2,4,1,0
+2023,Ai Engineer,Uk,Big Tech,Senior,189436,No,Nlp,2,0,3,0,0,0
+2024,Nlp Engineer,India,Big Tech,Entry,13738,No,Pytorch,0,0,2,4,0,2
+2025,Ai Engineer,Uk,Freelance,Mid,78701,No,Python,1,0,3,0,1,1
+2024,Data Analyst,Uk,Big Tech,Mid,95701,Yes,Python,1,1,3,1,0,1
+2024,Ai Engineer,Canada,Startup,Mid,111375,No,Tensorflow,1,0,0,0,2,4
+2024,Data Analyst,India,Big Tech,Mid,30834,Yes,Tensorflow,1,1,2,1,0,4
+2025,Ml Engineer,Germany,Freelance,Entry,44239,Yes,Nlp,0,1,1,3,1,0
+2023,Nlp Engineer,Uk,Freelance,Entry,45766,Yes,Python,0,1,3,4,1,1
+2025,Data Scientist,Germany,Big Tech,Senior,135547,Yes,Tensorflow,2,1,1,2,0,4
+2026,Ml Engineer,Uk,Freelance,Mid,86918,Yes,Tensorflow,1,1,3,3,1,4
+2024,Data Analyst,Uk,Freelance,Senior,134600,Yes,Nlp,2,1,3,1,1,0
+2022,Nlp Engineer,India,Big Tech,Entry,12114,Yes,Sql,0,1,2,4,0,3
+2023,Data Scientist,Germany,Freelance,Entry,49239,Yes,Tensorflow,0,1,1,2,1,4
+2022,Data Scientist,Usa,Freelance,Senior,157255,Yes,Python,2,1,4,2,1,1
+2026,Data Analyst,Uk,Freelance,Mid,96648,Yes,Tensorflow,1,1,3,1,1,4
+2024,Data Analyst,Uk,Startup,Mid,99982,No,Pytorch,1,0,3,1,2,2
+2022,Ml Engineer,India,Freelance,Mid,31455,Yes,Pytorch,1,1,2,3,1,2
+2022,Data Analyst,India,Big Tech,Senior,53873,Yes,Pytorch,2,1,2,1,0,2
+2023,Data Analyst,Germany,Big Tech,Senior,154391,No,Sql,2,0,1,1,0,3
+2022,Data Scientist,Canada,Startup,Entry,59914,Yes,Sql,0,1,0,2,2,3
+2025,Nlp Engineer,India,Freelance,Senior,54092,Yes,Pytorch,2,1,2,4,1,2
+2024,Data Analyst,Germany,Freelance,Mid,68631,No,Python,1,0,1,1,1,1
+2024,Ml Engineer,Canada,Big Tech,Senior,187139,Yes,Tensorflow,2,1,0,3,0,4
+2025,Data Analyst,Canada,Freelance,Senior,170082,Yes,Pytorch,2,1,0,1,1,2
+2023,Data Scientist,Uk,Freelance,Senior,146227,No,Python,2,0,3,2,1,1
+2022,Data Analyst,India,Startup,Senior,51666,No,Pytorch,2,0,2,1,2,2
+2022,Ai Engineer,Usa,Big Tech,Mid,122513,No,Nlp,1,0,4,0,0,0
+2023,Ml Engineer,Germany,Freelance,Senior,176262,No,Nlp,2,0,1,3,1,0
+2026,Ai Engineer,India,Big Tech,Entry,16655,Yes,Sql,0,1,2,0,0,3
+2026,Data Analyst,Usa,Big Tech,Mid,90808,Yes,Python,1,1,4,1,0,1
+2024,Ml Engineer,Uk,Freelance,Entry,60764,Yes,Python,0,1,3,3,1,1
+2026,Data Analyst,Canada,Startup,Entry,49412,Yes,Tensorflow,0,1,0,1,2,4
+2022,Ml Engineer,Germany,Big Tech,Mid,118575,No,Nlp,1,0,1,3,0,0
+2025,Ai Engineer,Canada,Freelance,Senior,182664,Yes,Python,2,1,0,0,1,1
+2023,Ai Engineer,Uk,Big Tech,Senior,189446,No,Tensorflow,2,0,3,0,0,4
+2026,Nlp Engineer,Canada,Big Tech,Senior,150668,Yes,Sql,2,1,0,4,0,3
+2023,Data Scientist,Canada,Startup,Entry,35421,Yes,Tensorflow,0,1,0,2,2,4
+2022,Data Scientist,Uk,Freelance,Mid,113928,No,Tensorflow,1,0,3,2,1,4
+2026,Data Scientist,Uk,Freelance,Mid,121790,No,Tensorflow,1,0,3,2,1,4
+2024,Nlp Engineer,Germany,Freelance,Entry,65641,Yes,Tensorflow,0,1,1,4,1,4
+2023,Data Analyst,Canada,Big Tech,Mid,120653,No,Tensorflow,1,0,0,1,0,4
+2023,Data Scientist,Germany,Big Tech,Senior,162571,Yes,Nlp,2,1,1,2,0,0
+2026,Ml Engineer,India,Big Tech,Entry,8279,No,Nlp,0,0,2,3,0,0
+2023,Data Scientist,Canada,Big Tech,Mid,137660,No,Nlp,1,0,0,2,0,0
+2022,Nlp Engineer,Germany,Startup,Senior,166511,No,Python,2,0,1,4,2,1
+2024,Ai Engineer,Usa,Freelance,Entry,66110,No,Pytorch,0,0,4,0,1,2
+2023,Data Analyst,Canada,Startup,Entry,50849,Yes,Sql,0,1,0,1,2,3
+2023,Data Scientist,India,Startup,Entry,19622,Yes,Tensorflow,0,1,2,2,2,4
+2022,Nlp Engineer,Germany,Startup,Senior,192358,No,Sql,2,0,1,4,2,3
+2026,Ai Engineer,Canada,Startup,Senior,201134,Yes,Python,2,1,0,0,2,1
+2023,Nlp Engineer,Uk,Freelance,Mid,78441,Yes,Tensorflow,1,1,3,4,1,4
+2026,Ml Engineer,Canada,Big Tech,Entry,23242,No,Python,0,0,0,3,0,1
+2024,Data Analyst,Canada,Freelance,Entry,65670,Yes,Python,0,1,0,1,1,1
+2023,Data Scientist,Uk,Big Tech,Senior,144206,Yes,Sql,2,1,3,2,0,3
+2024,Data Analyst,Usa,Freelance,Entry,52221,Yes,Sql,0,1,4,1,1,3
+2024,Data Scientist,India,Freelance,Mid,31312,No,Pytorch,1,0,2,2,1,2
+2023,Ml Engineer,Germany,Startup,Entry,43260,No,Tensorflow,0,0,1,3,2,4
+2022,Data Analyst,Germany,Freelance,Mid,121679,No,Sql,1,0,1,1,1,3
+2022,Nlp Engineer,India,Startup,Senior,66407,No,Tensorflow,2,0,2,4,2,4
+2024,Ml Engineer,Germany,Freelance,Senior,185571,No,Python,2,0,1,3,1,1
+2026,Ml Engineer,Germany,Startup,Mid,68266,Yes,Pytorch,1,1,1,3,2,2
+2023,Data Analyst,Canada,Big Tech,Mid,97480,Yes,Tensorflow,1,1,0,1,0,4
+2022,Ai Engineer,Usa,Startup,Mid,106515,Yes,Sql,1,1,4,0,2,3
+2024,Ai Engineer,Uk,Big Tech,Senior,133567,No,Nlp,2,0,3,0,0,0
+2025,Nlp Engineer,Canada,Freelance,Mid,104691,Yes,Tensorflow,1,1,0,4,1,4
+2024,Nlp Engineer,Germany,Big Tech,Senior,134891,Yes,Nlp,2,1,1,4,0,0
+2022,Data Analyst,India,Big Tech,Senior,48748,Yes,Nlp,2,1,2,1,0,0
+2023,Ai Engineer,Canada,Freelance,Senior,194663,Yes,Sql,2,1,0,0,1,3
+2024,Data Scientist,Usa,Big Tech,Entry,55486,Yes,Pytorch,0,1,4,2,0,2
+2022,Ml Engineer,Uk,Startup,Mid,71793,Yes,Sql,1,1,3,3,2,3
+2025,Data Scientist,Uk,Startup,Senior,187913,No,Python,2,0,3,2,2,1
+2025,Ml Engineer,Germany,Startup,Mid,115509,Yes,Pytorch,1,1,1,3,2,2
+2025,Data Analyst,Uk,Startup,Mid,88949,Yes,Pytorch,1,1,3,1,2,2
+2024,Ai Engineer,India,Freelance,Mid,25878,No,Nlp,1,0,2,0,1,0
+2022,Ml Engineer,Canada,Startup,Entry,50819,Yes,Nlp,0,1,0,3,2,0
+2026,Data Analyst,Usa,Freelance,Entry,37763,Yes,Sql,0,1,4,1,1,3
+2024,Data Analyst,Usa,Big Tech,Mid,114268,No,Tensorflow,1,0,4,1,0,4
+2025,Data Analyst,Usa,Big Tech,Mid,91932,Yes,Pytorch,1,1,4,1,0,2
+2022,Ai Engineer,Usa,Freelance,Mid,91705,Yes,Nlp,1,1,4,0,1,0
+2026,Data Analyst,India,Startup,Mid,35074,Yes,Tensorflow,1,1,2,1,2,4
+2025,Ai Engineer,Usa,Freelance,Mid,109762,No,Tensorflow,1,0,4,0,1,4
+2026,Ai Engineer,Usa,Startup,Mid,142715,Yes,Sql,1,1,4,0,2,3
+2022,Ai Engineer,Canada,Big Tech,Entry,61805,No,Pytorch,0,0,0,0,0,2
+2022,Data Analyst,Germany,Startup,Entry,57295,Yes,Nlp,0,1,1,1,2,0
+2024,Ai Engineer,India,Big Tech,Senior,69474,Yes,Nlp,2,1,2,0,0,0
+2024,Ml Engineer,Germany,Big Tech,Mid,98206,No,Python,1,0,1,3,0,1
+2026,Data Scientist,Germany,Freelance,Entry,60298,Yes,Sql,0,1,1,2,1,3
+2022,Nlp Engineer,Usa,Startup,Senior,198039,No,Tensorflow,2,0,4,4,2,4
+2024,Data Analyst,Canada,Startup,Senior,172548,Yes,Python,2,1,0,1,2,1
+2024,Ai Engineer,Usa,Startup,Senior,199673,Yes,Tensorflow,2,1,4,0,2,4
+2024,Data Analyst,India,Startup,Entry,14733,Yes,Pytorch,0,1,2,1,2,2
+2022,Ml Engineer,Canada,Big Tech,Mid,109634,Yes,Python,1,1,0,3,0,1
+2024,Nlp Engineer,India,Startup,Mid,43578,Yes,Tensorflow,1,1,2,4,2,4
+2026,Data Scientist,Canada,Big Tech,Entry,44472,No,Sql,0,0,0,2,0,3
+2022,Data Analyst,Uk,Big Tech,Mid,109187,No,Python,1,0,3,1,0,1
+2023,Ml Engineer,Usa,Freelance,Mid,83428,No,Nlp,1,0,4,3,1,0
+2025,Nlp Engineer,India,Freelance,Senior,58198,No,Nlp,2,0,2,4,1,0
+2022,Ai Engineer,Germany,Big Tech,Mid,76940,No,Sql,1,0,1,0,0,3
+2026,Ml Engineer,India,Big Tech,Mid,41319,Yes,Pytorch,1,1,2,3,0,2
+2026,Ai Engineer,Usa,Startup,Senior,181902,No,Tensorflow,2,0,4,0,2,4
+2025,Data Analyst,Usa,Startup,Senior,209184,No,Nlp,2,0,4,1,2,0
+2025,Data Analyst,Usa,Big Tech,Senior,187972,Yes,Pytorch,2,1,4,1,0,2
+2026,Data Scientist,Usa,Big Tech,Entry,44002,No,Sql,0,0,4,2,0,3
+2023,Data Analyst,Canada,Big Tech,Mid,100515,No,Tensorflow,1,0,0,1,0,4
+2024,Data Scientist,Germany,Freelance,Senior,148227,No,Pytorch,2,0,1,2,1,2
+2025,Ai Engineer,India,Startup,Entry,18486,No,Pytorch,0,0,2,0,2,2
+2023,Data Scientist,India,Freelance,Senior,58755,Yes,Python,2,1,2,2,1,1
+2026,Ml Engineer,Uk,Freelance,Senior,175222,No,Python,2,0,3,3,1,1
+2024,Nlp Engineer,Uk,Startup,Senior,138557,No,Python,2,0,3,4,2,1
+2026,Data Analyst,Canada,Freelance,Entry,35162,Yes,Sql,0,1,0,1,1,3
+2025,Ml Engineer,Germany,Startup,Mid,130479,Yes,Nlp,1,1,1,3,2,0
+2025,Data Analyst,Uk,Freelance,Senior,189437,Yes,Pytorch,2,1,3,1,1,2
+2026,Data Scientist,Canada,Big Tech,Entry,41454,Yes,Python,0,1,0,2,0,1
+2022,Data Analyst,Canada,Big Tech,Mid,128014,No,Nlp,1,0,0,1,0,0
+2022,Nlp Engineer,Canada,Freelance,Entry,56048,Yes,Tensorflow,0,1,0,4,1,4
+2025,Data Scientist,Germany,Big Tech,Senior,178831,No,Pytorch,2,0,1,2,0,2
+2022,Data Scientist,Uk,Big Tech,Senior,144179,No,Pytorch,2,0,3,2,0,2
+2024,Ml Engineer,Uk,Big Tech,Entry,41067,Yes,Pytorch,0,1,3,3,0,2
+2025,Ml Engineer,Germany,Big Tech,Mid,89837,No,Tensorflow,1,0,1,3,0,4
+2026,Ai Engineer,Canada,Startup,Entry,34155,Yes,Sql,0,1,0,0,2,3
+2024,Nlp Engineer,Germany,Freelance,Mid,117604,No,Pytorch,1,0,1,4,1,2
+2025,Ai Engineer,Uk,Freelance,Senior,175789,No,Pytorch,2,0,3,0,1,2
+2024,Ml Engineer,Usa,Startup,Senior,205774,Yes,Tensorflow,2,1,4,3,2,4
+2024,Nlp Engineer,Canada,Big Tech,Mid,94941,Yes,Nlp,1,1,0,4,0,0
+2026,Ai Engineer,Canada,Big Tech,Mid,117865,No,Sql,1,0,0,0,0,3
+2025,Data Analyst,Usa,Freelance,Entry,55168,Yes,Sql,0,1,4,1,1,3
+2023,Ai Engineer,Canada,Freelance,Entry,37841,No,Nlp,0,0,0,0,1,0
+2022,Nlp Engineer,Uk,Freelance,Entry,48208,No,Python,0,0,3,4,1,1
+2024,Nlp Engineer,Usa,Big Tech,Senior,219152,Yes,Python,2,1,4,4,0,1
+2025,Nlp Engineer,Canada,Startup,Entry,42298,Yes,Sql,0,1,0,4,2,3
+2023,Data Analyst,Uk,Startup,Senior,152002,Yes,Sql,2,1,3,1,2,3
+2022,Ml Engineer,Canada,Big Tech,Entry,38654,No,Pytorch,0,0,0,3,0,2
+2022,Nlp Engineer,Usa,Big Tech,Senior,196748,Yes,Pytorch,2,1,4,4,0,2
+2022,Data Analyst,Uk,Startup,Senior,175129,No,Tensorflow,2,0,3,1,2,4
+2026,Data Scientist,Canada,Big Tech,Entry,56359,Yes,Nlp,0,1,0,2,0,0
+2026,Data Analyst,Usa,Big Tech,Mid,101065,Yes,Tensorflow,1,1,4,1,0,4
+2026,Data Analyst,Canada,Big Tech,Senior,203361,Yes,Tensorflow,2,1,0,1,0,4
+2024,Nlp Engineer,Canada,Big Tech,Senior,195022,Yes,Pytorch,2,1,0,4,0,2
+2022,Ai Engineer,Canada,Big Tech,Mid,82474,No,Tensorflow,1,0,0,0,0,4
+2022,Data Analyst,Germany,Freelance,Senior,145167,Yes,Python,2,1,1,1,1,1
+2023,Ml Engineer,Germany,Freelance,Mid,121250,No,Python,1,0,1,3,1,1
+2024,Nlp Engineer,Uk,Freelance,Senior,143273,Yes,Pytorch,2,1,3,4,1,2
+2023,Ml Engineer,Canada,Freelance,Entry,47544,No,Tensorflow,0,0,0,3,1,4
+2023,Ai Engineer,India,Big Tech,Mid,32027,No,Tensorflow,1,0,2,0,0,4
+2025,Ai Engineer,India,Freelance,Mid,24148,No,Python,1,0,2,0,1,1
+2025,Ai Engineer,Uk,Big Tech,Mid,125007,Yes,Sql,1,1,3,0,0,3
+2024,Ai Engineer,Germany,Startup,Mid,123016,No,Nlp,1,0,1,0,2,0
+2026,Ml Engineer,Uk,Freelance,Senior,151749,Yes,Python,2,1,3,3,1,1
+2023,Ml Engineer,Germany,Freelance,Mid,99872,No,Pytorch,1,0,1,3,1,2
+2023,Ai Engineer,Canada,Freelance,Mid,76644,No,Tensorflow,1,0,0,0,1,4
+2026,Ai Engineer,India,Big Tech,Entry,20368,Yes,Tensorflow,0,1,2,0,0,4
+2025,Ml Engineer,Uk,Freelance,Mid,80416,Yes,Pytorch,1,1,3,3,1,2
+2023,Ai Engineer,Canada,Freelance,Senior,178021,No,Python,2,0,0,0,1,1
+2023,Data Scientist,Germany,Big Tech,Mid,79273,No,Sql,1,0,1,2,0,3
+2025,Ai Engineer,Germany,Startup,Senior,175513,Yes,Sql,2,1,1,0,2,3
+2022,Data Analyst,India,Big Tech,Mid,45801,Yes,Nlp,1,1,2,1,0,0
+2024,Data Scientist,Canada,Big Tech,Entry,61000,No,Nlp,0,0,0,2,0,0
+2025,Ai Engineer,Canada,Big Tech,Senior,143693,Yes,Nlp,2,1,0,0,0,0
+2022,Nlp Engineer,Uk,Freelance,Entry,63373,Yes,Python,0,1,3,4,1,1
+2025,Ai Engineer,India,Big Tech,Senior,56662,Yes,Sql,2,1,2,0,0,3
+2026,Ai Engineer,India,Freelance,Senior,48562,No,Nlp,2,0,2,0,1,0
+2024,Data Scientist,Canada,Big Tech,Entry,23642,No,Sql,0,0,0,2,0,3
+2024,Ml Engineer,Canada,Freelance,Mid,103498,Yes,Nlp,1,1,0,3,1,0
+2024,Nlp Engineer,Uk,Startup,Entry,36859,Yes,Python,0,1,3,4,2,1
+2026,Nlp Engineer,Usa,Startup,Senior,183898,No,Sql,2,0,4,4,2,3
+2023,Ml Engineer,Germany,Startup,Mid,82794,No,Python,1,0,1,3,2,1
+2023,Data Analyst,Usa,Big Tech,Entry,63822,Yes,Pytorch,0,1,4,1,0,2
+2022,Data Analyst,India,Big Tech,Entry,13390,Yes,Python,0,1,2,1,0,1
+2023,Nlp Engineer,Canada,Freelance,Senior,195021,Yes,Python,2,1,0,4,1,1
+2025,Nlp Engineer,Germany,Freelance,Mid,79767,Yes,Nlp,1,1,1,4,1,0
+2024,Data Analyst,Germany,Freelance,Entry,54940,No,Pytorch,0,0,1,1,1,2
+2025,Data Scientist,Germany,Big Tech,Mid,97297,No,Sql,1,0,1,2,0,3
+2022,Data Analyst,India,Startup,Mid,25189,Yes,Sql,1,1,2,1,2,3
+2026,Data Scientist,Uk,Freelance,Entry,32107,Yes,Python,0,1,3,2,1,1
+2026,Ml Engineer,Germany,Big Tech,Senior,143352,No,Sql,2,0,1,3,0,3
+2023,Nlp Engineer,Uk,Freelance,Senior,195372,Yes,Sql,2,1,3,4,1,3
+2022,Data Analyst,Uk,Big Tech,Mid,131527,No,Nlp,1,0,3,1,0,0
+2024,Data Scientist,Usa,Big Tech,Entry,66084,Yes,Pytorch,0,1,4,2,0,2
+2022,Nlp Engineer,India,Freelance,Senior,52146,Yes,Python,2,1,2,4,1,1
+2024,Ml Engineer,Usa,Big Tech,Entry,35575,No,Nlp,0,0,4,3,0,0
+2025,Ml Engineer,Canada,Freelance,Entry,46470,No,Sql,0,0,0,3,1,3
+2024,Nlp Engineer,Germany,Freelance,Senior,167525,Yes,Sql,2,1,1,4,1,3
+2023,Nlp Engineer,Uk,Startup,Entry,27924,No,Tensorflow,0,0,3,4,2,4
+2026,Data Scientist,Uk,Startup,Mid,118627,No,Tensorflow,1,0,3,2,2,4
+2025,Nlp Engineer,Canada,Freelance,Senior,205793,Yes,Tensorflow,2,1,0,4,1,4
+2025,Ai Engineer,Uk,Freelance,Senior,197313,No,Python,2,0,3,0,1,1
+2023,Ml Engineer,Usa,Startup,Senior,223711,Yes,Sql,2,1,4,3,2,3
+2025,Ai Engineer,Usa,Freelance,Mid,151070,Yes,Nlp,1,1,4,0,1,0
+2025,Data Analyst,Uk,Big Tech,Senior,163708,Yes,Tensorflow,2,1,3,1,0,4
+2026,Ai Engineer,Germany,Startup,Mid,124174,No,Nlp,1,0,1,0,2,0
+2025,Data Scientist,Germany,Freelance,Mid,122370,No,Python,1,0,1,2,1,1
+2026,Ml Engineer,Usa,Startup,Mid,88246,No,Sql,1,0,4,3,2,3
+2024,Ai Engineer,India,Big Tech,Senior,61230,Yes,Pytorch,2,1,2,0,0,2
+2026,Ml Engineer,Uk,Freelance,Entry,23204,No,Nlp,0,0,3,3,1,0
+2026,Ml Engineer,Canada,Freelance,Senior,178181,No,Nlp,2,0,0,3,1,0
+2023,Nlp Engineer,Uk,Big Tech,Entry,29218,Yes,Sql,0,1,3,4,0,3
+2026,Nlp Engineer,India,Startup,Mid,34508,No,Nlp,1,0,2,4,2,0
+2025,Data Analyst,India,Big Tech,Entry,15864,No,Nlp,0,0,2,1,0,0
+2024,Ml Engineer,Canada,Freelance,Entry,27463,Yes,Sql,0,1,0,3,1,3
+2025,Ml Engineer,Uk,Big Tech,Entry,52206,Yes,Sql,0,1,3,3,0,3
+2024,Data Scientist,Uk,Big Tech,Entry,50938,Yes,Sql,0,1,3,2,0,3
+2025,Ml Engineer,Germany,Big Tech,Entry,30454,Yes,Nlp,0,1,1,3,0,0
+2025,Ml Engineer,India,Big Tech,Entry,22188,No,Sql,0,0,2,3,0,3
+2022,Ai Engineer,Germany,Startup,Mid,74133,No,Pytorch,1,0,1,0,2,2
+2026,Ml Engineer,India,Big Tech,Entry,21705,No,Sql,0,0,2,3,0,3
+2025,Data Analyst,India,Startup,Senior,68183,No,Tensorflow,2,0,2,1,2,4
+2024,Nlp Engineer,Germany,Big Tech,Senior,137989,Yes,Python,2,1,1,4,0,1
+2025,Ml Engineer,Canada,Big Tech,Entry,67547,No,Python,0,0,0,3,0,1
+2025,Nlp Engineer,Canada,Freelance,Mid,108112,No,Python,1,0,0,4,1,1
+2026,Data Scientist,Canada,Freelance,Entry,66382,Yes,Tensorflow,0,1,0,2,1,4
+2026,Nlp Engineer,India,Big Tech,Senior,64962,No,Pytorch,2,0,2,4,0,2
+2026,Nlp Engineer,Usa,Big Tech,Senior,233365,Yes,Sql,2,1,4,4,0,3
+2026,Ml Engineer,Usa,Freelance,Mid,102900,Yes,Pytorch,1,1,4,3,1,2
+2024,Ai Engineer,Germany,Big Tech,Entry,41941,Yes,Tensorflow,0,1,1,0,0,4
+2025,Ai Engineer,Uk,Startup,Senior,155203,No,Tensorflow,2,0,3,0,2,4
+2023,Data Analyst,Usa,Big Tech,Mid,141033,Yes,Tensorflow,1,1,4,1,0,4
+2024,Data Scientist,Usa,Freelance,Mid,130975,Yes,Pytorch,1,1,4,2,1,2
+2023,Ai Engineer,India,Big Tech,Mid,47482,Yes,Sql,1,1,2,0,0,3
+2024,Data Scientist,Usa,Startup,Senior,199119,No,Nlp,2,0,4,2,2,0
+2026,Ml Engineer,India,Freelance,Senior,50447,Yes,Nlp,2,1,2,3,1,0
+2025,Ai Engineer,Uk,Freelance,Mid,91504,Yes,Pytorch,1,1,3,0,1,2
+2022,Ai Engineer,Canada,Freelance,Entry,47405,Yes,Sql,0,1,0,0,1,3
+2026,Ml Engineer,Germany,Startup,Mid,126067,Yes,Sql,1,1,1,3,2,3
+2023,Data Analyst,Uk,Startup,Entry,43395,No,Pytorch,0,0,3,1,2,2
+2025,Nlp Engineer,Canada,Freelance,Entry,54075,No,Nlp,0,0,0,4,1,0
+2025,Ai Engineer,Germany,Big Tech,Mid,92276,Yes,Tensorflow,1,1,1,0,0,4
+2026,Ai Engineer,Usa,Freelance,Entry,53404,Yes,Nlp,0,1,4,0,1,0
+2026,Ml Engineer,Usa,Freelance,Senior,182707,Yes,Nlp,2,1,4,3,1,0
+2023,Ai Engineer,Canada,Startup,Mid,112279,Yes,Pytorch,1,1,0,0,2,2
+2026,Data Analyst,India,Freelance,Mid,28491,No,Nlp,1,0,2,1,1,0
+2022,Ai Engineer,India,Freelance,Entry,9671,Yes,Tensorflow,0,1,2,0,1,4
+2026,Ai Engineer,Usa,Freelance,Senior,215996,Yes,Pytorch,2,1,4,0,1,2
+2023,Data Analyst,Germany,Freelance,Senior,148765,No,Sql,2,0,1,1,1,3
+2026,Nlp Engineer,Germany,Startup,Senior,186388,No,Nlp,2,0,1,4,2,0
+2022,Data Scientist,Canada,Startup,Senior,150148,Yes,Sql,2,1,0,2,2,3
+2026,Ml Engineer,Uk,Startup,Senior,140614,No,Python,2,0,3,3,2,1
+2022,Data Analyst,Canada,Freelance,Senior,168716,No,Pytorch,2,0,0,1,1,2
+2023,Ai Engineer,Uk,Startup,Mid,78788,No,Tensorflow,1,0,3,0,2,4
+2025,Data Scientist,Uk,Big Tech,Mid,82338,Yes,Tensorflow,1,1,3,2,0,4
+2025,Data Scientist,Canada,Big Tech,Entry,68683,Yes,Tensorflow,0,1,0,2,0,4
+2022,Ml Engineer,Usa,Freelance,Entry,26396,No,Python,0,0,4,3,1,1
+2026,Nlp Engineer,Germany,Startup,Entry,35587,No,Sql,0,0,1,4,2,3
+2026,Ml Engineer,Germany,Startup,Senior,158973,Yes,Pytorch,2,1,1,3,2,2
+2023,Nlp Engineer,Uk,Big Tech,Entry,24795,Yes,Tensorflow,0,1,3,4,0,4
+2024,Data Scientist,Germany,Freelance,Entry,64540,Yes,Pytorch,0,1,1,2,1,2
+2023,Nlp Engineer,Uk,Freelance,Mid,113469,No,Pytorch,1,0,3,4,1,2
+2022,Nlp Engineer,Usa,Big Tech,Entry,57155,No,Sql,0,0,4,4,0,3
+2025,Data Scientist,Germany,Startup,Mid,73120,Yes,Tensorflow,1,1,1,2,2,4
+2026,Nlp Engineer,Canada,Freelance,Senior,195045,Yes,Tensorflow,2,1,0,4,1,4
+2024,Ml Engineer,India,Startup,Mid,34596,No,Python,1,0,2,3,2,1
+2025,Data Scientist,India,Startup,Mid,36690,No,Tensorflow,1,0,2,2,2,4
+2025,Ai Engineer,Usa,Freelance,Entry,42022,Yes,Tensorflow,0,1,4,0,1,4
+2022,Nlp Engineer,Usa,Startup,Mid,94036,Yes,Pytorch,1,1,4,4,2,2
+2026,Nlp Engineer,Uk,Freelance,Mid,131649,Yes,Pytorch,1,1,3,4,1,2
+2023,Ml Engineer,Germany,Startup,Senior,146902,Yes,Python,2,1,1,3,2,1
+2025,Ml Engineer,Usa,Big Tech,Entry,46480,No,Sql,0,0,4,3,0,3
+2025,Ml Engineer,Germany,Big Tech,Entry,33239,Yes,Nlp,0,1,1,3,0,0
+2024,Data Analyst,Canada,Freelance,Senior,204222,No,Pytorch,2,0,0,1,1,2
+2022,Data Analyst,India,Big Tech,Mid,45409,No,Tensorflow,1,0,2,1,0,4
+2026,Data Scientist,India,Startup,Senior,65378,Yes,Python,2,1,2,2,2,1
+2022,Data Scientist,Uk,Big Tech,Entry,35217,Yes,Tensorflow,0,1,3,2,0,4
+2025,Ai Engineer,Canada,Big Tech,Mid,88707,Yes,Pytorch,1,1,0,0,0,2
+2023,Data Scientist,Canada,Big Tech,Entry,32579,No,Pytorch,0,0,0,2,0,2
+2022,Data Scientist,Uk,Startup,Mid,72026,Yes,Sql,1,1,3,2,2,3
+2025,Nlp Engineer,Germany,Big Tech,Senior,175037,Yes,Nlp,2,1,1,4,0,0
+2023,Ml Engineer,Germany,Startup,Senior,156607,No,Sql,2,0,1,3,2,3
+2024,Data Analyst,Uk,Freelance,Entry,50209,No,Nlp,0,0,3,1,1,0
+2022,Ml Engineer,Uk,Freelance,Entry,46213,No,Python,0,0,3,3,1,1
+2025,Data Scientist,Uk,Freelance,Senior,143612,Yes,Nlp,2,1,3,2,1,0
+2024,Data Scientist,Usa,Freelance,Entry,60923,Yes,Nlp,0,1,4,2,1,0
+2023,Ai Engineer,Germany,Startup,Entry,29482,Yes,Pytorch,0,1,1,0,2,2
+2022,Nlp Engineer,Usa,Big Tech,Senior,175128,Yes,Nlp,2,1,4,4,0,0
+2026,Data Scientist,Usa,Freelance,Mid,132932,No,Nlp,1,0,4,2,1,0
+2025,Data Analyst,Uk,Freelance,Mid,90880,No,Pytorch,1,0,3,1,1,2
+2023,Data Analyst,Canada,Big Tech,Entry,33882,Yes,Pytorch,0,1,0,1,0,2
+2024,Ml Engineer,Germany,Freelance,Entry,53123,Yes,Python,0,1,1,3,1,1
+2025,Data Analyst,Canada,Startup,Mid,132317,No,Sql,1,0,0,1,2,3
+2025,Data Analyst,India,Big Tech,Senior,58182,No,Tensorflow,2,0,2,1,0,4
+2024,Ai Engineer,India,Startup,Senior,54448,Yes,Sql,2,1,2,0,2,3
+2026,Ml Engineer,Canada,Big Tech,Mid,133998,No,Tensorflow,1,0,0,3,0,4
+2024,Ml Engineer,India,Startup,Mid,38229,No,Tensorflow,1,0,2,3,2,4
+2026,Data Analyst,Usa,Startup,Entry,54769,Yes,Pytorch,0,1,4,1,2,2
+2026,Data Analyst,Uk,Big Tech,Entry,36883,Yes,Tensorflow,0,1,3,1,0,4
+2026,Ml Engineer,India,Freelance,Entry,11950,No,Sql,0,0,2,3,1,3
+2023,Data Analyst,Germany,Freelance,Senior,177278,Yes,Python,2,1,1,1,1,1
+2022,Data Scientist,Usa,Startup,Entry,54242,No,Tensorflow,0,0,4,2,2,4
+2023,Ml Engineer,Uk,Big Tech,Entry,48163,No,Nlp,0,0,3,3,0,0
+2025,Data Analyst,Germany,Freelance,Entry,42886,Yes,Sql,0,1,1,1,1,3
+2023,Data Analyst,Usa,Freelance,Senior,203851,No,Tensorflow,2,0,4,1,1,4
+2023,Data Scientist,Uk,Big Tech,Entry,24838,No,Pytorch,0,0,3,2,0,2
+2025,Data Analyst,Uk,Startup,Senior,174164,Yes,Pytorch,2,1,3,1,2,2
+2022,Data Analyst,Canada,Big Tech,Mid,135811,Yes,Sql,1,1,0,1,0,3
+2023,Nlp Engineer,Germany,Freelance,Mid,73999,Yes,Tensorflow,1,1,1,4,1,4
+2024,Data Scientist,Germany,Freelance,Mid,110829,No,Sql,1,0,1,2,1,3
+2024,Ai Engineer,Uk,Freelance,Mid,131188,No,Tensorflow,1,0,3,0,1,4
+2023,Data Scientist,Uk,Freelance,Mid,98363,No,Python,1,0,3,2,1,1
+2024,Data Analyst,Usa,Big Tech,Senior,230295,Yes,Nlp,2,1,4,1,0,0
+2022,Ai Engineer,India,Startup,Mid,34181,No,Pytorch,1,0,2,0,2,2
+2024,Ai Engineer,Canada,Big Tech,Mid,78973,No,Nlp,1,0,0,0,0,0
+2023,Data Analyst,Germany,Big Tech,Entry,54430,No,Nlp,0,0,1,1,0,0
+2022,Data Scientist,Uk,Startup,Entry,27363,Yes,Sql,0,1,3,2,2,3
+2026,Ml Engineer,Usa,Startup,Entry,27145,No,Nlp,0,0,4,3,2,0
+2022,Ml Engineer,Canada,Freelance,Mid,128246,Yes,Nlp,1,1,0,3,1,0
+2022,Data Scientist,Uk,Startup,Senior,138609,Yes,Python,2,1,3,2,2,1
+2025,Ml Engineer,Uk,Startup,Senior,155097,Yes,Pytorch,2,1,3,3,2,2
+2023,Data Analyst,Canada,Freelance,Entry,58362,Yes,Pytorch,0,1,0,1,1,2
+2023,Nlp Engineer,Usa,Startup,Entry,42844,Yes,Python,0,1,4,4,2,1
+2022,Ml Engineer,Uk,Big Tech,Entry,33708,No,Nlp,0,0,3,3,0,0
+2025,Nlp Engineer,Germany,Startup,Mid,125435,Yes,Nlp,1,1,1,4,2,0
+2022,Ai Engineer,Germany,Startup,Entry,26441,No,Python,0,0,1,0,2,1
+2026,Data Analyst,Usa,Freelance,Senior,219408,Yes,Tensorflow,2,1,4,1,1,4
+2026,Ai Engineer,Canada,Freelance,Entry,65898,No,Pytorch,0,0,0,0,1,2
+2024,Data Analyst,Germany,Big Tech,Mid,88597,Yes,Sql,1,1,1,1,0,3
+2026,Ml Engineer,Usa,Freelance,Mid,117611,No,Tensorflow,1,0,4,3,1,4
+2025,Data Analyst,India,Big Tech,Entry,11724,No,Pytorch,0,0,2,1,0,2
+2022,Ml Engineer,Germany,Big Tech,Senior,158363,Yes,Pytorch,2,1,1,3,0,2
+2023,Ml Engineer,Canada,Startup,Entry,30147,No,Sql,0,0,0,3,2,3
+2024,Ai Engineer,Uk,Startup,Mid,77412,No,Sql,1,0,3,0,2,3
+2023,Data Analyst,Canada,Freelance,Mid,101792,Yes,Pytorch,1,1,0,1,1,2
+2022,Ai Engineer,Usa,Startup,Mid,129782,Yes,Sql,1,1,4,0,2,3
+2026,Data Analyst,Uk,Big Tech,Mid,88203,Yes,Tensorflow,1,1,3,1,0,4
+2024,Nlp Engineer,India,Freelance,Entry,23705,No,Tensorflow,0,0,2,4,1,4
+2024,Ml Engineer,Germany,Freelance,Mid,67276,No,Pytorch,1,0,1,3,1,2
+2023,Ml Engineer,Germany,Freelance,Entry,44530,No,Tensorflow,0,0,1,3,1,4
+2026,Ai Engineer,Canada,Big Tech,Senior,147580,No,Nlp,2,0,0,0,0,0
+2023,Nlp Engineer,Canada,Startup,Entry,59822,Yes,Tensorflow,0,1,0,4,2,4
+2026,Data Scientist,India,Startup,Senior,61873,No,Pytorch,2,0,2,2,2,2
+2026,Ai Engineer,Usa,Big Tech,Mid,145414,No,Sql,1,0,4,0,0,3
+2024,Data Scientist,India,Startup,Entry,8080,No,Nlp,0,0,2,2,2,0
+2023,Ai Engineer,Germany,Big Tech,Mid,129670,Yes,Sql,1,1,1,0,0,3
+2026,Nlp Engineer,Usa,Big Tech,Senior,231379,Yes,Nlp,2,1,4,4,0,0
+2026,Ai Engineer,Uk,Big Tech,Mid,87495,Yes,Sql,1,1,3,0,0,3
+2024,Data Scientist,Usa,Freelance,Senior,187405,No,Sql,2,0,4,2,1,3
+2025,Data Analyst,Canada,Startup,Senior,161671,Yes,Tensorflow,2,1,0,1,2,4
+2025,Ai Engineer,Uk,Freelance,Senior,143742,Yes,Tensorflow,2,1,3,0,1,4
+2022,Data Scientist,Usa,Big Tech,Senior,168075,No,Pytorch,2,0,4,2,0,2
+2026,Data Scientist,India,Freelance,Mid,28666,Yes,Tensorflow,1,1,2,2,1,4
+2024,Nlp Engineer,Canada,Startup,Senior,192058,Yes,Pytorch,2,1,0,4,2,2
+2022,Data Scientist,Uk,Startup,Entry,59686,Yes,Python,0,1,3,2,2,1
+2024,Ai Engineer,Germany,Startup,Mid,120127,No,Pytorch,1,0,1,0,2,2
+2026,Data Scientist,Canada,Big Tech,Senior,149680,Yes,Sql,2,1,0,2,0,3
+2025,Ml Engineer,Usa,Big Tech,Entry,46384,Yes,Python,0,1,4,3,0,1
+2023,Data Analyst,Usa,Startup,Entry,45821,Yes,Nlp,0,1,4,1,2,0
+2024,Ai Engineer,India,Freelance,Senior,61375,No,Pytorch,2,0,2,0,1,2
+2022,Data Analyst,Canada,Startup,Entry,38082,Yes,Sql,0,1,0,1,2,3
+2026,Data Analyst,Usa,Big Tech,Senior,231112,No,Nlp,2,0,4,1,0,0
+2023,Data Analyst,Uk,Startup,Senior,177248,No,Tensorflow,2,0,3,1,2,4
+2026,Ai Engineer,Canada,Big Tech,Entry,38192,No,Tensorflow,0,0,0,0,0,4
+2023,Ai Engineer,Germany,Big Tech,Entry,42572,No,Nlp,0,0,1,0,0,0
+2026,Data Analyst,Uk,Startup,Entry,25003,Yes,Sql,0,1,3,1,2,3
+2023,Nlp Engineer,Germany,Freelance,Senior,174766,No,Tensorflow,2,0,1,4,1,4
+2025,Data Scientist,Uk,Freelance,Mid,102844,No,Python,1,0,3,2,1,1
+2023,Ml Engineer,Germany,Startup,Mid,117901,No,Pytorch,1,0,1,3,2,2
+2026,Ml Engineer,India,Big Tech,Senior,68840,Yes,Python,2,1,2,3,0,1
+2026,Data Scientist,Usa,Startup,Senior,156954,No,Python,2,0,4,2,2,1
+2024,Data Analyst,India,Freelance,Senior,49403,No,Sql,2,0,2,1,1,3
+2023,Data Analyst,Germany,Startup,Mid,113119,No,Python,1,0,1,1,2,1
+2022,Ai Engineer,Uk,Big Tech,Mid,74673,Yes,Pytorch,1,1,3,0,0,2
+2023,Data Scientist,Usa,Startup,Senior,230102,No,Tensorflow,2,0,4,2,2,4
+2022,Nlp Engineer,India,Startup,Senior,49708,No,Pytorch,2,0,2,4,2,2
+2022,Data Scientist,India,Big Tech,Mid,28588,Yes,Python,1,1,2,2,0,1
+2024,Ai Engineer,India,Startup,Mid,41596,Yes,Sql,1,1,2,0,2,3
+2025,Data Scientist,Usa,Freelance,Mid,137888,Yes,Python,1,1,4,2,1,1
+2024,Ai Engineer,Usa,Freelance,Mid,147921,Yes,Tensorflow,1,1,4,0,1,4
+2024,Nlp Engineer,Canada,Startup,Mid,99673,No,Tensorflow,1,0,0,4,2,4
+2025,Ai Engineer,Germany,Startup,Senior,171091,No,Tensorflow,2,0,1,0,2,4
+2025,Data Scientist,Canada,Big Tech,Entry,48081,No,Pytorch,0,0,0,2,0,2
+2026,Ml Engineer,Usa,Big Tech,Senior,185107,Yes,Nlp,2,1,4,3,0,0
+2023,Ml Engineer,India,Startup,Mid,37143,Yes,Nlp,1,1,2,3,2,0
+2022,Nlp Engineer,Usa,Big Tech,Senior,175320,No,Pytorch,2,0,4,4,0,2
+2022,Ai Engineer,Germany,Freelance,Mid,113355,No,Sql,1,0,1,0,1,3
+2026,Ai Engineer,India,Freelance,Entry,13919,No,Sql,0,0,2,0,1,3
+2023,Data Scientist,Canada,Startup,Mid,74441,No,Sql,1,0,0,2,2,3
+2025,Ai Engineer,Uk,Freelance,Senior,145768,Yes,Python,2,1,3,0,1,1
+2022,Ai Engineer,Usa,Startup,Entry,32077,No,Python,0,0,4,0,2,1
+2025,Ai Engineer,India,Startup,Senior,56995,No,Tensorflow,2,0,2,0,2,4
+2023,Ai Engineer,India,Freelance,Senior,64116,Yes,Pytorch,2,1,2,0,1,2
+2022,Data Analyst,Germany,Big Tech,Entry,40438,No,Nlp,0,0,1,1,0,0
+2022,Data Analyst,Canada,Freelance,Mid,71058,Yes,Pytorch,1,1,0,1,1,2
+2022,Data Analyst,Germany,Freelance,Entry,27980,Yes,Pytorch,0,1,1,1,1,2
+2025,Ai Engineer,Uk,Freelance,Mid,89274,No,Sql,1,0,3,0,1,3
+2026,Data Analyst,Usa,Startup,Senior,229500,Yes,Nlp,2,1,4,1,2,0
+2025,Data Scientist,Canada,Startup,Mid,121540,No,Nlp,1,0,0,2,2,0
+2022,Ai Engineer,Canada,Startup,Senior,151106,No,Tensorflow,2,0,0,0,2,4
+2023,Data Scientist,Germany,Freelance,Mid,73905,Yes,Python,1,1,1,2,1,1
+2023,Data Analyst,India,Startup,Entry,18152,Yes,Pytorch,0,1,2,1,2,2
+2022,Ai Engineer,Uk,Startup,Mid,126954,Yes,Pytorch,1,1,3,0,2,2
+2022,Data Scientist,Uk,Startup,Entry,65628,No,Pytorch,0,0,3,2,2,2
+2024,Data Analyst,Usa,Freelance,Senior,202302,Yes,Pytorch,2,1,4,1,1,2
+2025,Data Scientist,Germany,Big Tech,Senior,136698,Yes,Tensorflow,2,1,1,2,0,4
+2024,Data Analyst,India,Freelance,Entry,11604,Yes,Python,0,1,2,1,1,1
+2026,Ml Engineer,Uk,Big Tech,Senior,172179,No,Pytorch,2,0,3,3,0,2
+2022,Ml Engineer,Canada,Big Tech,Entry,65179,Yes,Sql,0,1,0,3,0,3
+2024,Ml Engineer,India,Startup,Mid,37374,Yes,Python,1,1,2,3,2,1
+2026,Ai Engineer,Canada,Freelance,Entry,45860,Yes,Tensorflow,0,1,0,0,1,4
+2023,Data Analyst,Uk,Startup,Senior,166511,Yes,Python,2,1,3,1,2,1
+2023,Data Analyst,Canada,Freelance,Senior,198584,Yes,Sql,2,1,0,1,1,3
+2023,Nlp Engineer,Uk,Startup,Mid,71232,Yes,Sql,1,1,3,4,2,3
+2025,Ai Engineer,Uk,Big Tech,Mid,120237,Yes,Tensorflow,1,1,3,0,0,4
+2025,Data Scientist,Uk,Freelance,Senior,164426,Yes,Sql,2,1,3,2,1,3
+2025,Nlp Engineer,Canada,Big Tech,Senior,183142,No,Pytorch,2,0,0,4,0,2
+2022,Data Analyst,Canada,Startup,Mid,111331,Yes,Python,1,1,0,1,2,1
+2024,Ai Engineer,India,Big Tech,Mid,31955,No,Tensorflow,1,0,2,0,0,4
+2025,Nlp Engineer,India,Big Tech,Senior,62684,Yes,Pytorch,2,1,2,4,0,2
+2024,Data Scientist,India,Big Tech,Senior,64550,Yes,Tensorflow,2,1,2,2,0,4
+2024,Ai Engineer,Germany,Freelance,Senior,197299,No,Sql,2,0,1,0,1,3
+2026,Ml Engineer,Germany,Big Tech,Entry,46149,No,Tensorflow,0,0,1,3,0,4
+2024,Nlp Engineer,India,Freelance,Senior,64070,Yes,Tensorflow,2,1,2,4,1,4
+2023,Ai Engineer,Canada,Freelance,Mid,129143,Yes,Python,1,1,0,0,1,1
+2024,Ml Engineer,Uk,Freelance,Senior,195962,No,Tensorflow,2,0,3,3,1,4
+2023,Data Analyst,India,Freelance,Mid,36034,No,Sql,1,0,2,1,1,3
+2024,Nlp Engineer,Usa,Big Tech,Entry,58081,No,Python,0,0,4,4,0,1
+2022,Ml Engineer,Germany,Big Tech,Mid,108069,No,Nlp,1,0,1,3,0,0
+2026,Data Analyst,Uk,Big Tech,Entry,52833,Yes,Pytorch,0,1,3,1,0,2
+2025,Data Analyst,Germany,Startup,Entry,35054,Yes,Python,0,1,1,1,2,1
+2022,Ai Engineer,Usa,Freelance,Senior,222782,Yes,Pytorch,2,1,4,0,1,2
+2023,Data Scientist,Canada,Startup,Entry,31397,No,Tensorflow,0,0,0,2,2,4
+2025,Ml Engineer,Uk,Startup,Senior,186191,No,Nlp,2,0,3,3,2,0
+2024,Ml Engineer,Uk,Startup,Senior,186957,Yes,Sql,2,1,3,3,2,3
+2025,Ml Engineer,Canada,Freelance,Entry,35087,No,Pytorch,0,0,0,3,1,2
+2022,Data Scientist,Uk,Big Tech,Entry,39447,Yes,Sql,0,1,3,2,0,3
+2023,Ai Engineer,Usa,Startup,Entry,52282,No,Pytorch,0,0,4,0,2,2
+2023,Ml Engineer,Usa,Startup,Mid,115701,No,Nlp,1,0,4,3,2,0
+2025,Data Scientist,Canada,Big Tech,Entry,60043,No,Tensorflow,0,0,0,2,0,4
+2022,Data Analyst,Canada,Freelance,Mid,114713,No,Sql,1,0,0,1,1,3
+2022,Nlp Engineer,India,Startup,Mid,29712,No,Pytorch,1,0,2,4,2,2
+2024,Ml Engineer,Germany,Startup,Mid,129274,Yes,Nlp,1,1,1,3,2,0
+2023,Data Scientist,India,Freelance,Entry,18193,No,Pytorch,0,0,2,2,1,2
+2022,Data Analyst,India,Freelance,Mid,26344,No,Tensorflow,1,0,2,1,1,4
+2023,Ai Engineer,Germany,Big Tech,Mid,78149,Yes,Python,1,1,1,0,0,1
+2025,Ai Engineer,Usa,Startup,Entry,39525,Yes,Tensorflow,0,1,4,0,2,4
+2022,Nlp Engineer,Germany,Big Tech,Entry,43133,No,Tensorflow,0,0,1,4,0,4
+2023,Ml Engineer,India,Big Tech,Entry,21644,Yes,Nlp,0,1,2,3,0,0
+2022,Nlp Engineer,Uk,Big Tech,Senior,196513,Yes,Sql,2,1,3,4,0,3
+2022,Ml Engineer,Canada,Freelance,Entry,28077,No,Sql,0,0,0,3,1,3
+2026,Data Scientist,India,Freelance,Mid,28003,Yes,Sql,1,1,2,2,1,3
+2022,Ai Engineer,Uk,Big Tech,Senior,168369,Yes,Pytorch,2,1,3,0,0,2
+2023,Ml Engineer,Usa,Big Tech,Entry,37269,No,Nlp,0,0,4,3,0,0
+2024,Data Analyst,Uk,Big Tech,Entry,29920,Yes,Nlp,0,1,3,1,0,0
+2022,Data Scientist,India,Startup,Entry,15528,No,Pytorch,0,0,2,2,2,2
+2026,Nlp Engineer,India,Freelance,Mid,33278,No,Tensorflow,1,0,2,4,1,4
+2026,Data Analyst,Uk,Freelance,Mid,124019,Yes,Python,1,1,3,1,1,1
+2026,Ai Engineer,Germany,Startup,Senior,159100,No,Tensorflow,2,0,1,0,2,4
+2022,Ai Engineer,India,Startup,Entry,13650,Yes,Pytorch,0,1,2,0,2,2
+2026,Ml Engineer,Germany,Big Tech,Entry,32258,Yes,Pytorch,0,1,1,3,0,2
+2024,Data Analyst,India,Big Tech,Senior,71130,Yes,Pytorch,2,1,2,1,0,2
+2023,Data Analyst,Usa,Startup,Entry,34628,Yes,Tensorflow,0,1,4,1,2,4
+2025,Data Analyst,India,Startup,Senior,69524,No,Python,2,0,2,1,2,1
+2025,Data Scientist,Germany,Big Tech,Entry,44371,Yes,Python,0,1,1,2,0,1
+2023,Nlp Engineer,Germany,Startup,Entry,58730,No,Python,0,0,1,4,2,1
+2025,Data Analyst,Germany,Freelance,Mid,110822,No,Tensorflow,1,0,1,1,1,4
+2022,Nlp Engineer,Canada,Startup,Mid,101663,Yes,Nlp,1,1,0,4,2,0
+2026,Nlp Engineer,Usa,Startup,Mid,134282,No,Tensorflow,1,0,4,4,2,4
+2023,Ml Engineer,Uk,Startup,Senior,160431,Yes,Python,2,1,3,3,2,1
+2022,Ai Engineer,Usa,Startup,Entry,61643,No,Sql,0,0,4,0,2,3
+2025,Nlp Engineer,Canada,Big Tech,Entry,23042,Yes,Tensorflow,0,1,0,4,0,4
+2025,Data Scientist,Uk,Big Tech,Entry,57574,No,Tensorflow,0,0,3,2,0,4
+2026,Ai Engineer,India,Big Tech,Senior,71308,No,Tensorflow,2,0,2,0,0,4
+2026,Ml Engineer,Canada,Freelance,Senior,182755,Yes,Sql,2,1,0,3,1,3
+2022,Data Analyst,India,Big Tech,Mid,31879,No,Python,1,0,2,1,0,1
+2026,Ai Engineer,Germany,Startup,Entry,62010,Yes,Sql,0,1,1,0,2,3
+2025,Ml Engineer,Usa,Freelance,Senior,191155,No,Pytorch,2,0,4,3,1,2
+2026,Ai Engineer,Germany,Startup,Entry,33710,Yes,Tensorflow,0,1,1,0,2,4
+2022,Data Analyst,India,Big Tech,Entry,18858,No,Tensorflow,0,0,2,1,0,4
+2022,Ai Engineer,Uk,Big Tech,Mid,108418,No,Pytorch,1,0,3,0,0,2
+2023,Ai Engineer,Uk,Freelance,Entry,46229,No,Nlp,0,0,3,0,1,0
+2025,Data Scientist,Usa,Startup,Entry,26722,No,Pytorch,0,0,4,2,2,2
+2022,Ml Engineer,Usa,Startup,Mid,80784,No,Tensorflow,1,0,4,3,2,4
+2024,Nlp Engineer,Usa,Startup,Entry,52390,Yes,Nlp,0,1,4,4,2,0
+2022,Data Scientist,Canada,Startup,Entry,35806,No,Python,0,0,0,2,2,1
+2024,Nlp Engineer,Germany,Freelance,Senior,176171,No,Sql,2,0,1,4,1,3
+2022,Data Analyst,Canada,Big Tech,Entry,61804,Yes,Tensorflow,0,1,0,1,0,4
+2022,Data Analyst,Germany,Freelance,Entry,56073,No,Nlp,0,0,1,1,1,0
+2024,Ai Engineer,India,Big Tech,Entry,16108,Yes,Sql,0,1,2,0,0,3
+2025,Ml Engineer,Uk,Startup,Entry,26235,Yes,Sql,0,1,3,3,2,3
+2022,Data Analyst,Uk,Startup,Senior,187534,No,Tensorflow,2,0,3,1,2,4
+2026,Ml Engineer,India,Big Tech,Mid,40890,No,Sql,1,0,2,3,0,3
+2025,Data Scientist,Germany,Startup,Mid,90876,Yes,Python,1,1,1,2,2,1
+2024,Data Analyst,Uk,Big Tech,Mid,122498,No,Pytorch,1,0,3,1,0,2
+2023,Ai Engineer,India,Freelance,Mid,46757,Yes,Python,1,1,2,0,1,1
+2023,Ai Engineer,India,Startup,Mid,27884,Yes,Sql,1,1,2,0,2,3
+2026,Nlp Engineer,India,Big Tech,Entry,12732,Yes,Tensorflow,0,1,2,4,0,4
+2024,Nlp Engineer,Germany,Big Tech,Entry,29539,Yes,Sql,0,1,1,4,0,3
+2023,Ai Engineer,Canada,Big Tech,Senior,177848,Yes,Pytorch,2,1,0,0,0,2
+2022,Data Analyst,Canada,Freelance,Mid,125959,Yes,Tensorflow,1,1,0,1,1,4
+2024,Data Scientist,India,Freelance,Senior,69746,No,Pytorch,2,0,2,2,1,2
+2026,Nlp Engineer,Uk,Big Tech,Senior,151081,No,Python,2,0,3,4,0,1
+2023,Nlp Engineer,Germany,Big Tech,Mid,104260,Yes,Sql,1,1,1,4,0,3
+2025,Ml Engineer,India,Startup,Mid,25994,No,Nlp,1,0,2,3,2,0
+2026,Data Analyst,Usa,Freelance,Senior,207138,Yes,Pytorch,2,1,4,1,1,2
+2026,Ml Engineer,Canada,Freelance,Senior,146731,Yes,Pytorch,2,1,0,3,1,2
+2026,Ai Engineer,Uk,Freelance,Senior,181386,No,Python,2,0,3,0,1,1
+2024,Ml Engineer,India,Startup,Entry,11404,No,Sql,0,0,2,3,2,3
+2024,Ai Engineer,India,Startup,Mid,43114,No,Python,1,0,2,0,2,1
+2024,Ai Engineer,Canada,Freelance,Senior,149724,Yes,Python,2,1,0,0,1,1
+2023,Data Scientist,Germany,Startup,Entry,54532,No,Nlp,0,0,1,2,2,0
+2022,Data Analyst,Canada,Big Tech,Entry,49849,No,Sql,0,0,0,1,0,3
+2025,Ml Engineer,Canada,Big Tech,Senior,206875,Yes,Python,2,1,0,3,0,1
+2023,Ml Engineer,Germany,Startup,Senior,166508,No,Python,2,0,1,3,2,1
+2024,Data Analyst,India,Startup,Senior,52391,Yes,Nlp,2,1,2,1,2,0
+2025,Nlp Engineer,Usa,Freelance,Entry,68118,No,Pytorch,0,0,4,4,1,2
+2024,Ai Engineer,Uk,Startup,Entry,54649,No,Python,0,0,3,0,2,1
+2024,Ai Engineer,India,Freelance,Entry,16261,Yes,Sql,0,1,2,0,1,3
+2022,Nlp Engineer,Canada,Freelance,Entry,67683,No,Nlp,0,0,0,4,1,0
+2026,Ai Engineer,Usa,Freelance,Entry,53012,No,Tensorflow,0,0,4,0,1,4
+2022,Data Scientist,Usa,Big Tech,Senior,178003,No,Sql,2,0,4,2,0,3
+2024,Ai Engineer,India,Startup,Senior,61062,No,Tensorflow,2,0,2,0,2,4
+2025,Data Scientist,Usa,Big Tech,Mid,138642,Yes,Nlp,1,1,4,2,0,0
+2026,Nlp Engineer,Usa,Big Tech,Entry,34106,No,Tensorflow,0,0,4,4,0,4
+2022,Ml Engineer,Canada,Startup,Senior,141698,No,Tensorflow,2,0,0,3,2,4
+2026,Nlp Engineer,Usa,Freelance,Senior,214826,No,Nlp,2,0,4,4,1,0
+2024,Data Scientist,India,Startup,Mid,26436,No,Tensorflow,1,0,2,2,2,4
+2022,Ml Engineer,Usa,Startup,Senior,231943,No,Python,2,0,4,3,2,1
+2025,Ai Engineer,India,Freelance,Entry,14928,Yes,Python,0,1,2,0,1,1
+2024,Ml Engineer,Uk,Freelance,Senior,190554,Yes,Pytorch,2,1,3,3,1,2
+2023,Ml Engineer,Uk,Freelance,Senior,161405,Yes,Nlp,2,1,3,3,1,0
+2024,Nlp Engineer,Uk,Big Tech,Senior,162978,Yes,Nlp,2,1,3,4,0,0
+2025,Ml Engineer,Canada,Big Tech,Mid,99486,No,Nlp,1,0,0,3,0,0
+2024,Ai Engineer,Uk,Freelance,Entry,52292,No,Python,0,0,3,0,1,1
+2022,Data Analyst,Canada,Startup,Senior,147661,Yes,Nlp,2,1,0,1,2,0
+2022,Ml Engineer,Uk,Freelance,Entry,38641,Yes,Python,0,1,3,3,1,1
+2025,Ml Engineer,Uk,Big Tech,Entry,63420,Yes,Python,0,1,3,3,0,1
+2022,Data Analyst,Usa,Big Tech,Entry,64088,Yes,Tensorflow,0,1,4,1,0,4
+2024,Data Analyst,India,Freelance,Senior,65383,Yes,Sql,2,1,2,1,1,3
+2023,Data Analyst,Germany,Startup,Senior,167245,No,Pytorch,2,0,1,1,2,2
+2022,Ai Engineer,Usa,Big Tech,Mid,83231,Yes,Pytorch,1,1,4,0,0,2
+2026,Ai Engineer,Uk,Big Tech,Entry,42704,No,Sql,0,0,3,0,0,3
+2025,Data Scientist,India,Freelance,Entry,23374,No,Sql,0,0,2,2,1,3
+2025,Ml Engineer,Germany,Big Tech,Mid,77566,Yes,Pytorch,1,1,1,3,0,2
+2023,Data Scientist,Uk,Freelance,Mid,81778,Yes,Python,1,1,3,2,1,1
+2024,Ai Engineer,Canada,Big Tech,Senior,202965,No,Pytorch,2,0,0,0,0,2
+2022,Data Scientist,Canada,Startup,Entry,44314,Yes,Nlp,0,1,0,2,2,0
+2026,Nlp Engineer,Canada,Startup,Senior,138253,Yes,Python,2,1,0,4,2,1
+2024,Nlp Engineer,India,Freelance,Mid,36609,Yes,Python,1,1,2,4,1,1
+2024,Data Analyst,Germany,Freelance,Mid,80379,No,Nlp,1,0,1,1,1,0
+2026,Nlp Engineer,Germany,Startup,Mid,111028,Yes,Tensorflow,1,1,1,4,2,4
+2022,Ai Engineer,Germany,Big Tech,Entry,60386,Yes,Pytorch,0,1,1,0,0,2
+2026,Data Scientist,Usa,Startup,Senior,190992,Yes,Sql,2,1,4,2,2,3
+2025,Data Analyst,Canada,Freelance,Entry,30732,No,Sql,0,0,0,1,1,3
+2023,Ml Engineer,Uk,Big Tech,Entry,24638,No,Python,0,0,3,3,0,1
+2024,Nlp Engineer,India,Startup,Entry,16934,Yes,Python,0,1,2,4,2,1
+2024,Nlp Engineer,Canada,Freelance,Senior,173874,No,Nlp,2,0,0,4,1,0
+2023,Data Scientist,India,Startup,Mid,26623,Yes,Nlp,1,1,2,2,2,0
+2024,Data Scientist,India,Freelance,Mid,43748,Yes,Python,1,1,2,2,1,1
+2022,Nlp Engineer,Usa,Freelance,Mid,92658,Yes,Sql,1,1,4,4,1,3
+2022,Ml Engineer,Uk,Startup,Entry,31560,Yes,Pytorch,0,1,3,3,2,2
+2023,Nlp Engineer,Uk,Startup,Entry,36718,No,Pytorch,0,0,3,4,2,2
+2023,Data Scientist,Uk,Big Tech,Mid,78354,Yes,Nlp,1,1,3,2,0,0
+2023,Data Analyst,Usa,Startup,Entry,44042,No,Python,0,0,4,1,2,1
+2025,Ml Engineer,Uk,Big Tech,Senior,172009,No,Pytorch,2,0,3,3,0,2
+2023,Nlp Engineer,Canada,Freelance,Senior,170021,Yes,Nlp,2,1,0,4,1,0
+2025,Ai Engineer,Germany,Big Tech,Senior,189548,Yes,Sql,2,1,1,0,0,3
+2025,Ai Engineer,India,Freelance,Mid,46930,Yes,Sql,1,1,2,0,1,3
+2022,Ml Engineer,Canada,Startup,Senior,206533,Yes,Python,2,1,0,3,2,1
+2026,Ml Engineer,Canada,Startup,Entry,41124,Yes,Sql,0,1,0,3,2,3
+2026,Nlp Engineer,Usa,Big Tech,Senior,178120,No,Tensorflow,2,0,4,4,0,4
+2026,Ml Engineer,Uk,Startup,Mid,127293,Yes,Sql,1,1,3,3,2,3
+2023,Data Scientist,Canada,Startup,Senior,169813,Yes,Tensorflow,2,1,0,2,2,4
+2025,Ml Engineer,Germany,Big Tech,Entry,24385,Yes,Python,0,1,1,3,0,1
+2022,Data Scientist,Germany,Startup,Senior,137956,Yes,Pytorch,2,1,1,2,2,2
+2022,Data Analyst,Canada,Freelance,Mid,128348,Yes,Sql,1,1,0,1,1,3
+2024,Ai Engineer,India,Freelance,Entry,21212,No,Tensorflow,0,0,2,0,1,4
+2023,Data Scientist,Canada,Startup,Senior,173932,No,Pytorch,2,0,0,2,2,2
+2026,Data Scientist,Uk,Startup,Mid,110814,Yes,Tensorflow,1,1,3,2,2,4
+2025,Data Analyst,Usa,Freelance,Mid,80236,Yes,Python,1,1,4,1,1,1
+2024,Ml Engineer,India,Big Tech,Senior,57475,No,Nlp,2,0,2,3,0,0
+2023,Data Analyst,India,Freelance,Entry,14181,No,Nlp,0,0,2,1,1,0
+2023,Ai Engineer,Germany,Freelance,Entry,48398,Yes,Nlp,0,1,1,0,1,0
+2025,Data Scientist,Canada,Freelance,Entry,58403,Yes,Sql,0,1,0,2,1,3
+2025,Nlp Engineer,Canada,Freelance,Mid,128276,Yes,Sql,1,1,0,4,1,3
+2022,Data Scientist,Germany,Startup,Entry,50234,Yes,Nlp,0,1,1,2,2,0
+2026,Data Scientist,Germany,Freelance,Senior,178409,Yes,Nlp,2,1,1,2,1,0
+2025,Data Analyst,Uk,Freelance,Entry,49255,Yes,Nlp,0,1,3,1,1,0
+2022,Data Analyst,Germany,Startup,Entry,26723,No,Nlp,0,0,1,1,2,0
+2024,Ml Engineer,Canada,Freelance,Senior,160427,Yes,Python,2,1,0,3,1,1
+2023,Data Analyst,Uk,Big Tech,Senior,147417,Yes,Tensorflow,2,1,3,1,0,4
+2024,Data Scientist,India,Startup,Mid,40557,Yes,Tensorflow,1,1,2,2,2,4
+2024,Ai Engineer,Usa,Startup,Mid,139436,No,Tensorflow,1,0,4,0,2,4
+2026,Ml Engineer,Germany,Startup,Senior,138098,No,Pytorch,2,0,1,3,2,2
+2024,Data Analyst,Germany,Big Tech,Senior,170232,Yes,Sql,2,1,1,1,0,3
+2022,Ai Engineer,Uk,Freelance,Senior,144864,No,Tensorflow,2,0,3,0,1,4
+2023,Data Analyst,Canada,Freelance,Entry,48618,Yes,Tensorflow,0,1,0,1,1,4
+2023,Ml Engineer,Uk,Startup,Mid,125727,No,Nlp,1,0,3,3,2,0
+2024,Data Scientist,India,Freelance,Entry,11706,Yes,Python,0,1,2,2,1,1
+2026,Data Analyst,Canada,Big Tech,Senior,141642,Yes,Sql,2,1,0,1,0,3
+2026,Data Scientist,Uk,Big Tech,Entry,31710,No,Sql,0,0,3,2,0,3
+2022,Data Analyst,Usa,Freelance,Entry,33144,No,Tensorflow,0,0,4,1,1,4
+2025,Data Scientist,India,Freelance,Mid,42881,Yes,Python,1,1,2,2,1,1
+2023,Ml Engineer,Usa,Startup,Senior,222336,No,Python,2,0,4,3,2,1
+2026,Ml Engineer,Canada,Freelance,Entry,41418,No,Pytorch,0,0,0,3,1,2
+2025,Ai Engineer,Germany,Freelance,Entry,51953,Yes,Pytorch,0,1,1,0,1,2
+2024,Nlp Engineer,Germany,Startup,Entry,27496,Yes,Python,0,1,1,4,2,1
+2026,Nlp Engineer,Germany,Startup,Senior,148677,No,Nlp,2,0,1,4,2,0
+2025,Ai Engineer,Usa,Freelance,Entry,60698,Yes,Sql,0,1,4,0,1,3
+2026,Nlp Engineer,Canada,Startup,Entry,41097,No,Tensorflow,0,0,0,4,2,4
+2025,Data Scientist,Usa,Big Tech,Entry,51043,No,Python,0,0,4,2,0,1
+2024,Data Scientist,Germany,Startup,Mid,96902,Yes,Nlp,1,1,1,2,2,0
+2022,Data Scientist,Uk,Big Tech,Entry,25038,Yes,Nlp,0,1,3,2,0,0
+2023,Ai Engineer,India,Big Tech,Senior,70838,Yes,Pytorch,2,1,2,0,0,2
+2023,Data Analyst,Usa,Big Tech,Senior,170952,Yes,Tensorflow,2,1,4,1,0,4
+2024,Ai Engineer,Usa,Big Tech,Senior,193165,Yes,Pytorch,2,1,4,0,0,2
